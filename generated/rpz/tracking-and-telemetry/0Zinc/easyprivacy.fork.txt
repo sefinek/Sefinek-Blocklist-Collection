@@ -1,5 +1,5 @@
 $TTL 300
-@ SOA localhost. root.localhost. 2026112801 43200 3600 259200 300
+@ SOA localhost. root.localhost. 2026112901 43200 3600 259200 300
   NS  localhost.
 ;       _____   ______   ______   _____   _   _   ______   _  __        ____    _         ____     _____   _  __  _        _____    _____   _______
 ;      / ____| |  ____| |  ____| |_   _| | \ | | |  ____| | |/ /       |  _ \  | |       / __ \   / ____| | |/ / | |      |_   _|  / ____| |__   __|
@@ -9,12 +9,12 @@ $TTL 300
 ;     |_____/  |______| |_|      |_____| |_| \_| |______| |_|\_\       |____/  |______|  \____/   \_____| |_|\_\ |______| |_____| |_____/     |_|
 ;
 ; Title: EasyPrivacy Hosts Blocklist
-; Entries: 40,646 domains
+; Entries: 40,652 domains
 ; Source: https://raw.githubusercontent.com/0Zinc/easylists-for-pihole/master/easyprivacy.txt
 ; License: Unknown, check the source
 ; Format: RPZ
 ; Expires: 1 day
-; Last updated: November 28, 2026 at 1:01 AM UTC | 2026-11-28T01:01:46.037Z
+; Last updated: November 29, 2026 at 1:53 AM UTC | 2026-11-29T01:53:05.978Z
 ;
 ; This file is part of the Sefinek Blocklist Collection, maintained by Sefinek.
 ; Homepage: https://blocklist.sefinek.net
@@ -374,6 +374,8 @@ floors.dev CNAME .
 *.floors.dev CNAME .
 fn-pz.com CNAME .
 *.fn-pz.com CNAME .
+formalytics.dev CNAME .
+*.formalytics.dev CNAME .
 fourtimessmelly.com CNAME .
 *.fourtimessmelly.com CNAME .
 fpapi.io CNAME .
@@ -2066,6 +2068,8 @@ data.cdnbasket.net CNAME .
 *.data.cdnbasket.net CNAME .
 data.circulate.com CNAME .
 *.data.circulate.com CNAME .
+data.clickocean.io CNAME .
+*.data.clickocean.io CNAME .
 data.digitalks.az CNAME .
 *.data.digitalks.az CNAME .
 data.eetech.com CNAME .
@@ -2742,6 +2746,8 @@ monitor.agenedia.com CNAME .
 *.monitor.agenedia.com CNAME .
 monitor.fraudblocker.com CNAME .
 *.monitor.fraudblocker.com CNAME .
+monitor.tapper.ai CNAME .
+*.monitor.tapper.ai CNAME .
 monitoring.iraiser.eu CNAME .
 *.monitoring.iraiser.eu CNAME .
 monorail-edge.shopifysvc.com CNAME .
@@ -5836,6 +5842,8 @@ aegis.trovo.live CNAME .
 *.aegis.trovo.live CNAME .
 affiliate.kinguin.net CNAME .
 *.affiliate.kinguin.net CNAME .
+affiliates.purevpn.com CNAME .
+*.affiliates.purevpn.com CNAME .
 alb.reddit.com CNAME .
 *.alb.reddit.com CNAME .
 als-svc.nytimes.com CNAME .
@@ -5900,6 +5908,8 @@ analytics.eternagame.org CNAME .
 *.analytics.eternagame.org CNAME .
 analytics.faceitanalytics.com CNAME .
 *.analytics.faceitanalytics.com CNAME .
+analytics.fibwatch.com CNAME .
+*.analytics.fibwatch.com CNAME .
 analytics.footballdb.com CNAME .
 *.analytics.footballdb.com CNAME .
 analytics.freemake.com CNAME .
@@ -6486,6 +6496,8 @@ grow.urbandictionary.network CNAME .
 *.grow.urbandictionary.network CNAME .
 gtm.lercio.it CNAME .
 *.gtm.lercio.it CNAME .
+gtm.mozilla.org CNAME .
+*.gtm.mozilla.org CNAME .
 gtm.wise.com CNAME .
 *.gtm.wise.com CNAME .
 gtm.xtb.com CNAME .
@@ -6532,6 +6544,8 @@ ingest.coincodex.com CNAME .
 *.ingest.coincodex.com CNAME .
 ingest.make.rvohealth.com CNAME .
 *.ingest.make.rvohealth.com CNAME .
+ingest.t3.codes CNAME .
+*.ingest.t3.codes CNAME .
 ingress.linktr.ee CNAME .
 *.ingress.linktr.ee CNAME .
 insights-mxp-cdn.coursecareers.com CNAME .
@@ -7320,6 +7334,8 @@ tif.ionos.com CNAME .
 *.tif.ionos.com CNAME .
 tilanalytics.timesinternet.in CNAME .
 *.tilanalytics.timesinternet.in CNAME .
+tips.delt.io CNAME .
+*.tips.delt.io CNAME .
 titanprod.narvar.com CNAME .
 *.titanprod.narvar.com CNAME .
 tms.abconsent.com CNAME .
@@ -7556,8 +7572,6 @@ gj.mmstat.com CNAME .
 *.gj.mmstat.com CNAME .
 oneid.mmstat.com CNAME .
 *.oneid.mmstat.com CNAME .
-analytics.fibwatch.com CNAME .
-*.analytics.fibwatch.com CNAME .
 bcdn-16c9d93d.bankofscotland.co.uk CNAME .
 *.bcdn-16c9d93d.bankofscotland.co.uk CNAME .
 cfa.fidelity.com CNAME .
@@ -7586,8 +7600,6 @@ drfdisvc.walmart.com CNAME .
 *.drfdisvc.walmart.com CNAME .
 event.evtm.53.com CNAME .
 *.event.evtm.53.com CNAME .
-gtm.mozilla.org CNAME .
-*.gtm.mozilla.org CNAME .
 idhtm.bb.com.br CNAME .
 *.idhtm.bb.com.br CNAME .
 idstatus.sky.com CNAME .
@@ -7596,8 +7608,6 @@ img2021.navyfederal.org CNAME .
 *.img2021.navyfederal.org CNAME .
 imgs.signifyd.com CNAME .
 *.imgs.signifyd.com CNAME .
-ingest.t3.codes CNAME .
-*.ingest.t3.codes CNAME .
 l.ca.ovhcloud.com CNAME .
 *.l.ca.ovhcloud.com CNAME .
 log-185a61e7.bendigobank.com.au CNAME .
@@ -7606,6 +7616,8 @@ log-2ffe60ee.westpac.com.au CNAME .
 *.log-2ffe60ee.westpac.com.au CNAME .
 o-api.hotukdeals.com CNAME .
 *.o-api.hotukdeals.com CNAME .
+ocs.ameriprise.com CNAME .
+*.ocs.ameriprise.com CNAME .
 qfp.intuit.com CNAME .
 *.qfp.intuit.com CNAME .
 rba-screen.healthsafe-id.com CNAME .
@@ -7614,8 +7626,6 @@ rsx.afterpay.com CNAME .
 *.rsx.afterpay.com CNAME .
 svc2.sc.com CNAME .
 *.svc2.sc.com CNAME .
-tips.delt.io CNAME .
-*.tips.delt.io CNAME .
 tm-eps.neutrino.nu CNAME .
 *.tm-eps.neutrino.nu CNAME .
 tmetrix.my.chick-fil-a.com CNAME .
@@ -7626,6 +7636,8 @@ tmx.td.com CNAME .
 *.tmx.td.com CNAME .
 trc-events.taboola.com CNAME .
 *.trc-events.taboola.com CNAME .
+u44.pnc.com CNAME .
+*.u44.pnc.com CNAME .
 u46.pnc.com CNAME .
 *.u46.pnc.com CNAME .
 u47.pnc.com CNAME .
