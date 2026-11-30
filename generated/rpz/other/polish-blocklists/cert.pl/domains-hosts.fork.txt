@@ -1,5 +1,5 @@
 $TTL 300
-@ SOA localhost. root.localhost. 2026112919 43200 3600 259200 300
+@ SOA localhost. root.localhost. 2026113002 43200 3600 259200 300
   NS  localhost.
 ;       _____   ______   ______   _____   _   _   ______   _  __        ____    _         ____     _____   _  __  _        _____    _____   _______
 ;      / ____| |  ____| |  ____| |_   _| | \ | | |  ____| | |/ /       |  _ \  | |       / __ \   / ____| | |/ / | |      |_   _|  / ____| |__   __|
@@ -9,12 +9,12 @@ $TTL 300
 ;     |_____/  |______| |_|      |_____| |_| \_| |______| |_|\_\       |____/  |______|  \____/   \_____| |_|\_\ |______| |_____| |_____/     |_|
 ;
 ; Title: CERT Polska Domains Blocklist
-; Entries: 127,825 domains
+; Entries: 127,908 domains
 ; Source: https://hole.cert.pl/domains/v2/domains.txt
 ; License: Unknown, check the source
 ; Format: RPZ
 ; Expires: 1 day
-; Last updated: November 29, 2026 at 7:53 PM UTC | 2026-11-29T19:53:36.731Z
+; Last updated: November 30, 2026 at 2:27 AM UTC | 2026-11-30T02:27:59.952Z
 ;
 ; This file is part of the Sefinek Blocklist Collection, maintained by Sefinek.
 ; Homepage: https://blocklist.sefinek.net
@@ -24,6 +24,8 @@ $TTL 300
 *.0-ilxrc-w285.p9bckp.sbs CNAME .
 0-lxk284pre.c3kqmp.cfd CNAME .
 *.0-lxk284pre.c3kqmp.cfd CNAME .
+00045040492.surf CNAME .
+*.00045040492.surf CNAME .
 0011x-yu8n.p9bckp.sbs CNAME .
 *.0011x-yu8n.p9bckp.sbs CNAME .
 0012565165165.aimeshive.com CNAME .
@@ -356,6 +358,8 @@ $TTL 300
 *.0qs656.lampyswiatlo.pl CNAME .
 0quhuw.lat CNAME .
 *.0quhuw.lat CNAME .
+0r92g-0392.beer CNAME .
+*.0r92g-0392.beer CNAME .
 0t4wa.slthenny.com CNAME .
 *.0t4wa.slthenny.com CNAME .
 0tllxpldry-4n89.t6gfyp.cfd CNAME .
@@ -1676,8 +1680,6 @@ $TTL 300
 *.3030k.com CNAME .
 3049h34-23029.baby CNAME .
 *.3049h34-23029.baby CNAME .
-3058znk.skin CNAME .
-*.3058znk.skin CNAME .
 307082220.cfd CNAME .
 *.307082220.cfd CNAME .
 308627951.cfd CNAME .
@@ -1706,6 +1708,8 @@ $TTL 300
 *.320120998j52.baby CNAME .
 320719.help CNAME .
 *.320719.help CNAME .
+324546.eu.cc CNAME .
+*.324546.eu.cc CNAME .
 32534a34e6004c3180746df5a4d459ab.s3.eu-north-1.amazonaws.com CNAME .
 *.32534a34e6004c3180746df5a4d459ab.s3.eu-north-1.amazonaws.com CNAME .
 325702.eu.cc CNAME .
@@ -3618,6 +3622,8 @@ $TTL 300
 *.6151968234-prawnicy.storage.googleapis.com CNAME .
 6161958.click CNAME .
 *.6161958.click CNAME .
+6162.eu.cc CNAME .
+*.6162.eu.cc CNAME .
 61620.eu.cc CNAME .
 *.61620.eu.cc CNAME .
 61625.eu.cc CNAME .
@@ -3780,6 +3786,8 @@ $TTL 300
 *.6583994302.cfd CNAME .
 658459.help CNAME .
 *.658459.help CNAME .
+65849859784.cfd CNAME .
+*.65849859784.cfd CNAME .
 65hmm.kz7dsq.top CNAME .
 *.65hmm.kz7dsq.top CNAME .
 65qngk20xkjgwr12.click.mailersend.net CNAME .
@@ -5460,14 +5468,14 @@ $TTL 300
 *.905874987verxgdfsdaswffavdsg79ad77aadfgsbghdr5.s3-eu-central-2.ionoscloud.com CNAME .
 9064328.shop CNAME .
 *.9064328.shop CNAME .
-9099d123.lat CNAME .
-*.9099d123.lat CNAME .
 90fe0564.cafebazaar.be CNAME .
 *.90fe0564.cafebazaar.be CNAME .
 9107478201654214.lat CNAME .
 *.9107478201654214.lat CNAME .
 9111966466-doradztwo.storage.googleapis.com CNAME .
 *.9111966466-doradztwo.storage.googleapis.com CNAME .
+91201201294.help CNAME .
+*.91201201294.help CNAME .
 91284.eu.cc CNAME .
 *.91284.eu.cc CNAME .
 913919.eu.cc CNAME .
@@ -10558,6 +10566,10 @@ aldi.borstore.shop CNAME .
 *.aldi.borstore.shop CNAME .
 aldi.botanicalcolor.shop CNAME .
 *.aldi.botanicalcolor.shop CNAME .
+aldi.braceletholder.shop CNAME .
+*.aldi.braceletholder.shop CNAME .
+aldi.braceletstand.shop CNAME .
+*.aldi.braceletstand.shop CNAME .
 aldi.branistore.shop CNAME .
 *.aldi.branistore.shop CNAME .
 aldi.brasslanternmart.shop CNAME .
@@ -10634,6 +10646,8 @@ aldi.camartx.shop CNAME .
 *.aldi.camartx.shop CNAME .
 aldi.candlefragrance.shop CNAME .
 *.aldi.candlefragrance.shop CNAME .
+aldi.candlejar.shop CNAME .
+*.aldi.candlejar.shop CNAME .
 aldi.candlelantern.shop CNAME .
 *.aldi.candlelantern.shop CNAME .
 aldi.cardweaving.shop CNAME .
@@ -10712,6 +10726,8 @@ aldi.cirkelworld.shop CNAME .
 *.aldi.cirkelworld.shop CNAME .
 aldi.cityfreshmart.shop CNAME .
 *.aldi.cityfreshmart.shop CNAME .
+aldi.cjxvmgxigmn.shop CNAME .
+*.aldi.cjxvmgxigmn.shop CNAME .
 aldi.claycove.cc CNAME .
 *.aldi.claycove.cc CNAME .
 aldi.claystudio.shop CNAME .
@@ -11310,6 +11326,8 @@ aldi.jetjewelry.shop CNAME .
 *.aldi.jetjewelry.shop CNAME .
 aldi.jewelersbench.shop CNAME .
 *.aldi.jewelersbench.shop CNAME .
+aldi.jewelrybrush.shop CNAME .
+*.aldi.jewelrybrush.shop CNAME .
 aldi.jewelryfindings.shop CNAME .
 *.aldi.jewelryfindings.shop CNAME .
 aldi.jewelrypolish.shop CNAME .
@@ -11958,6 +11976,8 @@ aldi.sanvexo.shop CNAME .
 *.aldi.sanvexo.shop CNAME .
 aldi.savimart.shop CNAME .
 *.aldi.savimart.shop CNAME .
+aldi.scupyyyphuns.shop CNAME .
+*.aldi.scupyyyphuns.shop CNAME .
 aldi.seedhead.shop CNAME .
 *.aldi.seedhead.shop CNAME .
 aldi.seldistore.shop CNAME .
@@ -17090,6 +17110,8 @@ alebilet.oferta-4826.sbs CNAME .
 *.alebilet.oferta-4826.sbs CNAME .
 alebilet.oferta-4827.sbs CNAME .
 *.alebilet.oferta-4827.sbs CNAME .
+alebilet.oferta-4902.sbs CNAME .
+*.alebilet.oferta-4902.sbs CNAME .
 alebilet.oferta-4918.sbs CNAME .
 *.alebilet.oferta-4918.sbs CNAME .
 alebilet.oferta-5188521.lat CNAME .
@@ -18774,6 +18796,8 @@ alebilet.pl-oferta36125.sbs CNAME .
 *.alebilet.pl-oferta36125.sbs CNAME .
 alebilet.pl-oferta3625bdg54.click CNAME .
 *.alebilet.pl-oferta3625bdg54.click CNAME .
+alebilet.pl-oferta37623.sbs CNAME .
+*.alebilet.pl-oferta37623.sbs CNAME .
 alebilet.pl-oferta376293123.shop CNAME .
 *.alebilet.pl-oferta376293123.shop CNAME .
 alebilet.pl-oferta37820391.cfd CNAME .
@@ -18792,6 +18816,8 @@ alebilet.pl-oferta4187287941.sbs CNAME .
 *.alebilet.pl-oferta4187287941.sbs CNAME .
 alebilet.pl-oferta42697.click CNAME .
 *.alebilet.pl-oferta42697.click CNAME .
+alebilet.pl-oferta43534.sbs CNAME .
+*.alebilet.pl-oferta43534.sbs CNAME .
 alebilet.pl-oferta47524.click CNAME .
 *.alebilet.pl-oferta47524.click CNAME .
 alebilet.pl-oferta49921.click CNAME .
@@ -18836,6 +18862,8 @@ alebilet.pl-oferta56723.lol CNAME .
 *.alebilet.pl-oferta56723.lol CNAME .
 alebilet.pl-oferta571352.sbs CNAME .
 *.alebilet.pl-oferta571352.sbs CNAME .
+alebilet.pl-oferta572838.sbs CNAME .
+*.alebilet.pl-oferta572838.sbs CNAME .
 alebilet.pl-oferta5733.shop CNAME .
 *.alebilet.pl-oferta5733.shop CNAME .
 alebilet.pl-oferta573938.lol CNAME .
@@ -18856,6 +18884,8 @@ alebilet.pl-oferta629837234.shop CNAME .
 *.alebilet.pl-oferta629837234.shop CNAME .
 alebilet.pl-oferta63059244.top CNAME .
 *.alebilet.pl-oferta63059244.top CNAME .
+alebilet.pl-oferta63241.sbs CNAME .
+*.alebilet.pl-oferta63241.sbs CNAME .
 alebilet.pl-oferta635h5fs7h.click CNAME .
 *.alebilet.pl-oferta635h5fs7h.click CNAME .
 alebilet.pl-oferta63929.shop CNAME .
@@ -20182,6 +20212,8 @@ alebilet.rezerwacja374212.click CNAME .
 *.alebilet.rezerwacja374212.click CNAME .
 alebilet.rezerwacja374849391.sbs CNAME .
 *.alebilet.rezerwacja374849391.sbs CNAME .
+alebilet.rezerwacja375498.click CNAME .
+*.alebilet.rezerwacja375498.click CNAME .
 alebilet.rezerwacja75121.click CNAME .
 *.alebilet.rezerwacja75121.click CNAME .
 alebilet.rezerwacja785221.click CNAME .
@@ -22128,6 +22160,8 @@ allegro-sk.shop CNAME .
 *.allegro-sk.shop CNAME .
 allegro.0000vv.study CNAME .
 *.allegro.0000vv.study CNAME .
+allegro.00045040492.surf CNAME .
+*.allegro.00045040492.surf CNAME .
 allegro.00049499994.quest CNAME .
 *.allegro.00049499994.quest CNAME .
 allegro.00099uuu.cam CNAME .
@@ -22282,6 +22316,8 @@ allegro.0freta9716.cfd CNAME .
 *.allegro.0freta9716.cfd CNAME .
 allegro.0g95283o2f3i.qpon CNAME .
 *.allegro.0g95283o2f3i.qpon CNAME .
+allegro.0r92g-0392.beer CNAME .
+*.allegro.0r92g-0392.beer CNAME .
 allegro.1-h059f30h.click CNAME .
 *.allegro.1-h059f30h.click CNAME .
 allegro.100020bb4.autos CNAME .
@@ -23534,6 +23570,8 @@ allegro.9039129412ggh.buzz CNAME .
 *.allegro.9039129412ggh.buzz CNAME .
 allegro.9064328.shop CNAME .
 *.allegro.9064328.shop CNAME .
+allegro.91201201294.help CNAME .
+*.allegro.91201201294.help CNAME .
 allegro.91230120sma2.casa CNAME .
 *.allegro.91230120sma2.casa CNAME .
 allegro.912301hg45of23.homes CNAME .
@@ -24822,6 +24860,8 @@ allegro.lato-2026-523924.click CNAME .
 *.allegro.lato-2026-523924.click CNAME .
 allegro.lbem8230902-g45.lol CNAME .
 *.allegro.lbem8230902-g45.lol CNAME .
+allegro.letnie-okazj30953332.cfd CNAME .
+*.allegro.letnie-okazj30953332.cfd CNAME .
 allegro.letnie-okazj342353581.shop CNAME .
 *.allegro.letnie-okazj342353581.shop CNAME .
 allegro.letnie-okazj342553181.shop CNAME .
@@ -25532,6 +25572,8 @@ allegro.oferta-4826.sbs CNAME .
 *.allegro.oferta-4826.sbs CNAME .
 allegro.oferta-4827.sbs CNAME .
 *.allegro.oferta-4827.sbs CNAME .
+allegro.oferta-4902.sbs CNAME .
+*.allegro.oferta-4902.sbs CNAME .
 allegro.oferta-4918.sbs CNAME .
 *.allegro.oferta-4918.sbs CNAME .
 allegro.oferta-5188521.lat CNAME .
@@ -26288,6 +26330,8 @@ allegro.oppshi3820102-g843.surf CNAME .
 *.allegro.oppshi3820102-g843.surf CNAME .
 allegro.opry453823h.homes CNAME .
 *.allegro.opry453823h.homes CNAME .
+allegro.opte2300129.buzz CNAME .
+*.allegro.opte2300129.buzz CNAME .
 allegro.or812899h.pics CNAME .
 *.allegro.or812899h.pics CNAME .
 allegro.ororo29955.pl CNAME .
@@ -27630,6 +27674,8 @@ allegro.pl-oferta3625bdg54.click CNAME .
 *.allegro.pl-oferta3625bdg54.click CNAME .
 allegro.pl-oferta37377382.sbs CNAME .
 *.allegro.pl-oferta37377382.sbs CNAME .
+allegro.pl-oferta37623.sbs CNAME .
+*.allegro.pl-oferta37623.sbs CNAME .
 allegro.pl-oferta376291784.cfd CNAME .
 *.allegro.pl-oferta376291784.cfd CNAME .
 allegro.pl-oferta385829.shop CNAME .
@@ -27644,6 +27690,8 @@ allegro.pl-oferta4187287941.sbs CNAME .
 *.allegro.pl-oferta4187287941.sbs CNAME .
 allegro.pl-oferta42697.click CNAME .
 *.allegro.pl-oferta42697.click CNAME .
+allegro.pl-oferta43534.sbs CNAME .
+*.allegro.pl-oferta43534.sbs CNAME .
 allegro.pl-oferta46879.lol CNAME .
 *.allegro.pl-oferta46879.lol CNAME .
 allegro.pl-oferta47524.click CNAME .
@@ -27698,6 +27746,8 @@ allegro.pl-oferta56723.lol CNAME .
 *.allegro.pl-oferta56723.lol CNAME .
 allegro.pl-oferta571352.sbs CNAME .
 *.allegro.pl-oferta571352.sbs CNAME .
+allegro.pl-oferta572838.sbs CNAME .
+*.allegro.pl-oferta572838.sbs CNAME .
 allegro.pl-oferta5733.shop CNAME .
 *.allegro.pl-oferta5733.shop CNAME .
 allegro.pl-oferta573938.lol CNAME .
@@ -27720,6 +27770,8 @@ allegro.pl-oferta619202.sbs CNAME .
 *.allegro.pl-oferta619202.sbs CNAME .
 allegro.pl-oferta63059244.top CNAME .
 *.allegro.pl-oferta63059244.top CNAME .
+allegro.pl-oferta63241.sbs CNAME .
+*.allegro.pl-oferta63241.sbs CNAME .
 allegro.pl-oferta635h5fs7h.click CNAME .
 *.allegro.pl-oferta635h5fs7h.click CNAME .
 allegro.pl-oferta63929.shop CNAME .
@@ -28966,6 +29018,8 @@ allegro.poru12u89.beauty CNAME .
 *.allegro.poru12u89.beauty CNAME .
 allegro.postlot.cyou CNAME .
 *.allegro.postlot.cyou CNAME .
+allegro.postoffer2.top CNAME .
+*.allegro.postoffer2.top CNAME .
 allegro.postoffers.top CNAME .
 *.allegro.postoffers.top CNAME .
 allegro.postoffers0.cyou CNAME .
@@ -29256,6 +29310,8 @@ allegro.rezerwacja374212.click CNAME .
 *.allegro.rezerwacja374212.click CNAME .
 allegro.rezerwacja374849391.sbs CNAME .
 *.allegro.rezerwacja374849391.sbs CNAME .
+allegro.rezerwacja375498.click CNAME .
+*.allegro.rezerwacja375498.click CNAME .
 allegro.rezerwacja75121.click CNAME .
 *.allegro.rezerwacja75121.click CNAME .
 allegro.rezerwacja785221.click CNAME .
@@ -29512,10 +29568,14 @@ allegro.smart-97432.cfd CNAME .
 *.allegro.smart-97432.cfd CNAME .
 allegro.smart-97462.cfd CNAME .
 *.allegro.smart-97462.cfd CNAME .
+allegro.smart-97482.cfd CNAME .
+*.allegro.smart-97482.cfd CNAME .
 allegro.smart-97522.cfd CNAME .
 *.allegro.smart-97522.cfd CNAME .
 allegro.smart-97532.cfd CNAME .
 *.allegro.smart-97532.cfd CNAME .
+allegro.smart-97602.cfd CNAME .
+*.allegro.smart-97602.cfd CNAME .
 allegro.smart-97952.cfd CNAME .
 *.allegro.smart-97952.cfd CNAME .
 allegro.smart-98172.cfd CNAME .
@@ -29776,6 +29836,8 @@ allegro.voti302-20.pics CNAME .
 *.allegro.voti302-20.pics CNAME .
 allegro.w38wb8eoptu238kebxg2736jwe.cfd CNAME .
 *.allegro.w38wb8eoptu238kebxg2736jwe.cfd CNAME .
+allegro.weklk1289190201.homes CNAME .
+*.allegro.weklk1289190201.homes CNAME .
 allegro.wmq8390100.casa CNAME .
 *.allegro.wmq8390100.casa CNAME .
 allegro.wswss.top CNAME .
@@ -30476,8 +30538,6 @@ allegrolokalinie.pl-432783.click CNAME .
 *.allegrolokalinie.pl-432783.click CNAME .
 allegrolokalinie.pl-452389.cfd CNAME .
 *.allegrolokalinie.pl-452389.cfd CNAME .
-allegrolokalinie.pl-478892.sbs CNAME .
-*.allegrolokalinie.pl-478892.sbs CNAME .
 allegrolokalinie.pl-4812042.click CNAME .
 *.allegrolokalinie.pl-4812042.click CNAME .
 allegrolokalinie.pl-4812042.shop CNAME .
@@ -32006,6 +32066,8 @@ allegrolokalnie.657903843.cfd CNAME .
 *.allegrolokalnie.657903843.cfd CNAME .
 allegrolokalnie.6583994302.cfd CNAME .
 *.allegrolokalnie.6583994302.cfd CNAME .
+allegrolokalnie.65849859784.cfd CNAME .
+*.allegrolokalnie.65849859784.cfd CNAME .
 allegrolokalnie.65894waka.top CNAME .
 *.allegrolokalnie.65894waka.top CNAME .
 allegrolokalnie.6589619.mom CNAME .
@@ -33002,6 +33064,8 @@ allegrolokalnie.aukcja-1548752.cfd CNAME .
 *.allegrolokalnie.aukcja-1548752.cfd CNAME .
 allegrolokalnie.aukcja-19677026.cfd CNAME .
 *.allegrolokalnie.aukcja-19677026.cfd CNAME .
+allegrolokalnie.aukcja-3254723.cfd CNAME .
+*.allegrolokalnie.aukcja-3254723.cfd CNAME .
 allegrolokalnie.aukcja-5874124.cfd CNAME .
 *.allegrolokalnie.aukcja-5874124.cfd CNAME .
 allegrolokalnie.aukcja-6211532.cfd CNAME .
@@ -33014,6 +33078,8 @@ allegrolokalnie.aukcja-74352981.cfd CNAME .
 *.allegrolokalnie.aukcja-74352981.cfd CNAME .
 allegrolokalnie.aukcja-74352988.cfd CNAME .
 *.allegrolokalnie.aukcja-74352988.cfd CNAME .
+allegrolokalnie.aukcja-74362511.cfd CNAME .
+*.allegrolokalnie.aukcja-74362511.cfd CNAME .
 allegrolokalnie.aukcja-74558784.cfd CNAME .
 *.allegrolokalnie.aukcja-74558784.cfd CNAME .
 allegrolokalnie.aukcja-74638521.cfd CNAME .
@@ -34150,8 +34216,6 @@ allegrolokalnie.kup-ogloszenie9756.lol CNAME .
 *.allegrolokalnie.kup-ogloszenie9756.lol CNAME .
 allegrolokalnie.kup-teraz-144654.com CNAME .
 *.allegrolokalnie.kup-teraz-144654.com CNAME .
-allegrolokalnie.kup-teraz-17299263-pozostale.cyou CNAME .
-*.allegrolokalnie.kup-teraz-17299263-pozostale.cyou CNAME .
 allegrolokalnie.kup-teraz-209763.pl CNAME .
 *.allegrolokalnie.kup-teraz-209763.pl CNAME .
 allegrolokalnie.kup-teraz-2167162.pl CNAME .
@@ -34284,6 +34348,8 @@ allegrolokalnie.lato-2026-5923.click CNAME .
 *.allegrolokalnie.lato-2026-5923.click CNAME .
 allegrolokalnie.letnie-oka4324115.sbs CNAME .
 *.allegrolokalnie.letnie-oka4324115.sbs CNAME .
+allegrolokalnie.letnie-okazj30953332.cfd CNAME .
+*.allegrolokalnie.letnie-okazj30953332.cfd CNAME .
 allegrolokalnie.letnie-okazj342353581.shop CNAME .
 *.allegrolokalnie.letnie-okazj342353581.shop CNAME .
 allegrolokalnie.letnie-okazj342553181.shop CNAME .
@@ -35176,6 +35242,8 @@ allegrolokalnie.mn19sba7g3na7s.sbs CNAME .
 *.allegrolokalnie.mn19sba7g3na7s.sbs CNAME .
 allegrolokalnie.moferta.lol CNAME .
 *.allegrolokalnie.moferta.lol CNAME .
+allegrolokalnie.msdj-382ns-sdm23-m4sd.xyz CNAME .
+*.allegrolokalnie.msdj-382ns-sdm23-m4sd.xyz CNAME .
 allegrolokalnie.mulberoferta.sbs CNAME .
 *.allegrolokalnie.mulberoferta.sbs CNAME .
 allegrolokalnie.n282nkbs3s.sbs CNAME .
@@ -35198,6 +35266,8 @@ allegrolokalnie.nr-0293384s.cfd CNAME .
 *.allegrolokalnie.nr-0293384s.cfd CNAME .
 allegrolokalnie.nr-032789432.lol CNAME .
 *.allegrolokalnie.nr-032789432.lol CNAME .
+allegrolokalnie.nr-0327ns.me CNAME .
+*.allegrolokalnie.nr-0327ns.me CNAME .
 allegrolokalnie.nr-03294223s.lol CNAME .
 *.allegrolokalnie.nr-03294223s.lol CNAME .
 allegrolokalnie.nr-03824029sd2.click CNAME .
@@ -35706,6 +35776,8 @@ allegrolokalnie.oferta-48295683.cfd CNAME .
 *.allegrolokalnie.oferta-48295683.cfd CNAME .
 allegrolokalnie.oferta-4856949.cfd CNAME .
 *.allegrolokalnie.oferta-4856949.cfd CNAME .
+allegrolokalnie.oferta-4902.sbs CNAME .
+*.allegrolokalnie.oferta-4902.sbs CNAME .
 allegrolokalnie.oferta-4918.sbs CNAME .
 *.allegrolokalnie.oferta-4918.sbs CNAME .
 allegrolokalnie.oferta-5188521.lat CNAME .
@@ -36330,8 +36402,6 @@ allegrolokalnie.oferta23823.cfd CNAME .
 *.allegrolokalnie.oferta23823.cfd CNAME .
 allegrolokalnie.oferta238283.icu CNAME .
 *.allegrolokalnie.oferta238283.icu CNAME .
-allegrolokalnie.oferta23948ubdmso3958264958.shop CNAME .
-*.allegrolokalnie.oferta23948ubdmso3958264958.shop CNAME .
 allegrolokalnie.oferta23974.click CNAME .
 *.allegrolokalnie.oferta23974.click CNAME .
 allegrolokalnie.oferta2416742.cfd CNAME .
@@ -36580,8 +36650,6 @@ allegrolokalnie.oferta421449082091.sbs CNAME .
 *.allegrolokalnie.oferta421449082091.sbs CNAME .
 allegrolokalnie.oferta423543346.cfd CNAME .
 *.allegrolokalnie.oferta423543346.cfd CNAME .
-allegrolokalnie.oferta426142.cfd CNAME .
-*.allegrolokalnie.oferta426142.cfd CNAME .
 allegrolokalnie.oferta428193.shop CNAME .
 *.allegrolokalnie.oferta428193.shop CNAME .
 allegrolokalnie.oferta43399.cfd CNAME .
@@ -39684,8 +39752,6 @@ allegrolokalnie.pl-oferta2193799.click CNAME .
 *.allegrolokalnie.pl-oferta2193799.click CNAME .
 allegrolokalnie.pl-oferta219874365.cfd CNAME .
 *.allegrolokalnie.pl-oferta219874365.cfd CNAME .
-allegrolokalnie.pl-oferta2223554.sbs CNAME .
-*.allegrolokalnie.pl-oferta2223554.sbs CNAME .
 allegrolokalnie.pl-oferta223.sbs CNAME .
 *.allegrolokalnie.pl-oferta223.sbs CNAME .
 allegrolokalnie.pl-oferta2308742128.lat CNAME .
@@ -39802,6 +39868,8 @@ allegrolokalnie.pl-oferta372454.click CNAME .
 *.allegrolokalnie.pl-oferta372454.click CNAME .
 allegrolokalnie.pl-oferta37377382.sbs CNAME .
 *.allegrolokalnie.pl-oferta37377382.sbs CNAME .
+allegrolokalnie.pl-oferta37623.sbs CNAME .
+*.allegrolokalnie.pl-oferta37623.sbs CNAME .
 allegrolokalnie.pl-oferta376291784.cfd CNAME .
 *.allegrolokalnie.pl-oferta376291784.cfd CNAME .
 allegrolokalnie.pl-oferta38025.cfd CNAME .
@@ -39830,6 +39898,8 @@ allegrolokalnie.pl-oferta4187287941.sbs CNAME .
 *.allegrolokalnie.pl-oferta4187287941.sbs CNAME .
 allegrolokalnie.pl-oferta42697.click CNAME .
 *.allegrolokalnie.pl-oferta42697.click CNAME .
+allegrolokalnie.pl-oferta43534.sbs CNAME .
+*.allegrolokalnie.pl-oferta43534.sbs CNAME .
 allegrolokalnie.pl-oferta43776432.lol CNAME .
 *.allegrolokalnie.pl-oferta43776432.lol CNAME .
 allegrolokalnie.pl-oferta45217.click CNAME .
@@ -39934,6 +40004,8 @@ allegrolokalnie.pl-oferta571352.sbs CNAME .
 *.allegrolokalnie.pl-oferta571352.sbs CNAME .
 allegrolokalnie.pl-oferta571867.click CNAME .
 *.allegrolokalnie.pl-oferta571867.click CNAME .
+allegrolokalnie.pl-oferta572838.sbs CNAME .
+*.allegrolokalnie.pl-oferta572838.sbs CNAME .
 allegrolokalnie.pl-oferta5733.shop CNAME .
 *.allegrolokalnie.pl-oferta5733.shop CNAME .
 allegrolokalnie.pl-oferta573938.lol CNAME .
@@ -39974,6 +40046,8 @@ allegrolokalnie.pl-oferta63059244.top CNAME .
 *.allegrolokalnie.pl-oferta63059244.top CNAME .
 allegrolokalnie.pl-oferta631125663245623.cfd CNAME .
 *.allegrolokalnie.pl-oferta631125663245623.cfd CNAME .
+allegrolokalnie.pl-oferta63241.sbs CNAME .
+*.allegrolokalnie.pl-oferta63241.sbs CNAME .
 allegrolokalnie.pl-oferta63263263.surf CNAME .
 *.allegrolokalnie.pl-oferta63263263.surf CNAME .
 allegrolokalnie.pl-oferta6345344.click CNAME .
@@ -42098,6 +42172,8 @@ allegrolokalnie.podukty9364139.lol CNAME .
 *.allegrolokalnie.podukty9364139.lol CNAME .
 allegrolokalnie.podukty982301332.lol CNAME .
 *.allegrolokalnie.podukty982301332.lol CNAME .
+allegrolokalnie.polaco1-2ord.cfd CNAME .
+*.allegrolokalnie.polaco1-2ord.cfd CNAME .
 allegrolokalnie.poland-offert.surf CNAME .
 *.allegrolokalnie.poland-offert.surf CNAME .
 allegrolokalnie.poland-orde292.top CNAME .
@@ -42362,6 +42438,8 @@ allegrolokalnie.rezerwacja374212.click CNAME .
 *.allegrolokalnie.rezerwacja374212.click CNAME .
 allegrolokalnie.rezerwacja374849391.sbs CNAME .
 *.allegrolokalnie.rezerwacja374849391.sbs CNAME .
+allegrolokalnie.rezerwacja375498.click CNAME .
+*.allegrolokalnie.rezerwacja375498.click CNAME .
 allegrolokalnie.rezerwacja49228.click CNAME .
 *.allegrolokalnie.rezerwacja49228.click CNAME .
 allegrolokalnie.rezerwacja5274.click CNAME .
@@ -42552,10 +42630,14 @@ allegrolokalnie.smart-97432.cfd CNAME .
 *.allegrolokalnie.smart-97432.cfd CNAME .
 allegrolokalnie.smart-97462.cfd CNAME .
 *.allegrolokalnie.smart-97462.cfd CNAME .
+allegrolokalnie.smart-97482.cfd CNAME .
+*.allegrolokalnie.smart-97482.cfd CNAME .
 allegrolokalnie.smart-97522.cfd CNAME .
 *.allegrolokalnie.smart-97522.cfd CNAME .
 allegrolokalnie.smart-97532.cfd CNAME .
 *.allegrolokalnie.smart-97532.cfd CNAME .
+allegrolokalnie.smart-97602.cfd CNAME .
+*.allegrolokalnie.smart-97602.cfd CNAME .
 allegrolokalnie.smart-97952.cfd CNAME .
 *.allegrolokalnie.smart-97952.cfd CNAME .
 allegrolokalnie.smart-98172.cfd CNAME .
@@ -42962,6 +43044,8 @@ allesupris.store CNAME .
 *.allesupris.store CNAME .
 alletspugn.store CNAME .
 *.alletspugn.store CNAME .
+allevammin.store CNAME .
+*.allevammin.store CNAME .
 allevvorta.store CNAME .
 *.allevvorta.store CNAME .
 allgivenet.live CNAME .
@@ -45278,8 +45362,6 @@ apartsrent.com CNAME .
 *.apartsrent.com CNAME .
 aparzhonline.shop CNAME .
 *.aparzhonline.shop CNAME .
-apathstock.cyou CNAME .
-*.apathstock.cyou CNAME .
 apathymigraeeineur.info CNAME .
 *.apathymigraeeineur.info CNAME .
 apbelwr.icu CNAME .
@@ -48072,6 +48154,8 @@ aukcja-19677026.cfd CNAME .
 *.aukcja-19677026.cfd CNAME .
 aukcja-2411586.cfd CNAME .
 *.aukcja-2411586.cfd CNAME .
+aukcja-3254723.cfd CNAME .
+*.aukcja-3254723.cfd CNAME .
 aukcja-5874124.cfd CNAME .
 *.aukcja-5874124.cfd CNAME .
 aukcja-6211532.cfd CNAME .
@@ -48084,6 +48168,8 @@ aukcja-74352981.cfd CNAME .
 *.aukcja-74352981.cfd CNAME .
 aukcja-74352988.cfd CNAME .
 *.aukcja-74352988.cfd CNAME .
+aukcja-74362511.cfd CNAME .
+*.aukcja-74362511.cfd CNAME .
 aukcja-74558784.cfd CNAME .
 *.aukcja-74558784.cfd CNAME .
 aukcja-74638521.cfd CNAME .
@@ -50474,8 +50560,6 @@ bafkreigoimfk77aypv4tl73op3d5tjyodguu25yz7r3uu7nrf3yhy4nkay.ipfs.inbrowser.link 
 *.bafkreigoimfk77aypv4tl73op3d5tjyodguu25yz7r3uu7nrf3yhy4nkay.ipfs.inbrowser.link CNAME .
 bafkreigpwvgffqdl5mrcna4sur6ttkfqdo6jz4qzkk6xly2lgxhrsxy62m.ipfs.inbrowser.link CNAME .
 *.bafkreigpwvgffqdl5mrcna4sur6ttkfqdo6jz4qzkk6xly2lgxhrsxy62m.ipfs.inbrowser.link CNAME .
-bafkreigu7hhfqbav4omeddg375trw7hozkhf5ni5jwhmemr2eskbzrimtm.ipfs.inbrowser.link CNAME .
-*.bafkreigu7hhfqbav4omeddg375trw7hozkhf5ni5jwhmemr2eskbzrimtm.ipfs.inbrowser.link CNAME .
 bafkreigyped3vujncylxpxgcic2qkilfqfhlxqeoluzc54eadce5xudzya.ipfs.inbrowser.link CNAME .
 *.bafkreigyped3vujncylxpxgcic2qkilfqfhlxqeoluzc54eadce5xudzya.ipfs.inbrowser.link CNAME .
 bafkreihdyif2aalfpln3hkdhwfa2thnh4vaitzodya67fghesabjskulgq.ipfs.inbrowser.link CNAME .
@@ -51286,8 +51370,6 @@ basketizedinc.info CNAME .
 *.basketizedinc.info CNAME .
 basolriton.rest CNAME .
 *.basolriton.rest CNAME .
-basoplevit.cyou CNAME .
-*.basoplevit.cyou CNAME .
 baspegreun.lovable.app CNAME .
 *.baspegreun.lovable.app CNAME .
 bass.ipos.mu CNAME .
@@ -52778,8 +52860,6 @@ bestspark24.shop CNAME .
 *.bestspark24.shop CNAME .
 besttwomarkup.com CNAME .
 *.besttwomarkup.com CNAME .
-bestuabbri.cyou CNAME .
-*.bestuabbri.cyou CNAME .
 bestwaypool.club CNAME .
 *.bestwaypool.club CNAME .
 bestwellaheated.shop CNAME .
@@ -53086,6 +53166,8 @@ bgxai.info CNAME .
 *.bgxai.info CNAME .
 bgxai.net CNAME .
 *.bgxai.net CNAME .
+bgxqp.com CNAME .
+*.bgxqp.com CNAME .
 bgygvlp.lol CNAME .
 *.bgygvlp.lol CNAME .
 bhagavadgita-app.com CNAME .
@@ -58528,6 +58610,8 @@ bringthenoize.mom CNAME .
 *.bringthenoize.mom CNAME .
 bringzumir.ch CNAME .
 *.bringzumir.ch CNAME .
+brinhall.com CNAME .
+*.brinhall.com CNAME .
 brinkaa.com CNAME .
 *.brinkaa.com CNAME .
 brintaxioflarvix-ai.com CNAME .
@@ -62204,8 +62288,6 @@ calm-sun-283a.ianzyvnee.workers.dev CNAME .
 *.calm-sun-283a.ianzyvnee.workers.dev CNAME .
 calmacalef.autos CNAME .
 *.calmacalef.autos CNAME .
-calmaencielo.com CNAME .
-*.calmaencielo.com CNAME .
 calmharborcrest.life CNAME .
 *.calmharborcrest.life CNAME .
 calmiraq.shop CNAME .
@@ -67140,6 +67222,8 @@ clearancemint.shop CNAME .
 *.clearancemint.shop CNAME .
 clearancesale-eu.shop CNAME .
 *.clearancesale-eu.shop CNAME .
+clearancesaleeu.shop CNAME .
+*.clearancesaleeu.shop CNAME .
 clearancesaleuscaca005.shop CNAME .
 *.clearancesaleuscaca005.shop CNAME .
 clearanchorarchive.bond CNAME .
@@ -76386,8 +76470,6 @@ digitnex.site CNAME .
 *.digitnex.site CNAME .
 digitracco.cyou CNAME .
 *.digitracco.cyou CNAME .
-digitriese.cyou CNAME .
-*.digitriese.cyou CNAME .
 digiturkcell.com CNAME .
 *.digiturkcell.com CNAME .
 digiuconsi.cyou CNAME .
@@ -77050,6 +77132,8 @@ dischdispr.store CNAME .
 *.dischdispr.store CNAME .
 dischlacca.rest CNAME .
 *.dischlacca.rest CNAME .
+dischspeng.store CNAME .
+*.dischspeng.store CNAME .
 discicompa.cyou CNAME .
 *.discicompa.cyou CNAME .
 discidiscr.cyou CNAME .
@@ -82020,6 +82104,8 @@ e-podaltki.com CNAME .
 *.e-podaltki.com CNAME .
 e-podatk.com CNAME .
 *.e-podatk.com CNAME .
+e-podatki-gov-pl.online CNAME .
+*.e-podatki-gov-pl.online CNAME .
 e-podatki.com CNAME .
 *.e-podatki.com CNAME .
 e-podatkl.com CNAME .
@@ -85842,6 +85928,8 @@ escroregen.cyou CNAME .
 *.escroregen.cyou CNAME .
 escubsuper.cyou CNAME .
 *.escubsuper.cyou CNAME .
+escutcheoniridescent.shop CNAME .
+*.escutcheoniridescent.shop CNAME .
 escutcheoniris.shop CNAME .
 *.escutcheoniris.shop CNAME .
 escutcheonpolyester.shop CNAME .
@@ -89256,6 +89344,8 @@ feba.dealio.sbs CNAME .
 *.feba.dealio.sbs CNAME .
 feba.hemtexse.top CNAME .
 *.feba.hemtexse.top CNAME .
+febbrripia.store CNAME .
+*.febbrripia.store CNAME .
 febensfect.lovable.app CNAME .
 *.febensfect.lovable.app CNAME .
 febichachi.site CNAME .
@@ -98666,6 +98756,8 @@ flintwillowgrocer.shop CNAME .
 *.flintwillowgrocer.shop CNAME .
 flintwillowmarket.shop CNAME .
 *.flintwillowmarket.shop CNAME .
+flintwillowmart.shop CNAME .
+*.flintwillowmart.shop CNAME .
 flipnroll.net CNAME .
 *.flipnroll.net CNAME .
 flippalleg.cyou CNAME .
@@ -98694,8 +98786,6 @@ flobytetrade.de CNAME .
 *.flobytetrade.de CNAME .
 floccgualc.store CNAME .
 *.floccgualc.store CNAME .
-floccniche.cyou CNAME .
-*.floccniche.cyou CNAME .
 flodegainvera.com CNAME .
 *.flodegainvera.com CNAME .
 flodfundline-soft.com CNAME .
@@ -102676,6 +102766,8 @@ gadolblock.autos CNAME .
 *.gadolblock.autos CNAME .
 gadquri.shop CNAME .
 *.gadquri.shop CNAME .
+gadroonchatoyant.shop CNAME .
+*.gadroonchatoyant.shop CNAME .
 gadroonolefin.shop CNAME .
 *.gadroonolefin.shop CNAME .
 gadroonswirl.shop CNAME .
@@ -104558,6 +104650,8 @@ gipfelluxerise-de.live CNAME .
 *.gipfelluxerise-de.live CNAME .
 gippo24ppl.eu.cc CNAME .
 *.gippo24ppl.eu.cc CNAME .
+gipsyfesto.store CNAME .
+*.gipsyfesto.store CNAME .
 giraffetransparency.com CNAME .
 *.giraffetransparency.com CNAME .
 giranbimagi.cyou CNAME .
@@ -105092,8 +105186,6 @@ globalnordicinvest.sbs CNAME .
 *.globalnordicinvest.sbs CNAME .
 globalnote.digital CNAME .
 *.globalnote.digital CNAME .
-globalnovarion.com CNAME .
-*.globalnovarion.com CNAME .
 globalobserverbulletin.com CNAME .
 *.globalobserverbulletin.com CNAME .
 globalobserverdaily.com CNAME .
@@ -105408,8 +105500,6 @@ gls-vi.top CNAME .
 *.gls-vi.top CNAME .
 gls.sowm.eu.cc CNAME .
 *.gls.sowm.eu.cc CNAME .
-glsfirm.top CNAME .
-*.glsfirm.top CNAME .
 glsgrouop.eu.cc CNAME .
 *.glsgrouop.eu.cc CNAME .
 glsgroup-it.top CNAME .
@@ -106714,8 +106804,6 @@ grand-valutoire-fr.com CNAME .
 *.grand-valutoire-fr.com CNAME .
 grandcharter.sbs CNAME .
 *.grandcharter.sbs CNAME .
-grandcorebase.site CNAME .
-*.grandcorebase.site CNAME .
 grandcuration.shop CNAME .
 *.grandcuration.shop CNAME .
 grandecapiteza.net CNAME .
@@ -114326,6 +114414,8 @@ identirrfiablybouns.info CNAME .
 *.identirrfiablybouns.info CNAME .
 identitydanceschool.mom CNAME .
 *.identitydanceschool.mom CNAME .
+ideogspigo.store CNAME .
+*.ideogspigo.store CNAME .
 idepetani.site CNAME .
 *.idepetani.site CNAME .
 idfioosfdiako.site CNAME .
@@ -116378,6 +116468,8 @@ indehover.site CNAME .
 *.indehover.site CNAME .
 indekavision.site CNAME .
 *.indekavision.site CNAME .
+indeldepre.store CNAME .
+*.indeldepre.store CNAME .
 indemcroco.cyou CNAME .
 *.indemcroco.cyou CNAME .
 indemind.site CNAME .
@@ -116626,8 +116718,6 @@ indolcrapo.store CNAME .
 *.indolcrapo.store CNAME .
 indolperit.cyou CNAME .
 *.indolperit.cyou CNAME .
-indolripas.cyou CNAME .
-*.indolripas.cyou CNAME .
 indomaretrewawrd.com CNAME .
 *.indomaretrewawrd.com CNAME .
 indonesiabertumbuh.com CNAME .
@@ -117788,6 +117878,8 @@ inpost.geldontvangst.com CNAME .
 *.inpost.geldontvangst.com CNAME .
 inpost.iflowcore-expres.lol CNAME .
 *.inpost.iflowcore-expres.lol CNAME .
+inpost.inpost.my.id CNAME .
+*.inpost.inpost.my.id CNAME .
 inpost.jakupuje-onl1n1ne.cfd CNAME .
 *.inpost.jakupuje-onl1n1ne.cfd CNAME .
 inpost.lfodjfi1.eu.cc CNAME .
@@ -131566,6 +131658,8 @@ letifoprit.cyou CNAME .
 *.letifoprit.cyou CNAME .
 letizriman.store CNAME .
 *.letizriman.store CNAME .
+letnie-okazj30953332.cfd CNAME .
+*.letnie-okazj30953332.cfd CNAME .
 letnie-okazj342353581.shop CNAME .
 *.letnie-okazj342353581.shop CNAME .
 letnie-okazj342553181.shop CNAME .
@@ -142702,6 +142796,8 @@ muddy-lab-2e65.yegjmxyncioexng.workers.dev CNAME .
 *.muddy-lab-2e65.yegjmxyncioexng.workers.dev CNAME .
 mudhousecoffee.mom CNAME .
 *.mudhousecoffee.mom CNAME .
+mudineinebb.store CNAME .
+*.mudineinebb.store CNAME .
 mudriprinostektrade.com CNAME .
 *.mudriprinostektrade.com CNAME .
 mudriracunara.com CNAME .
@@ -146998,8 +147094,6 @@ nexoportaris.com CNAME .
 *.nexoportaris.com CNAME .
 nexoprogreso.digital CNAME .
 *.nexoprogreso.digital CNAME .
-nexopulseravox.top CNAME .
-*.nexopulseravox.top CNAME .
 nexora-beacongpt.com CNAME .
 *.nexora-beacongpt.com CNAME .
 nexora-world.com CNAME .
@@ -148630,6 +148724,8 @@ nonreattar.cyou CNAME .
 *.nonreattar.cyou CNAME .
 nonrefuste.store CNAME .
 *.nonrefuste.store CNAME .
+nonrelairl.store CNAME .
+*.nonrelairl.store CNAME .
 nonripertu.rest CNAME .
 *.nonripertu.rest CNAME .
 nonsegiorn.store CNAME .
@@ -152236,6 +152332,8 @@ oferta-48295683.cfd CNAME .
 *.oferta-48295683.cfd CNAME .
 oferta-4856949.cfd CNAME .
 *.oferta-4856949.cfd CNAME .
+oferta-4902.sbs CNAME .
+*.oferta-4902.sbs CNAME .
 oferta-4918.sbs CNAME .
 *.oferta-4918.sbs CNAME .
 oferta-5188521.lat CNAME .
@@ -154256,8 +154354,6 @@ olx-pl.inmtte.icu CNAME .
 *.olx-pl.inmtte.icu CNAME .
 olx-pl.iroee.shop CNAME .
 *.olx-pl.iroee.shop CNAME .
-olx-pl.iuhnme.icu CNAME .
-*.olx-pl.iuhnme.icu CNAME .
 olx-pl.jioeqio.icu CNAME .
 *.olx-pl.jioeqio.icu CNAME .
 olx-pl.keqoao.icu CNAME .
@@ -154776,6 +154872,8 @@ olx.81236812386541.sbs CNAME .
 *.olx.81236812386541.sbs CNAME .
 olx.8203953.xyz CNAME .
 *.olx.8203953.xyz CNAME .
+olx.8267n263b29.top CNAME .
+*.olx.8267n263b29.top CNAME .
 olx.82991284182s.casa CNAME .
 *.olx.82991284182s.casa CNAME .
 olx.832438.cyou CNAME .
@@ -156074,6 +156172,8 @@ olx.lato-2026-504346.click CNAME .
 *.olx.lato-2026-504346.click CNAME .
 olx.lato-2026-523924.click CNAME .
 *.olx.lato-2026-523924.click CNAME .
+olx.letnie-okazj30953332.cfd CNAME .
+*.olx.letnie-okazj30953332.cfd CNAME .
 olx.letnie-okazj342353581.shop CNAME .
 *.olx.letnie-okazj342353581.shop CNAME .
 olx.letnie-okazj342553181.shop CNAME .
@@ -156788,6 +156888,8 @@ olx.oferta-4826.sbs CNAME .
 *.olx.oferta-4826.sbs CNAME .
 olx.oferta-4827.sbs CNAME .
 *.olx.oferta-4827.sbs CNAME .
+olx.oferta-4902.sbs CNAME .
+*.olx.oferta-4902.sbs CNAME .
 olx.oferta-4918.sbs CNAME .
 *.olx.oferta-4918.sbs CNAME .
 olx.oferta-5188521.lat CNAME .
@@ -159036,6 +159138,8 @@ olx.pl-oferta3625bdg54.click CNAME .
 *.olx.pl-oferta3625bdg54.click CNAME .
 olx.pl-oferta37377382.sbs CNAME .
 *.olx.pl-oferta37377382.sbs CNAME .
+olx.pl-oferta37623.sbs CNAME .
+*.olx.pl-oferta37623.sbs CNAME .
 olx.pl-oferta376291784.cfd CNAME .
 *.olx.pl-oferta376291784.cfd CNAME .
 olx.pl-oferta385829.shop CNAME .
@@ -159050,6 +159154,8 @@ olx.pl-oferta4187287941.sbs CNAME .
 *.olx.pl-oferta4187287941.sbs CNAME .
 olx.pl-oferta42697.click CNAME .
 *.olx.pl-oferta42697.click CNAME .
+olx.pl-oferta43534.sbs CNAME .
+*.olx.pl-oferta43534.sbs CNAME .
 olx.pl-oferta46879.lol CNAME .
 *.olx.pl-oferta46879.lol CNAME .
 olx.pl-oferta47524.click CNAME .
@@ -159104,6 +159210,8 @@ olx.pl-oferta56723.lol CNAME .
 *.olx.pl-oferta56723.lol CNAME .
 olx.pl-oferta571352.sbs CNAME .
 *.olx.pl-oferta571352.sbs CNAME .
+olx.pl-oferta572838.sbs CNAME .
+*.olx.pl-oferta572838.sbs CNAME .
 olx.pl-oferta5733.shop CNAME .
 *.olx.pl-oferta5733.shop CNAME .
 olx.pl-oferta573938.lol CNAME .
@@ -159126,6 +159234,8 @@ olx.pl-oferta619202.sbs CNAME .
 *.olx.pl-oferta619202.sbs CNAME .
 olx.pl-oferta63059244.top CNAME .
 *.olx.pl-oferta63059244.top CNAME .
+olx.pl-oferta63241.sbs CNAME .
+*.olx.pl-oferta63241.sbs CNAME .
 olx.pl-oferta635h5fs7h.click CNAME .
 *.olx.pl-oferta635h5fs7h.click CNAME .
 olx.pl-oferta63929.shop CNAME .
@@ -160404,6 +160514,8 @@ olx.polskapaczka-me.cfd CNAME .
 *.olx.polskapaczka-me.cfd CNAME .
 olx.postlot.cyou CNAME .
 *.olx.postlot.cyou CNAME .
+olx.postoffer2.top CNAME .
+*.olx.postoffer2.top CNAME .
 olx.postoffers.top CNAME .
 *.olx.postoffers.top CNAME .
 olx.postoffers0.cyou CNAME .
@@ -160548,6 +160660,8 @@ olx.rezerwacja374212.click CNAME .
 *.olx.rezerwacja374212.click CNAME .
 olx.rezerwacja374849391.sbs CNAME .
 *.olx.rezerwacja374849391.sbs CNAME .
+olx.rezerwacja375498.click CNAME .
+*.olx.rezerwacja375498.click CNAME .
 olx.rezerwacja75121.click CNAME .
 *.olx.rezerwacja75121.click CNAME .
 olx.rezerwacja785221.click CNAME .
@@ -160672,10 +160786,14 @@ olx.smart-97432.cfd CNAME .
 *.olx.smart-97432.cfd CNAME .
 olx.smart-97462.cfd CNAME .
 *.olx.smart-97462.cfd CNAME .
+olx.smart-97482.cfd CNAME .
+*.olx.smart-97482.cfd CNAME .
 olx.smart-97522.cfd CNAME .
 *.olx.smart-97522.cfd CNAME .
 olx.smart-97532.cfd CNAME .
 *.olx.smart-97532.cfd CNAME .
+olx.smart-97602.cfd CNAME .
+*.olx.smart-97602.cfd CNAME .
 olx.smart-97952.cfd CNAME .
 *.olx.smart-97952.cfd CNAME .
 olx.smart-98172.cfd CNAME .
@@ -161880,6 +161998,8 @@ opscar.net CNAME .
 *.opscar.net CNAME .
 optaricflex32-ai.com CNAME .
 *.optaricflex32-ai.com CNAME .
+opte2300129.buzz CNAME .
+*.opte2300129.buzz CNAME .
 optiarrun.site CNAME .
 *.optiarrun.site CNAME .
 optibeam.site CNAME .
@@ -163826,8 +163946,6 @@ overmsusti.cyou CNAME .
 *.overmsusti.cyou CNAME .
 overpinasp.store CNAME .
 *.overpinasp.store CNAME .
-overpmilli.cyou CNAME .
-*.overpmilli.cyou CNAME .
 overproton.cyou CNAME .
 *.overproton.cyou CNAME .
 overrasses.cyou CNAME .
@@ -164828,6 +164946,8 @@ paliteligfluxradtrade.com CNAME .
 *.paliteligfluxradtrade.com CNAME .
 pallaalett.store CNAME .
 *.pallaalett.store CNAME .
+palladiazo.store CNAME .
+*.palladiazo.store CNAME .
 palladiumbot-fr.live CNAME .
 *.palladiumbot-fr.live CNAME .
 palladiumbot.digital CNAME .
@@ -165264,6 +165384,8 @@ parcelhouseeurope.31-56-209-175.cpanel.site CNAME .
 *.parcelhouseeurope.31-56-209-175.cpanel.site CNAME .
 parcelhub.site CNAME .
 *.parcelhub.site CNAME .
+parcelpicks.shop CNAME .
+*.parcelpicks.shop CNAME .
 parceprefa.store CNAME .
 *.parceprefa.store CNAME .
 parceriaportuguesa.com CNAME .
@@ -165274,8 +165396,6 @@ parchpygig.cyou CNAME .
 *.parchpygig.cyou CNAME .
 parcoat2026.com CNAME .
 *.parcoat2026.com CNAME .
-pardiscounttool.shop CNAME .
-*.pardiscounttool.shop CNAME .
 pardonablenzzesses.info CNAME .
 *.pardonablenzzesses.info CNAME .
 pardorendoval.com CNAME .
@@ -169256,6 +169376,8 @@ pkopd.kundenservice.es CNAME .
 *.pkopd.kundenservice.es CNAME .
 pkoplatform.netlify.app CNAME .
 *.pkoplatform.netlify.app CNAME .
+pkpbp.pl CNAME .
+*.pkpbp.pl CNAME .
 pkrk7u.nawodyapasan.com CNAME .
 *.pkrk7u.nawodyapasan.com CNAME .
 pkurr.com CNAME .
@@ -171062,6 +171184,8 @@ pl-oferta3625bdg54.click CNAME .
 *.pl-oferta3625bdg54.click CNAME .
 pl-oferta37377382.sbs CNAME .
 *.pl-oferta37377382.sbs CNAME .
+pl-oferta37623.sbs CNAME .
+*.pl-oferta37623.sbs CNAME .
 pl-oferta376291784.cfd CNAME .
 *.pl-oferta376291784.cfd CNAME .
 pl-oferta38025.cfd CNAME .
@@ -171080,6 +171204,8 @@ pl-oferta4187287941.sbs CNAME .
 *.pl-oferta4187287941.sbs CNAME .
 pl-oferta42697.click CNAME .
 *.pl-oferta42697.click CNAME .
+pl-oferta43534.sbs CNAME .
+*.pl-oferta43534.sbs CNAME .
 pl-oferta46879.lol CNAME .
 *.pl-oferta46879.lol CNAME .
 pl-oferta47284971.shop CNAME .
@@ -171136,6 +171262,8 @@ pl-oferta56723.lol CNAME .
 *.pl-oferta56723.lol CNAME .
 pl-oferta571352.sbs CNAME .
 *.pl-oferta571352.sbs CNAME .
+pl-oferta572838.sbs CNAME .
+*.pl-oferta572838.sbs CNAME .
 pl-oferta5733.shop CNAME .
 *.pl-oferta5733.shop CNAME .
 pl-oferta573938.lol CNAME .
@@ -171162,6 +171290,8 @@ pl-oferta619202.sbs CNAME .
 *.pl-oferta619202.sbs CNAME .
 pl-oferta63059244.top CNAME .
 *.pl-oferta63059244.top CNAME .
+pl-oferta63241.sbs CNAME .
+*.pl-oferta63241.sbs CNAME .
 pl-oferta635h5fs7h.click CNAME .
 *.pl-oferta635h5fs7h.click CNAME .
 pl-oferta63929.shop CNAME .
@@ -176112,6 +176242,8 @@ postdzarat.cyou CNAME .
 *.postdzarat.cyou CNAME .
 posteborut.com CNAME .
 *.posteborut.com CNAME .
+postedisco.store CNAME .
+*.postedisco.store CNAME .
 posteflott.store CNAME .
 *.posteflott.store CNAME .
 postercountry.com CNAME .
@@ -185674,6 +185806,8 @@ remisejour.com CNAME .
 *.remisejour.com CNAME .
 remitdysme.autos CNAME .
 *.remitdysme.autos CNAME .
+remitlapid.store CNAME .
+*.remitlapid.store CNAME .
 remitsubal.store CNAME .
 *.remitsubal.store CNAME .
 remittance-jg-wentworth.surge.sh CNAME .
@@ -187188,6 +187322,8 @@ rezerwacja374212.click CNAME .
 *.rezerwacja374212.click CNAME .
 rezerwacja374849391.sbs CNAME .
 *.rezerwacja374849391.sbs CNAME .
+rezerwacja375498.click CNAME .
+*.rezerwacja375498.click CNAME .
 rezerwacja5274.sbs CNAME .
 *.rezerwacja5274.sbs CNAME .
 rezerwacja75121.click CNAME .
@@ -187880,6 +188016,8 @@ rieker.shoesaleday.shop CNAME .
 *.rieker.shoesaleday.shop CNAME .
 riekikoza.com CNAME .
 *.riekikoza.com CNAME .
+rielacarre.store CNAME .
+*.rielacarre.store CNAME .
 rielavelet.store CNAME .
 *.rielavelet.store CNAME .
 rientrigal.store CNAME .
@@ -190050,6 +190188,8 @@ roseur.live CNAME .
 *.roseur.live CNAME .
 rosewallsessions.com CNAME .
 *.rosewallsessions.com CNAME .
+rosewindic.store CNAME .
+*.rosewindic.store CNAME .
 roskair.com CNAME .
 *.roskair.com CNAME .
 roskiva.digital CNAME .
@@ -193794,8 +193934,6 @@ sconvtrous.cyou CNAME .
 *.sconvtrous.cyou CNAME .
 scopenetics.com CNAME .
 *.scopenetics.com CNAME .
-scoperimpi.cyou CNAME .
-*.scoperimpi.cyou CNAME .
 scopolimna.store CNAME .
 *.scopolimna.store CNAME .
 scorasdoss.online CNAME .
@@ -201570,8 +201708,6 @@ someware.expert CNAME .
 *.someware.expert CNAME .
 somewherintime.net CNAME .
 *.somewherintime.net CNAME .
-somewsetti.cyou CNAME .
-*.somewsetti.cyou CNAME .
 sommeleguevoire.com CNAME .
 *.sommeleguevoire.com CNAME .
 sommeleguevoire.net CNAME .
@@ -205340,6 +205476,8 @@ stolzsoop.store CNAME .
 *.stolzsoop.store CNAME .
 stomach-cancer.com CNAME .
 *.stomach-cancer.com CNAME .
+stomaprese.store CNAME .
+*.stomaprese.store CNAME .
 stonadisga.click CNAME .
 *.stonadisga.click CNAME .
 stone-credholm.live CNAME .
@@ -205506,8 +205644,6 @@ store-xinqiusports.com CNAME .
 *.store-xinqiusports.com CNAME .
 store.communityappitem.shop CNAME .
 *.store.communityappitem.shop CNAME .
-store.communityappmarket.shop CNAME .
-*.store.communityappmarket.shop CNAME .
 store.communityapponline.shop CNAME .
 *.store.communityapponline.shop CNAME .
 store.communitybuildapp.shop CNAME .
@@ -206106,6 +206242,8 @@ stretaeop.cyou CNAME .
 *.stretaeop.cyou CNAME .
 stretctthiestdukkah.info CNAME .
 *.stretctthiestdukkah.info CNAME .
+stretdasse.store CNAME .
+*.stretdasse.store CNAME .
 stretimbiz.cyou CNAME .
 *.stretimbiz.cyou CNAME .
 stretrix.online CNAME .
@@ -206710,8 +206848,6 @@ subinferve.cyou CNAME .
 *.subinferve.cyou CNAME .
 subininebe.cyou CNAME .
 *.subininebe.cyou CNAME .
-subissolfe.cyou CNAME .
-*.subissolfe.cyou CNAME .
 subisverse.cyou CNAME .
 *.subisverse.cyou CNAME .
 subitscrem.store CNAME .
@@ -207002,8 +207138,6 @@ suluqa.com CNAME .
 *.suluqa.com CNAME .
 sulverana.top CNAME .
 *.sulverana.top CNAME .
-sum-app.co CNAME .
-*.sum-app.co CNAME .
 sumamercavia.com CNAME .
 *.sumamercavia.com CNAME .
 sumangexapptech.com CNAME .
@@ -207780,6 +207914,8 @@ sveccsimpa.store CNAME .
 *.sveccsimpa.store CNAME .
 svegldisca.cyou CNAME .
 *.svegldisca.cyou CNAME .
+svenaredun.store CNAME .
+*.svenaredun.store CNAME .
 svenddisba.store CNAME .
 *.svenddisba.store CNAME .
 svenibinox.cyou CNAME .
@@ -211036,8 +211172,6 @@ techvolwassenenonderwijscapital.khmprocessingcompanyltd.vu CNAME .
 *.techvolwassenenonderwijscapital.khmprocessingcompanyltd.vu CNAME .
 techvoroq.com CNAME .
 *.techvoroq.com CNAME .
-techwaveunit.site CNAME .
-*.techwaveunit.site CNAME .
 techwells.org CNAME .
 *.techwells.org CNAME .
 techy-bits.com CNAME .
@@ -212276,6 +212410,8 @@ teleluxtio.shop CNAME .
 *.teleluxtio.shop CNAME .
 telelxogam.icu CNAME .
 *.telelxogam.icu CNAME .
+telelxogam.shop CNAME .
+*.telelxogam.shop CNAME .
 telelxxfam.yoga CNAME .
 *.telelxxfam.yoga CNAME .
 telelypros.click CNAME .
@@ -212478,6 +212614,8 @@ teleonxxdi.luxe CNAME .
 *.teleonxxdi.luxe CNAME .
 teleonxxdi.yoga CNAME .
 *.teleonxxdi.yoga CNAME .
+teleopeakf.click CNAME .
+*.teleopeakf.click CNAME .
 teleopeakf.cyou CNAME .
 *.teleopeakf.cyou CNAME .
 teleopeakf.shop CNAME .
@@ -218808,6 +218946,8 @@ thorncapitalwick.live CNAME .
 *.thorncapitalwick.live CNAME .
 thorncapitalwick.net CNAME .
 *.thorncapitalwick.net CNAME .
+thorncapstead-shop.pages.dev CNAME .
+*.thorncapstead-shop.pages.dev CNAME .
 thorncapstead.shop CNAME .
 *.thorncapstead.shop CNAME .
 thorne.mom CNAME .
@@ -220492,6 +220632,8 @@ tortumotor.online CNAME .
 *.tortumotor.online CNAME .
 tortupumpta.cyou CNAME .
 *.tortupumpta.cyou CNAME .
+torusmoonlight.shop CNAME .
+*.torusmoonlight.shop CNAME .
 torutechnology.com CNAME .
 *.torutechnology.com CNAME .
 torvakiq.shop CNAME .
@@ -220520,8 +220662,6 @@ torvinari.eu CNAME .
 *.torvinari.eu CNAME .
 torvix.site CNAME .
 *.torvix.site CNAME .
-torvoaccam.cyou CNAME .
-*.torvoaccam.cyou CNAME .
 torvoimeka.info CNAME .
 *.torvoimeka.info CNAME .
 toscanosignalai.net CNAME .
@@ -223038,6 +223178,8 @@ truly0-aut85.cfd CNAME .
 *.truly0-aut85.cfd CNAME .
 truly0-aut93.cfd CNAME .
 *.truly0-aut93.cfd CNAME .
+truly0-consequatur11.cfd CNAME .
+*.truly0-consequatur11.cfd CNAME .
 truly0-consequatur29.cfd CNAME .
 *.truly0-consequatur29.cfd CNAME .
 truly0-corporis53.cfd CNAME .
@@ -223120,6 +223262,8 @@ truly1-deleniti60.cfd CNAME .
 *.truly1-deleniti60.cfd CNAME .
 truly1-dolorem12.cfd CNAME .
 *.truly1-dolorem12.cfd CNAME .
+truly1-dolorem26.cfd CNAME .
+*.truly1-dolorem26.cfd CNAME .
 truly1-doloremque66.cfd CNAME .
 *.truly1-doloremque66.cfd CNAME .
 truly1-ea35.cfd CNAME .
@@ -223328,6 +223472,8 @@ truly4-aut19.cfd CNAME .
 *.truly4-aut19.cfd CNAME .
 truly4-autem36.cfd CNAME .
 *.truly4-autem36.cfd CNAME .
+truly4-blanditiis6.cfd CNAME .
+*.truly4-blanditiis6.cfd CNAME .
 truly4-commodi38.cfd CNAME .
 *.truly4-commodi38.cfd CNAME .
 truly4-consequatur37.cfd CNAME .
@@ -223444,6 +223590,8 @@ truly5-et91.cfd CNAME .
 *.truly5-et91.cfd CNAME .
 truly5-eum70.cfd CNAME .
 *.truly5-eum70.cfd CNAME .
+truly5-eveniet38.cfd CNAME .
+*.truly5-eveniet38.cfd CNAME .
 truly5-illum34.cfd CNAME .
 *.truly5-illum34.cfd CNAME .
 truly5-illum41.cfd CNAME .
@@ -223650,6 +223798,8 @@ truly7-quibusdam26.cfd CNAME .
 *.truly7-quibusdam26.cfd CNAME .
 truly7-quis97.cfd CNAME .
 *.truly7-quis97.cfd CNAME .
+truly7-quo39.cfd CNAME .
+*.truly7-quo39.cfd CNAME .
 truly7-quo69.cfd CNAME .
 *.truly7-quo69.cfd CNAME .
 truly7-rerum96.cfd CNAME .
@@ -226660,8 +226810,6 @@ unanna.com CNAME .
 *.unanna.com CNAME .
 unannannul.autos CNAME .
 *.unannannul.autos CNAME .
-unarocoade.cyou CNAME .
-*.unarocoade.cyou CNAME .
 unarrendot.store CNAME .
 *.unarrendot.store CNAME .
 unasuusertivelypinheads.info CNAME .
@@ -234482,6 +234630,8 @@ vinted.oferta-4826.sbs CNAME .
 *.vinted.oferta-4826.sbs CNAME .
 vinted.oferta-4827.sbs CNAME .
 *.vinted.oferta-4827.sbs CNAME .
+vinted.oferta-4902.sbs CNAME .
+*.vinted.oferta-4902.sbs CNAME .
 vinted.oferta-4918.sbs CNAME .
 *.vinted.oferta-4918.sbs CNAME .
 vinted.oferta-5188521.lat CNAME .
@@ -236094,6 +236244,8 @@ vinted.pl-oferta36125.sbs CNAME .
 *.vinted.pl-oferta36125.sbs CNAME .
 vinted.pl-oferta3625bdg54.click CNAME .
 *.vinted.pl-oferta3625bdg54.click CNAME .
+vinted.pl-oferta37623.sbs CNAME .
+*.vinted.pl-oferta37623.sbs CNAME .
 vinted.pl-oferta376291784.cfd CNAME .
 *.vinted.pl-oferta376291784.cfd CNAME .
 vinted.pl-oferta385829.shop CNAME .
@@ -236108,6 +236260,8 @@ vinted.pl-oferta4187287941.sbs CNAME .
 *.vinted.pl-oferta4187287941.sbs CNAME .
 vinted.pl-oferta42697.click CNAME .
 *.vinted.pl-oferta42697.click CNAME .
+vinted.pl-oferta43534.sbs CNAME .
+*.vinted.pl-oferta43534.sbs CNAME .
 vinted.pl-oferta47524.click CNAME .
 *.vinted.pl-oferta47524.click CNAME .
 vinted.pl-oferta49329.sbs CNAME .
@@ -236156,6 +236310,8 @@ vinted.pl-oferta56723.lol CNAME .
 *.vinted.pl-oferta56723.lol CNAME .
 vinted.pl-oferta571352.sbs CNAME .
 *.vinted.pl-oferta571352.sbs CNAME .
+vinted.pl-oferta572838.sbs CNAME .
+*.vinted.pl-oferta572838.sbs CNAME .
 vinted.pl-oferta5733.shop CNAME .
 *.vinted.pl-oferta5733.shop CNAME .
 vinted.pl-oferta573938.lol CNAME .
@@ -236174,6 +236330,8 @@ vinted.pl-oferta619202.sbs CNAME .
 *.vinted.pl-oferta619202.sbs CNAME .
 vinted.pl-oferta63059244.top CNAME .
 *.vinted.pl-oferta63059244.top CNAME .
+vinted.pl-oferta63241.sbs CNAME .
+*.vinted.pl-oferta63241.sbs CNAME .
 vinted.pl-oferta635h5fs7h.click CNAME .
 *.vinted.pl-oferta635h5fs7h.click CNAME .
 vinted.pl-oferta63929.shop CNAME .
@@ -236284,6 +236442,8 @@ vinted.pl-oferta789456.lol CNAME .
 *.vinted.pl-oferta789456.lol CNAME .
 vinted.pl-oferta789541.lol CNAME .
 *.vinted.pl-oferta789541.lol CNAME .
+vinted.pl-oferta802389426.sbs CNAME .
+*.vinted.pl-oferta802389426.sbs CNAME .
 vinted.pl-oferta809543.shop CNAME .
 *.vinted.pl-oferta809543.shop CNAME .
 vinted.pl-oferta812022.sbs CNAME .
@@ -237396,6 +237556,8 @@ vinted.rezerwacja374212.click CNAME .
 *.vinted.rezerwacja374212.click CNAME .
 vinted.rezerwacja374849391.sbs CNAME .
 *.vinted.rezerwacja374849391.sbs CNAME .
+vinted.rezerwacja375498.click CNAME .
+*.vinted.rezerwacja375498.click CNAME .
 vinted.rezerwacja75121.click CNAME .
 *.vinted.rezerwacja75121.click CNAME .
 vinted.rezerwacja785221.click CNAME .
@@ -237530,10 +237692,14 @@ vinted.smart-97432.cfd CNAME .
 *.vinted.smart-97432.cfd CNAME .
 vinted.smart-97462.cfd CNAME .
 *.vinted.smart-97462.cfd CNAME .
+vinted.smart-97482.cfd CNAME .
+*.vinted.smart-97482.cfd CNAME .
 vinted.smart-97522.cfd CNAME .
 *.vinted.smart-97522.cfd CNAME .
 vinted.smart-97532.cfd CNAME .
 *.vinted.smart-97532.cfd CNAME .
+vinted.smart-97602.cfd CNAME .
+*.vinted.smart-97602.cfd CNAME .
 vinted.smart-97952.cfd CNAME .
 *.vinted.smart-97952.cfd CNAME .
 vinted.smart-98172.cfd CNAME .
@@ -241322,6 +241488,8 @@ webcontent-general-16cc.2600713026.workers.dev CNAME .
 *.webcontent-general-16cc.2600713026.workers.dev CNAME .
 webcustomdesign.store CNAME .
 *.webcustomdesign.store CNAME .
+webdev.girlfriends4life.com CNAME .
+*.webdev.girlfriends4life.com CNAME .
 webdisk.165-154-255-231.cprapid.com CNAME .
 *.webdisk.165-154-255-231.cprapid.com CNAME .
 webermarkus.com CNAME .
