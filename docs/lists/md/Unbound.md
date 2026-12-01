@@ -4,7 +4,7 @@
     <h1>📝 Default blocklist collection for Unbound</h1>
     <p>
         📄 » <b>Format: local-zone: "domain.tld." always_nxdomain</b><br>
-        📥 » <b>Last update: 14.04.2026 / DD.MM.YYYY</b><br>
+        📥 » <b>Last update: 01.12.2026 / DD.MM.YYYY</b><br>
         ⭐ » <b>Mark this repository with a star if you find it useful.</b>
     </p>
 </div>
@@ -14,12 +14,7 @@
 <br>
 
 ```
-https://blocklist.sefinek.net/generated/v1/unbound/abuse/blocklistproject/hosts.fork.conf
-https://blocklist.sefinek.net/generated/v1/unbound/abuse/urlhaus.abuse.ch/hostfile.fork.conf
-https://blocklist.sefinek.net/generated/v1/unbound/ads/adaway/hosts.fork.conf
-https://blocklist.sefinek.net/generated/v1/unbound/ads/blocklistproject/hosts.fork.conf
 https://blocklist.sefinek.net/generated/v1/unbound/ads/craiu/mobiletrackers.fork.conf
-https://blocklist.sefinek.net/generated/v1/unbound/ads/crazy-max/spy.fork.conf
 https://blocklist.sefinek.net/generated/v1/unbound/ads/DandelionSprout.GameConsoleAdblockList.conf
 https://blocklist.sefinek.net/generated/v1/unbound/ads/disconnectme/simple-ad.fork.conf
 https://blocklist.sefinek.net/generated/v1/unbound/ads/firebog/AdguardDNS.fork.conf
@@ -34,20 +29,14 @@ https://blocklist.sefinek.net/generated/v1/unbound/ads/yoyo/ads-trackers-etc.for
 https://blocklist.sefinek.net/generated/v1/unbound/amp/ente-dev/google-amp-hosts.fork.conf
 https://blocklist.sefinek.net/generated/v1/unbound/crypto/cryptojacking/firebog/Prigent/Crypto.fork.conf
 https://blocklist.sefinek.net/generated/v1/unbound/crypto/cryptojacking/hoshsadiq/adblock-nocoin-list.fork.conf
-https://blocklist.sefinek.net/generated/v1/unbound/crypto/cryptojacking/Snota418/Crypto-streams.fork.conf
 https://blocklist.sefinek.net/generated/v1/unbound/dating-services/sefinek.hosts.conf
 https://blocklist.sefinek.net/generated/v1/unbound/dating-services/ShadowWhisperer/dating.fork.conf
-https://blocklist.sefinek.net/generated/v1/unbound/dead-domains/jarelllama/dead-domains.fork.conf
-https://blocklist.sefinek.net/generated/v1/unbound/drugs/blocklistproject/drugs.fork.conf
 https://blocklist.sefinek.net/generated/v1/unbound/extensions/hagezi/pro.fork.conf
 https://blocklist.sefinek.net/generated/v1/unbound/extensions/MajkiIT/adguard-host.fork.conf
 https://blocklist.sefinek.net/generated/v1/unbound/extensions/MajkiIT/easy-privacy-host.fork.conf
 https://blocklist.sefinek.net/generated/v1/unbound/extensions/oisd/big.fork.conf
-https://blocklist.sefinek.net/generated/v1/unbound/extensions/r-a-y/AdguardApps.fork.conf
 https://blocklist.sefinek.net/generated/v1/unbound/extensions/r-a-y/AdguardMobileSpyware.fork.conf
 https://blocklist.sefinek.net/generated/v1/unbound/fakenews/StevenBlack/hosts.fork.conf
-https://blocklist.sefinek.net/generated/v1/unbound/fraud/blocklistproject/hosts.fork.conf
-https://blocklist.sefinek.net/generated/v1/unbound/gambling/blocklistproject/hosts.fork.conf
 https://blocklist.sefinek.net/generated/v1/unbound/gambling/hagezi/gambling-onlydomains.fork.conf
 https://blocklist.sefinek.net/generated/v1/unbound/gambling/MajkiIT/gambling-hosts.fork.conf
 https://blocklist.sefinek.net/generated/v1/unbound/gambling/sefinek.hosts.conf
@@ -58,9 +47,7 @@ https://blocklist.sefinek.net/generated/v1/unbound/games/league-of-legends.conf
 https://blocklist.sefinek.net/generated/v1/unbound/games/valorant.conf
 https://blocklist.sefinek.net/generated/v1/unbound/malicious/AssoEchap/stalkerware-indicators.fork.conf
 https://blocklist.sefinek.net/generated/v1/unbound/malicious/bigdargon/hostsVN.fork.conf
-https://blocklist.sefinek.net/generated/v1/unbound/malicious/blocklistproject/malware.fork.conf
 https://blocklist.sefinek.net/generated/v1/unbound/malicious/DandelionSprout-AntiMalwareHosts.fork.conf
-https://blocklist.sefinek.net/generated/v1/unbound/malicious/disconnectme/simple-malvertising.fork.conf
 https://blocklist.sefinek.net/generated/v1/unbound/malicious/malware-filter/urlhaus-filter-hosts-online.fork.conf
 https://blocklist.sefinek.net/generated/v1/unbound/malicious/phishing.conf
 https://blocklist.sefinek.net/generated/v1/unbound/malicious/quidsup/notrack-malware.fork.conf
@@ -68,18 +55,15 @@ https://blocklist.sefinek.net/generated/v1/unbound/malicious/reported-by-norton.
 https://blocklist.sefinek.net/generated/v1/unbound/malicious/RPiList/Malware.fork.conf
 https://blocklist.sefinek.net/generated/v1/unbound/malicious/sefinek.hosts.conf
 https://blocklist.sefinek.net/generated/v1/unbound/malicious/ShadowWhisperer/malware.fork.conf
-https://blocklist.sefinek.net/generated/v1/unbound/malicious/Spam404/main-blacklist.fork.conf
 https://blocklist.sefinek.net/generated/v1/unbound/malicious/web-attacks.conf
 https://blocklist.sefinek.net/generated/v1/unbound/other/polish-blocklists/cert.pl/domains-hosts.fork.conf
 https://blocklist.sefinek.net/generated/v1/unbound/other/polish-blocklists/MajkiIT/hostfile.fork.conf
 https://blocklist.sefinek.net/generated/v1/unbound/other/polish-blocklists/PolishFiltersTeam/KADhosts.fork.conf
 https://blocklist.sefinek.net/generated/v1/unbound/other/StevenBlack/hosts.fork.conf
-https://blocklist.sefinek.net/generated/v1/unbound/phishing/blocklistproject/phishing.fork.conf
-https://blocklist.sefinek.net/generated/v1/unbound/phishing/Dogino/Discord-Phishing-URLs-phishing.fork.conf
 https://blocklist.sefinek.net/generated/v1/unbound/phishing/phishing.army/blocklist-extended.fork.conf
 https://blocklist.sefinek.net/generated/v1/unbound/phishing/RPiList/Phishing-Angriffe.fork.conf
-https://blocklist.sefinek.net/generated/v1/unbound/piracy/blocklistproject/piracy.fork.conf
-https://blocklist.sefinek.net/generated/v1/unbound/porn/blocklistproject/porn.fork.conf
+https://blocklist.sefinek.net/generated/v1/unbound/phishing/sefinek.hosts.conf
+https://blocklist.sefinek.net/generated/v1/unbound/piracy/sefinek.hosts.conf
 https://blocklist.sefinek.net/generated/v1/unbound/porn/hagezi/nsfw-onlydomains.fork.conf
 https://blocklist.sefinek.net/generated/v1/unbound/porn/oisd/nsfw.fork.conf
 https://blocklist.sefinek.net/generated/v1/unbound/porn/sefinek.hosts.conf
@@ -87,12 +71,7 @@ https://blocklist.sefinek.net/generated/v1/unbound/porn/sefinek.hosts2.conf
 https://blocklist.sefinek.net/generated/v1/unbound/porn/ShadowWhisperer/adult.fork.conf
 https://blocklist.sefinek.net/generated/v1/unbound/porn/Sinfonietta/pornography-hosts.fork.conf
 https://blocklist.sefinek.net/generated/v1/unbound/porn/StevenBlack/porn.fork.conf
-https://blocklist.sefinek.net/generated/v1/unbound/ransomware/blocklistproject/ransomware.fork.conf
-https://blocklist.sefinek.net/generated/v1/unbound/redirect/blocklistproject/redirect.fork.conf
-https://blocklist.sefinek.net/generated/v1/unbound/scam/blocklistproject/scam.fork.conf
-https://blocklist.sefinek.net/generated/v1/unbound/scam/Dogino/Discord-Phishing-URLs-scam.fork.conf
 https://blocklist.sefinek.net/generated/v1/unbound/scam/durablenapkin/scamblocklist.fork.conf
-https://blocklist.sefinek.net/generated/v1/unbound/scam/jarelllama/scam.fork.conf
 https://blocklist.sefinek.net/generated/v1/unbound/scam/sefinek.hosts.conf
 https://blocklist.sefinek.net/generated/v1/unbound/scam/ShadowWhisperer/scam.fork.conf
 https://blocklist.sefinek.net/generated/v1/unbound/sites/gamebanana.conf
@@ -115,6 +94,5 @@ https://blocklist.sefinek.net/generated/v1/unbound/tracking-and-telemetry/neodev
 https://blocklist.sefinek.net/generated/v1/unbound/tracking-and-telemetry/quidsup/trackers-hosts.fork.conf
 https://blocklist.sefinek.net/generated/v1/unbound/tracking-and-telemetry/sefinek.hosts.conf
 https://blocklist.sefinek.net/generated/v1/unbound/tracking-and-telemetry/ShadowWhisperer/tracking.fork.conf
-https://blocklist.sefinek.net/generated/v1/unbound/useless-websites/jarelllama/parked-domains.fork.conf
 https://blocklist.sefinek.net/generated/v1/unbound/useless-websites/sefinek.hosts.conf
 ```
