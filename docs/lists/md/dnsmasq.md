@@ -4,7 +4,7 @@
     <h1>📝 Default blocklist collection (Dnsmasq)</h1>
     <p>
         📄 » <b>Format: server=/domain.tld/</b><br>
-        📥 » <b>Last update: 14.04.2026 / DD.MM.YYYY</b><br>
+        📥 » <b>Last update: 01.12.2026 / DD.MM.YYYY</b><br>
         ⭐ » <b>Mark this repository with a star if you find it useful.</b>
     </p>
 </div>
@@ -14,12 +14,7 @@
 <br>
 
 ```
-https://blocklist.sefinek.net/generated/v1/dnsmasq/abuse/blocklistproject/hosts.fork.txt
-https://blocklist.sefinek.net/generated/v1/dnsmasq/abuse/urlhaus.abuse.ch/hostfile.fork.txt
-https://blocklist.sefinek.net/generated/v1/dnsmasq/ads/adaway/hosts.fork.txt
-https://blocklist.sefinek.net/generated/v1/dnsmasq/ads/blocklistproject/hosts.fork.txt
 https://blocklist.sefinek.net/generated/v1/dnsmasq/ads/craiu/mobiletrackers.fork.txt
-https://blocklist.sefinek.net/generated/v1/dnsmasq/ads/crazy-max/spy.fork.txt
 https://blocklist.sefinek.net/generated/v1/dnsmasq/ads/DandelionSprout.GameConsoleAdblockList.txt
 https://blocklist.sefinek.net/generated/v1/dnsmasq/ads/disconnectme/simple-ad.fork.txt
 https://blocklist.sefinek.net/generated/v1/dnsmasq/ads/firebog/AdguardDNS.fork.txt
@@ -34,20 +29,14 @@ https://blocklist.sefinek.net/generated/v1/dnsmasq/ads/yoyo/ads-trackers-etc.for
 https://blocklist.sefinek.net/generated/v1/dnsmasq/amp/ente-dev/google-amp-hosts.fork.txt
 https://blocklist.sefinek.net/generated/v1/dnsmasq/crypto/cryptojacking/firebog/Prigent/Crypto.fork.txt
 https://blocklist.sefinek.net/generated/v1/dnsmasq/crypto/cryptojacking/hoshsadiq/adblock-nocoin-list.fork.txt
-https://blocklist.sefinek.net/generated/v1/dnsmasq/crypto/cryptojacking/Snota418/Crypto-streams.fork.txt
 https://blocklist.sefinek.net/generated/v1/dnsmasq/dating-services/sefinek.hosts.txt
 https://blocklist.sefinek.net/generated/v1/dnsmasq/dating-services/ShadowWhisperer/dating.fork.txt
-https://blocklist.sefinek.net/generated/v1/dnsmasq/dead-domains/jarelllama/dead-domains.fork.txt
-https://blocklist.sefinek.net/generated/v1/dnsmasq/drugs/blocklistproject/drugs.fork.txt
 https://blocklist.sefinek.net/generated/v1/dnsmasq/extensions/hagezi/pro.fork.txt
 https://blocklist.sefinek.net/generated/v1/dnsmasq/extensions/MajkiIT/adguard-host.fork.txt
 https://blocklist.sefinek.net/generated/v1/dnsmasq/extensions/MajkiIT/easy-privacy-host.fork.txt
 https://blocklist.sefinek.net/generated/v1/dnsmasq/extensions/oisd/big.fork.txt
-https://blocklist.sefinek.net/generated/v1/dnsmasq/extensions/r-a-y/AdguardApps.fork.txt
 https://blocklist.sefinek.net/generated/v1/dnsmasq/extensions/r-a-y/AdguardMobileSpyware.fork.txt
 https://blocklist.sefinek.net/generated/v1/dnsmasq/fakenews/StevenBlack/hosts.fork.txt
-https://blocklist.sefinek.net/generated/v1/dnsmasq/fraud/blocklistproject/hosts.fork.txt
-https://blocklist.sefinek.net/generated/v1/dnsmasq/gambling/blocklistproject/hosts.fork.txt
 https://blocklist.sefinek.net/generated/v1/dnsmasq/gambling/hagezi/gambling-onlydomains.fork.txt
 https://blocklist.sefinek.net/generated/v1/dnsmasq/gambling/MajkiIT/gambling-hosts.fork.txt
 https://blocklist.sefinek.net/generated/v1/dnsmasq/gambling/sefinek.hosts.txt
@@ -58,9 +47,7 @@ https://blocklist.sefinek.net/generated/v1/dnsmasq/games/league-of-legends.txt
 https://blocklist.sefinek.net/generated/v1/dnsmasq/games/valorant.txt
 https://blocklist.sefinek.net/generated/v1/dnsmasq/malicious/AssoEchap/stalkerware-indicators.fork.txt
 https://blocklist.sefinek.net/generated/v1/dnsmasq/malicious/bigdargon/hostsVN.fork.txt
-https://blocklist.sefinek.net/generated/v1/dnsmasq/malicious/blocklistproject/malware.fork.txt
 https://blocklist.sefinek.net/generated/v1/dnsmasq/malicious/DandelionSprout-AntiMalwareHosts.fork.txt
-https://blocklist.sefinek.net/generated/v1/dnsmasq/malicious/disconnectme/simple-malvertising.fork.txt
 https://blocklist.sefinek.net/generated/v1/dnsmasq/malicious/malware-filter/urlhaus-filter-hosts-online.fork.txt
 https://blocklist.sefinek.net/generated/v1/dnsmasq/malicious/phishing.txt
 https://blocklist.sefinek.net/generated/v1/dnsmasq/malicious/quidsup/notrack-malware.fork.txt
@@ -68,18 +55,15 @@ https://blocklist.sefinek.net/generated/v1/dnsmasq/malicious/reported-by-norton.
 https://blocklist.sefinek.net/generated/v1/dnsmasq/malicious/RPiList/Malware.fork.txt
 https://blocklist.sefinek.net/generated/v1/dnsmasq/malicious/sefinek.hosts.txt
 https://blocklist.sefinek.net/generated/v1/dnsmasq/malicious/ShadowWhisperer/malware.fork.txt
-https://blocklist.sefinek.net/generated/v1/dnsmasq/malicious/Spam404/main-blacklist.fork.txt
 https://blocklist.sefinek.net/generated/v1/dnsmasq/malicious/web-attacks.txt
 https://blocklist.sefinek.net/generated/v1/dnsmasq/other/polish-blocklists/cert.pl/domains-hosts.fork.txt
 https://blocklist.sefinek.net/generated/v1/dnsmasq/other/polish-blocklists/MajkiIT/hostfile.fork.txt
 https://blocklist.sefinek.net/generated/v1/dnsmasq/other/polish-blocklists/PolishFiltersTeam/KADhosts.fork.txt
 https://blocklist.sefinek.net/generated/v1/dnsmasq/other/StevenBlack/hosts.fork.txt
-https://blocklist.sefinek.net/generated/v1/dnsmasq/phishing/blocklistproject/phishing.fork.txt
-https://blocklist.sefinek.net/generated/v1/dnsmasq/phishing/Dogino/Discord-Phishing-URLs-phishing.fork.txt
 https://blocklist.sefinek.net/generated/v1/dnsmasq/phishing/phishing.army/blocklist-extended.fork.txt
 https://blocklist.sefinek.net/generated/v1/dnsmasq/phishing/RPiList/Phishing-Angriffe.fork.txt
-https://blocklist.sefinek.net/generated/v1/dnsmasq/piracy/blocklistproject/piracy.fork.txt
-https://blocklist.sefinek.net/generated/v1/dnsmasq/porn/blocklistproject/porn.fork.txt
+https://blocklist.sefinek.net/generated/v1/dnsmasq/phishing/sefinek.hosts.txt
+https://blocklist.sefinek.net/generated/v1/dnsmasq/piracy/sefinek.hosts.txt
 https://blocklist.sefinek.net/generated/v1/dnsmasq/porn/hagezi/nsfw-onlydomains.fork.txt
 https://blocklist.sefinek.net/generated/v1/dnsmasq/porn/oisd/nsfw.fork.txt
 https://blocklist.sefinek.net/generated/v1/dnsmasq/porn/sefinek.hosts.txt
@@ -87,12 +71,7 @@ https://blocklist.sefinek.net/generated/v1/dnsmasq/porn/sefinek.hosts2.txt
 https://blocklist.sefinek.net/generated/v1/dnsmasq/porn/ShadowWhisperer/adult.fork.txt
 https://blocklist.sefinek.net/generated/v1/dnsmasq/porn/Sinfonietta/pornography-hosts.fork.txt
 https://blocklist.sefinek.net/generated/v1/dnsmasq/porn/StevenBlack/porn.fork.txt
-https://blocklist.sefinek.net/generated/v1/dnsmasq/ransomware/blocklistproject/ransomware.fork.txt
-https://blocklist.sefinek.net/generated/v1/dnsmasq/redirect/blocklistproject/redirect.fork.txt
-https://blocklist.sefinek.net/generated/v1/dnsmasq/scam/blocklistproject/scam.fork.txt
-https://blocklist.sefinek.net/generated/v1/dnsmasq/scam/Dogino/Discord-Phishing-URLs-scam.fork.txt
 https://blocklist.sefinek.net/generated/v1/dnsmasq/scam/durablenapkin/scamblocklist.fork.txt
-https://blocklist.sefinek.net/generated/v1/dnsmasq/scam/jarelllama/scam.fork.txt
 https://blocklist.sefinek.net/generated/v1/dnsmasq/scam/sefinek.hosts.txt
 https://blocklist.sefinek.net/generated/v1/dnsmasq/scam/ShadowWhisperer/scam.fork.txt
 https://blocklist.sefinek.net/generated/v1/dnsmasq/sites/gamebanana.txt
@@ -115,6 +94,5 @@ https://blocklist.sefinek.net/generated/v1/dnsmasq/tracking-and-telemetry/neodev
 https://blocklist.sefinek.net/generated/v1/dnsmasq/tracking-and-telemetry/quidsup/trackers-hosts.fork.txt
 https://blocklist.sefinek.net/generated/v1/dnsmasq/tracking-and-telemetry/sefinek.hosts.txt
 https://blocklist.sefinek.net/generated/v1/dnsmasq/tracking-and-telemetry/ShadowWhisperer/tracking.fork.txt
-https://blocklist.sefinek.net/generated/v1/dnsmasq/useless-websites/jarelllama/parked-domains.fork.txt
 https://blocklist.sefinek.net/generated/v1/dnsmasq/useless-websites/sefinek.hosts.txt
 ```
