@@ -1,5 +1,5 @@
 $TTL 300
-@ SOA localhost. root.localhost. 2026112919 43200 3600 259200 300
+@ SOA localhost. root.localhost. 2026120200 43200 3600 259200 300
   NS  localhost.
 ;       _____   ______   ______   _____   _   _   ______   _  __        ____    _         ____     _____   _  __  _        _____    _____   _______
 ;      / ____| |  ____| |  ____| |_   _| | \ | | |  ____| | |/ /       |  _ \  | |       / __ \   / ____| | |/ / | |      |_   _|  / ____| |__   __|
@@ -9,12 +9,12 @@ $TTL 300
 ;     |_____/  |______| |_|      |_____| |_| \_| |______| |_|\_\       |____/  |______|  \____/   \_____| |_|\_\ |______| |_____| |_____/     |_|
 ;
 ; Title: MVPS Hosts / Yoyo Ads & Trackers
-; Entries: 3,566 domains
+; Entries: 3,569 domains
 ; Source: https://pgl.yoyo.org/adservers/serverlist.php?hostformat=hosts&mimetype=plaintext&useip=0.0.0.0
 ; License: Unknown, check the source
 ; Format: RPZ
 ; Expires: 1 day
-; Last updated: November 29, 2026 at 7:53 PM UTC | 2026-11-29T19:53:37.059Z
+; Last updated: December 2, 2026 at 12:57 AM UTC | 2026-12-02T00:57:24.007Z
 ;
 ; This file is part of the Sefinek Blocklist Collection, maintained by Sefinek.
 ; Homepage: https://blocklist.sefinek.net
@@ -1668,8 +1668,12 @@ agencysignals.com CNAME .
 *.agencysignals.com CNAME .
 agkn.com CNAME .
 *.agkn.com CNAME .
+agt.p.360.cn CNAME .
+*.agt.p.360.cn CNAME .
 ah-ha.com CNAME .
 *.ah-ha.com CNAME .
+ahacdn.me CNAME .
+*.ahacdn.me CNAME .
 ahalogy.com CNAME .
 *.ahalogy.com CNAME .
 aheadday.com CNAME .
@@ -5760,6 +5764,8 @@ servethis.com CNAME .
 *.servethis.com CNAME .
 services.hearstmags.com CNAME .
 *.services.hearstmags.com CNAME .
+session-replay.browser-intake-datadoghq.com CNAME .
+*.session-replay.browser-intake-datadoghq.com CNAME .
 session.bugsnag.kindle.amazon.dev CNAME .
 *.session.bugsnag.kindle.amazon.dev CNAME .
 sessioncam.com CNAME .
