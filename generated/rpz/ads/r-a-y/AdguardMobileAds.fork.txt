@@ -1,5 +1,5 @@
 $TTL 300
-@ SOA localhost. root.localhost. 2026112206 43200 3600 259200 300
+@ SOA localhost. root.localhost. 2026120301 43200 3600 259200 300
   NS  localhost.
 ;       _____   ______   ______   _____   _   _   ______   _  __        ____    _         ____     _____   _  __  _        _____    _____   _______
 ;      / ____| |  ____| |  ____| |_   _| | \ | | |  ____| | |/ /       |  _ \  | |       / __ \   / ____| | |/ / | |      |_   _|  / ____| |__   __|
@@ -9,12 +9,12 @@ $TTL 300
 ;     |_____/  |______| |_|      |_____| |_| \_| |______| |_|\_\       |____/  |______|  \____/   \_____| |_|\_\ |______| |_____| |_____/     |_|
 ;
 ; Title: AdGuard Mobile Ads Blocklist
-; Entries: 935 domains
+; Entries: 938 domains
 ; Source: https://raw.githubusercontent.com/r-a-y/mobile-hosts/master/AdguardMobileAds.txt
 ; License: Unknown, check the source
 ; Format: RPZ
 ; Expires: 1 day
-; Last updated: November 22, 2026 at 6:11 AM UTC | 2026-11-22T06:11:19.627Z
+; Last updated: December 3, 2026 at 1:30 AM UTC | 2026-12-03T01:30:58.561Z
 ;
 ; This file is part of the Sefinek Blocklist Collection, maintained by Sefinek.
 ; Homepage: https://blocklist.sefinek.net
@@ -1852,6 +1852,12 @@ cloudads-a.akamaihd.net CNAME .
 *.cloudads-a.akamaihd.net CNAME .
 https-filtering-check.adtidy.org CNAME .
 *.https-filtering-check.adtidy.org CNAME .
+adimage.bwton.com CNAME .
+*.adimage.bwton.com CNAME .
+adwangmail.com CNAME .
+*.adwangmail.com CNAME .
+bid.buluken.com CNAME .
+*.bid.buluken.com CNAME .
 api.plyair.com CNAME .
 *.api.plyair.com CNAME .
 gamaibids.com CNAME .
