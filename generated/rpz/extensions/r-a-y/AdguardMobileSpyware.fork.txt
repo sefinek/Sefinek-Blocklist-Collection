@@ -1,5 +1,5 @@
 $TTL 300
-@ SOA localhost. root.localhost. 2026112716 43200 3600 259200 300
+@ SOA localhost. root.localhost. 2026120403 43200 3600 259200 300
   NS  localhost.
 ;       _____   ______   ______   _____   _   _   ______   _  __        ____    _         ____     _____   _  __  _        _____    _____   _______
 ;      / ____| |  ____| |  ____| |_   _| | \ | | |  ____| | |/ /       |  _ \  | |       / __ \   / ____| | |/ / | |      |_   _|  / ____| |__   __|
@@ -9,12 +9,12 @@ $TTL 300
 ;     |_____/  |______| |_|      |_____| |_| \_| |______| |_|\_\       |____/  |______|  \____/   \_____| |_|\_\ |______| |_____| |_____/     |_|
 ;
 ; Title: AdGuard Mobile Spyware Blocklist
-; Entries: 1,141 domains
+; Entries: 1,127 domains
 ; Source: https://raw.githubusercontent.com/r-a-y/mobile-hosts/master/AdguardMobileSpyware.txt
 ; License: Unknown, check the source
 ; Format: RPZ
 ; Expires: 1 day
-; Last updated: November 27, 2026 at 4:02 PM UTC | 2026-11-27T16:02:47.862Z
+; Last updated: December 4, 2026 at 3:53 AM UTC | 2026-12-04T03:53:03.880Z
 ;
 ; This file is part of the Sefinek Blocklist Collection, maintained by Sefinek.
 ; Homepage: https://blocklist.sefinek.net
@@ -214,8 +214,6 @@ co.vaicore.xyz CNAME .
 *.co.vaicore.xyz CNAME .
 int.akisinn.info CNAME .
 *.int.akisinn.info CNAME .
-int.akisinn.me CNAME .
-*.int.akisinn.me CNAME .
 int.akisinn.site CNAME .
 *.int.akisinn.site CNAME .
 int.dewrain.life CNAME .
@@ -230,12 +228,12 @@ int.vaicore.store CNAME .
 *.int.vaicore.store CNAME .
 int.vaicore.xyz CNAME .
 *.int.vaicore.xyz CNAME .
-int.vlancaa.site CNAME .
-*.int.vlancaa.site CNAME .
 int.vlancaa.fun CNAME .
 *.int.vlancaa.fun CNAME .
 tok.vaicore.xyz CNAME .
 *.tok.vaicore.xyz CNAME .
+model-api.learnings.ai CNAME .
+*.model-api.learnings.ai CNAME .
 appmetrica.sovcombank.ru CNAME .
 *.appmetrica.sovcombank.ru CNAME .
 pp3-sdkdata-v2.profilepassport.jp CNAME .
@@ -552,8 +550,6 @@ vsn-analytics.aparentmedia.com CNAME .
 *.vsn-analytics.aparentmedia.com CNAME .
 ihmonitor.luckincoffee.us CNAME .
 *.ihmonitor.luckincoffee.us CNAME .
-use-trk.monetune.com CNAME .
-*.use-trk.monetune.com CNAME .
 telemetry.sdk.inmobi.com CNAME .
 *.telemetry.sdk.inmobi.com CNAME .
 unisdk.proxima.nie.easebar.com CNAME .
@@ -588,8 +584,6 @@ iguazu.doordash.com CNAME .
 *.iguazu.doordash.com CNAME .
 otel-mobile.doordash.com CNAME .
 *.otel-mobile.doordash.com CNAME .
-stat.apfgexfusion.com CNAME .
-*.stat.apfgexfusion.com CNAME .
 event.bigkeyboardeasyphone.com CNAME .
 *.event.bigkeyboardeasyphone.com CNAME .
 events-api.lyrebirdstudio.net CNAME .
@@ -660,8 +654,6 @@ log.wigoliv.work CNAME .
 *.log.wigoliv.work CNAME .
 tracking.affattr.com CNAME .
 *.tracking.affattr.com CNAME .
-log.suddenclean.com CNAME .
-*.log.suddenclean.com CNAME .
 infinario.com CNAME .
 *.infinario.com CNAME .
 log.phonefreshfix.live CNAME .
@@ -972,8 +964,6 @@ logs.nebulahoroscope.com CNAME .
 *.logs.nebulahoroscope.com CNAME .
 braveglobal.tv CNAME .
 *.braveglobal.tv CNAME .
-mssdk-boot.cpacutapi.com CNAME .
-*.mssdk-boot.cpacutapi.com CNAME .
 collect.ureca-lab.com CNAME .
 *.collect.ureca-lab.com CNAME .
 api.abcsinsights.com CNAME .
@@ -1118,8 +1108,6 @@ ads-image.production-public.tubi.io CNAME .
 *.ads-image.production-public.tubi.io CNAME .
 user-signals.production-public.tubi.io CNAME .
 *.user-signals.production-public.tubi.io CNAME .
-mob2.healthtrackergroup.com CNAME .
-*.mob2.healthtrackergroup.com CNAME .
 insights-categorizer-noneu.truecaller.com CNAME .
 *.insights-categorizer-noneu.truecaller.com CNAME .
 event-dot-learning-piano.appspot.com CNAME .
@@ -1130,8 +1118,6 @@ amplitude.life360.com CNAME .
 *.amplitude.life360.com CNAME .
 events.swiftlycontent.net CNAME .
 *.events.swiftlycontent.net CNAME .
-log.cleandesigner.live CNAME .
-*.log.cleandesigner.live CNAME .
 mob2.healthapplines.com CNAME .
 *.mob2.healthapplines.com CNAME .
 client-telemetry.hingeprod.net CNAME .
@@ -1170,8 +1156,6 @@ log-verify.mob.com CNAME .
 *.log-verify.mob.com CNAME .
 app-analytics-services.com CNAME .
 *.app-analytics-services.com CNAME .
-sg.log.ulivetv.net CNAME .
-*.sg.log.ulivetv.net CNAME .
 events.funnelish.com CNAME .
 *.events.funnelish.com CNAME .
 analytics.app.funnelish.com CNAME .
@@ -1234,10 +1218,6 @@ us-east-1.paa-reporting-advertising.amazon CNAME .
 *.us-east-1.paa-reporting-advertising.amazon CNAME .
 analytics.nianticlabs.com CNAME .
 *.analytics.nianticlabs.com CNAME .
-tracker.ulivetv.net CNAME .
-*.tracker.ulivetv.net CNAME .
-trackernew.ulivetv.net CNAME .
-*.trackernew.ulivetv.net CNAME .
 gamestats.easybrain.com CNAME .
 *.gamestats.easybrain.com CNAME .
 am.yahoo.co.jp CNAME .
@@ -1280,8 +1260,6 @@ events.betterhelp.com CNAME .
 *.events.betterhelp.com CNAME .
 analytics-gateway.delta.dp.lightricks.com CNAME .
 *.analytics-gateway.delta.dp.lightricks.com CNAME .
-log.bloodsugars.live CNAME .
-*.log.bloodsugars.live CNAME .
 logservice1.dbankcloud.cn CNAME .
 *.logservice1.dbankcloud.cn CNAME .
 open.oneplus.net CNAME .
@@ -1962,14 +1940,8 @@ gcm.ksmobile.com CNAME .
 *.gcm.ksmobile.com CNAME .
 ninja.onap.io CNAME .
 *.ninja.onap.io CNAME .
-sdk.stats-locations.com CNAME .
-*.sdk.stats-locations.com CNAME .
 config.safedk.com CNAME .
 *.config.safedk.com CNAME .
-elephantdata.net CNAME .
-*.elephantdata.net CNAME .
-sdks.stats-locations.com CNAME .
-*.sdks.stats-locations.com CNAME .
 imp.startappservice.com CNAME .
 *.imp.startappservice.com CNAME .
 ploy.batmobi.net CNAME .
