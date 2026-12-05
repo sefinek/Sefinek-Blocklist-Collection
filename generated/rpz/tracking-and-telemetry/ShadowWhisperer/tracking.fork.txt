@@ -1,5 +1,5 @@
 $TTL 300
-@ SOA localhost. root.localhost. 2026120505 43200 3600 259200 300
+@ SOA localhost. root.localhost. 2026120515 43200 3600 259200 300
   NS  localhost.
 ;       _____   ______   ______   _____   _   _   ______   _  __        ____    _         ____     _____   _  __  _        _____    _____   _______
 ;      / ____| |  ____| |  ____| |_   _| | \ | | |  ____| | |/ /       |  _ \  | |       / __ \   / ____| | |/ / | |      |_   _|  / ____| |__   __|
@@ -9,12 +9,12 @@ $TTL 300
 ;     |_____/  |______| |_|      |_____| |_| \_| |______| |_|\_\       |____/  |______|  \____/   \_____| |_|\_\ |______| |_____| |_____/     |_|
 ;
 ; Title: ShadowWhisperer Tracking Blocklist
-; Entries: 134,487 domains
+; Entries: 134,483 domains
 ; Source: https://raw.githubusercontent.com/ShadowWhisperer/BlockLists/master/Lists/Tracking
 ; License: Unknown, check the source
 ; Format: RPZ
 ; Expires: 1 day
-; Last updated: December 5, 2026 at 5:40 AM UTC | 2026-12-05T05:40:40.269Z
+; Last updated: December 5, 2026 at 3:03 PM UTC | 2026-12-05T15:03:47.271Z
 ;
 ; This file is part of the Sefinek Blocklist Collection, maintained by Sefinek.
 ; Homepage: https://blocklist.sefinek.net
@@ -9386,6 +9386,8 @@ analytics.163.com CNAME .
 *.analytics.163.com CNAME .
 analytics.16e.be CNAME .
 *.analytics.16e.be CNAME .
+analytics16-normal-useast8.tiktokw.us CNAME .
+*.analytics16-normal-useast8.tiktokw.us CNAME .
 analytics.1789.fr CNAME .
 *.analytics.1789.fr CNAME .
 analytics.17k.com CNAME .
@@ -34300,6 +34302,8 @@ analytics.vivun.com CNAME .
 *.analytics.vivun.com CNAME .
 analytics.vivy.app CNAME .
 *.analytics.vivy.app CNAME .
+analytics.vixcloud.cc CNAME .
+*.analytics.vixcloud.cc CNAME .
 analytics.vixio.support CNAME .
 *.analytics.vixio.support CNAME .
 analytics.vizcart.io CNAME .
@@ -150390,14 +150394,6 @@ optimizeanalytics.com CNAME .
 *.optimizeanalytics.com CNAME .
 optimize.eneatec.com CNAME .
 *.optimize.eneatec.com CNAME .
-optimize.ly CNAME .
-*.optimize.ly CNAME .
-optimizely.com CNAME .
-*.optimizely.com CNAME .
-optimizely.co.uk CNAME .
-*.optimizely.co.uk CNAME .
-optimizely-edge.com CNAME .
-*.optimizely-edge.com CNAME .
 optimizely.samsara.com CNAME .
 *.optimizely.samsara.com CNAME .
 optimizely.wsj.com CNAME .
@@ -170340,10 +170336,6 @@ report.tantanapp.com CNAME .
 *.report.tantanapp.com CNAME .
 report-uri.cloudflare.com CNAME .
 *.report-uri.cloudflare.com CNAME .
-report-uri.com CNAME .
-*.report-uri.com CNAME .
-report-uri.io CNAME .
-*.report-uri.io CNAME .
 reportus.parallels.com CNAME .
 *.reportus.parallels.com CNAME .
 report.voltreffer.media CNAME .
