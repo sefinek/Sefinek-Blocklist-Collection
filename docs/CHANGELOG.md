@@ -7,6 +7,18 @@ It is also the place where you can suggest new lists, report bugs or false posit
 The project follows semantic versioning. Thank you for using Sefinek Blocklists!
 
 
+## Version 0.25.0 from 05.12.2026
+1. Removed `sites/youtube-extended.txt`. Its old URLs now redirect to `sites/youtube.txt`.
+2. Expanded `sites/youtube.txt` from 51 to 540 entries, including country-specific domains, YouTube Kids domains, and missing subdomains and API domains.
+3. Fixed redirects for legacy Unbound `.conf` URLs.
+4. Added DNSBunker CTI and PhishDestroy, along with optional ShadowWhisperer blocklists for AI, cryptocurrency, and remote access services. Retired outdated sources and updated the blocklist documentation.
+5. Blocklists without an active source are now automatically marked as deprecated. If a download fails or returns an empty list or an HTML page, the previous copy is kept.
+6. Removed the Skype blocklist, cleaned up both Steam blocklists, and expanded the tracking blocklist to include services such as FullStory, Hotjar, and Microsoft Clarity. Also updated the allowlist.
+7. Moved cache route management to the Cloudflare API. After an emergency shutdown, routes are restored in batches starting the next UTC day, once usage drops below the warning threshold.
+8. Moved WebSocket connections to `/ws` on the application's port and added `Origin` header validation. Pinned Chart.js to version 4.6.2 with subresource integrity checks.
+9. Other improvements and refinements.
+
+
 ## Version 0.24.0 from 12.09.2026
 1. Enabled edge caching on Cloudflare for the most popular blocklist files (`/generated/v1/*.txt`/`.conf`) - typical, smaller lists now download **~80% faster** (about 5x), especially for users geographically far from the main server (New York). Very large files (70-100 MB) benefit too, though less noticeably, since at that size client bandwidth becomes the bottleneck rather than distance to the origin.
 2. Download statistics remain 100% accurate regardless of whether a file was served from the edge cache or directly from the origin.
