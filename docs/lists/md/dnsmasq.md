@@ -4,7 +4,7 @@
     <h1>📝 Default blocklist collection (Dnsmasq)</h1>
     <p>
         📄 » <b>Format: server=/domain.tld/</b><br>
-        📥 » <b>Last update: 01.12.2026 / DD.MM.YYYY</b><br>
+        📥 » <b>Last update: 05.12.2026 / DD.MM.YYYY</b><br>
         ⭐ » <b>Mark this repository with a star if you find it useful.</b>
     </p>
 </div>
@@ -48,6 +48,7 @@ https://blocklist.sefinek.net/generated/v1/dnsmasq/games/valorant.txt
 https://blocklist.sefinek.net/generated/v1/dnsmasq/malicious/AssoEchap/stalkerware-indicators.fork.txt
 https://blocklist.sefinek.net/generated/v1/dnsmasq/malicious/bigdargon/hostsVN.fork.txt
 https://blocklist.sefinek.net/generated/v1/dnsmasq/malicious/DandelionSprout-AntiMalwareHosts.fork.txt
+https://blocklist.sefinek.net/generated/v1/dnsmasq/malicious/DNSBunker/cti.fork.txt
 https://blocklist.sefinek.net/generated/v1/dnsmasq/malicious/malware-filter/urlhaus-filter-hosts-online.fork.txt
 https://blocklist.sefinek.net/generated/v1/dnsmasq/malicious/phishing.txt
 https://blocklist.sefinek.net/generated/v1/dnsmasq/malicious/quidsup/notrack-malware.fork.txt
@@ -60,6 +61,7 @@ https://blocklist.sefinek.net/generated/v1/dnsmasq/other/polish-blocklists/cert.
 https://blocklist.sefinek.net/generated/v1/dnsmasq/other/polish-blocklists/MajkiIT/hostfile.fork.txt
 https://blocklist.sefinek.net/generated/v1/dnsmasq/other/polish-blocklists/PolishFiltersTeam/KADhosts.fork.txt
 https://blocklist.sefinek.net/generated/v1/dnsmasq/other/StevenBlack/hosts.fork.txt
+https://blocklist.sefinek.net/generated/v1/dnsmasq/phishing/PhishDestroy/content-active.fork.txt
 https://blocklist.sefinek.net/generated/v1/dnsmasq/phishing/phishing.army/blocklist-extended.fork.txt
 https://blocklist.sefinek.net/generated/v1/dnsmasq/phishing/RPiList/Phishing-Angriffe.fork.txt
 https://blocklist.sefinek.net/generated/v1/dnsmasq/phishing/sefinek.hosts.txt

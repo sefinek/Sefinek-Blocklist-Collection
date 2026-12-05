@@ -4,7 +4,7 @@
     <h1>📝 Default blocklist collection for Unbound</h1>
     <p>
         📄 » <b>Format: local-zone: "domain.tld." always_nxdomain</b><br>
-        📥 » <b>Last update: 01.12.2026 / DD.MM.YYYY</b><br>
+        📥 » <b>Last update: 05.12.2026 / DD.MM.YYYY</b><br>
         ⭐ » <b>Mark this repository with a star if you find it useful.</b>
     </p>
 </div>
@@ -48,6 +48,7 @@ https://blocklist.sefinek.net/generated/v1/unbound/games/valorant.conf
 https://blocklist.sefinek.net/generated/v1/unbound/malicious/AssoEchap/stalkerware-indicators.fork.conf
 https://blocklist.sefinek.net/generated/v1/unbound/malicious/bigdargon/hostsVN.fork.conf
 https://blocklist.sefinek.net/generated/v1/unbound/malicious/DandelionSprout-AntiMalwareHosts.fork.conf
+https://blocklist.sefinek.net/generated/v1/unbound/malicious/DNSBunker/cti.fork.conf
 https://blocklist.sefinek.net/generated/v1/unbound/malicious/malware-filter/urlhaus-filter-hosts-online.fork.conf
 https://blocklist.sefinek.net/generated/v1/unbound/malicious/phishing.conf
 https://blocklist.sefinek.net/generated/v1/unbound/malicious/quidsup/notrack-malware.fork.conf
@@ -60,6 +61,7 @@ https://blocklist.sefinek.net/generated/v1/unbound/other/polish-blocklists/cert.
 https://blocklist.sefinek.net/generated/v1/unbound/other/polish-blocklists/MajkiIT/hostfile.fork.conf
 https://blocklist.sefinek.net/generated/v1/unbound/other/polish-blocklists/PolishFiltersTeam/KADhosts.fork.conf
 https://blocklist.sefinek.net/generated/v1/unbound/other/StevenBlack/hosts.fork.conf
+https://blocklist.sefinek.net/generated/v1/unbound/phishing/PhishDestroy/content-active.fork.conf
 https://blocklist.sefinek.net/generated/v1/unbound/phishing/phishing.army/blocklist-extended.fork.conf
 https://blocklist.sefinek.net/generated/v1/unbound/phishing/RPiList/Phishing-Angriffe.fork.conf
 https://blocklist.sefinek.net/generated/v1/unbound/phishing/sefinek.hosts.conf

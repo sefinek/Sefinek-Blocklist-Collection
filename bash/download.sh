@@ -14,6 +14,11 @@ readonly urls=(
   "https://v.firebog.net/hosts/Easylist.txt ads/firebog/Easylist.fork.txt"
   "https://v.firebog.net/hosts/Prigent-Ads.txt ads/firebog/Prigent-Ads.fork.txt"
 
+  # Service restrictions (not part of the default collection)
+  "https://raw.githubusercontent.com/ShadowWhisperer/BlockLists/master/Lists/AI ai/ShadowWhisperer/ai.fork.txt"
+  "https://raw.githubusercontent.com/ShadowWhisperer/BlockLists/master/Lists/Cryptocurrency crypto/services/ShadowWhisperer/cryptocurrency.fork.txt"
+  "https://raw.githubusercontent.com/ShadowWhisperer/BlockLists/master/Lists/Remote remote-access/ShadowWhisperer/remote.fork.txt"
+
   # AMP hosts
   "https://ente.dev/api/blocklist/google-amp-hosts amp/ente-dev/google-amp-hosts.fork.txt"
 
@@ -34,15 +39,17 @@ readonly urls=(
   "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/gambling-onlydomains.txt gambling/hagezi/gambling-onlydomains.fork.txt"
 
   # Malicious
+  "https://raw.githubusercontent.com/DNSBunker/CTI/main/domains.txt malicious/DNSBunker/cti.fork.txt"
   "https://gitlab.com/quidsup/notrack-blocklists/raw/master/malware.list malicious/quidsup/notrack-malware.fork.txt"
   "https://malware-filter.gitlab.io/malware-filter/urlhaus-filter-hosts-online.txt malicious/malware-filter/urlhaus-filter-hosts-online.fork.txt"
   "https://raw.githubusercontent.com/AssoEchap/stalkerware-indicators/master/generated/hosts malicious/AssoEchap/stalkerware-indicators.fork.txt"
-  "https://raw.githubusercontent.com/bigdargon/hostsVN/master/hosts malicious/bigdargon/hostsVN.fork.txt"
+  "https://raw.githubusercontent.com/bigdargon/hostsVN/master/extensions/threat/hosts malicious/bigdargon/hostsVN.fork.txt"
   "https://raw.githubusercontent.com/DandelionSprout/adfilt/master/Alternate%20versions%20Anti-Malware%20List/AntiMalwareHosts.txt malicious/DandelionSprout-AntiMalwareHosts.fork.txt"
   "https://raw.githubusercontent.com/RPiList/specials/master/Blocklisten/malware malicious/RPiList/Malware.fork.txt"
   "https://raw.githubusercontent.com/ShadowWhisperer/BlockLists/master/Lists/Malware malicious/ShadowWhisperer/malware.fork.txt"
 
   # Phishing
+  "https://raw.githubusercontent.com/phishdestroy/destroylist/main/dns/content_active.txt phishing/PhishDestroy/content-active.fork.txt"
   "https://phishing.army/download/phishing_army_blocklist_extended.txt phishing/phishing.army/blocklist-extended.fork.txt"
   "https://raw.githubusercontent.com/RPiList/specials/master/Blocklisten/Phishing-Angriffe phishing/RPiList/Phishing-Angriffe.fork.txt"
 
@@ -122,20 +129,16 @@ format_size() {
 download_file() {
   local -r entry="$1"
   local -r download_url="${entry%% *}"
-  local -r relative_path="${entry#* }"
-  local -r full_path="${BASE_OUTPUT_DIR}/${relative_path}"
-  local file_dir
+  local -r full_path="${BASE_OUTPUT_DIR}/${entry#* }"
+  local -r temp_path="${full_path}.tmp"
   local file_size
-  local formatted_size
-  local error_file
-  local error_msg
+  local error_msg=""
 
-  file_dir=$(dirname "$full_path")
-  error_file=$(mktemp -p /dev/shm)
+  mkdir -p "${full_path%/*}"
 
-  mkdir -p "$file_dir"
-
-  if file_size=$(curl \
+  # Download next to the target, so a failed or broken response keeps the previous copy
+  if ! error_msg=$(curl \
+    --fail \
     --silent \
     --show-error \
     --location \
@@ -143,18 +146,22 @@ download_file() {
     --retry "$CURL_RETRY" \
     --retry-delay "$CURL_RETRY_DELAY" \
     --max-time "$CURL_TIMEOUT" \
-    --output "$full_path" \
-    --write-out "%{size_download}" \
-    "$download_url" 2>"$error_file"); then
-
-    formatted_size=$(format_size "$file_size")
-    rm -f "$error_file"
-    echo "SUCCESS|$download_url|$formatted_size|$file_size"
+    --output "$temp_path" \
+    "$download_url" 2>&1); then
+    error_msg="${error_msg##*$'\n'}"
+  elif grep -m 1 -E '[^[:space:]]' "$temp_path" | grep -qE '^[[:space:]]*<'; then
+    error_msg="Received an HTML page instead of a list"
+  elif ! grep -qvE '^[[:space:]]*([#!]|$)' "$temp_path"; then
+    error_msg="The list has no entries"
   else
-    error_msg=$(head -n 1 "$error_file" 2>/dev/null || echo "Unknown error")
-    rm -f "$error_file"
-    echo "FAILED|$download_url|$error_msg"
+    file_size=$(wc -c < "$temp_path")
+    mv -f "$temp_path" "$full_path"
+    echo "SUCCESS|$download_url|$(format_size "$file_size")|$file_size"
+    return
   fi
+
+  rm -f "$temp_path"
+  echo "FAILED|$download_url|$error_msg"
 }
 
 process_result() {
