@@ -1,4 +1,7 @@
 module.exports = {
+	// ── AI ───────────────────────────────────────────────────────────────────
+	'ai/ShadowWhisperer/ai.fork.txt': { title: 'ShadowWhisperer AI Services Blocklist', description: 'Blocks AI assistants and generative AI services.', license: 'Unlicense' },
+
 	// ── Abuse ────────────────────────────────────────────────────────────────
 	'abuse/blocklistproject/hosts.fork.txt': { title: 'Abuse Blocklist' },
 	'abuse/urlhaus.abuse.ch/hostfile.fork.txt': { title: 'URLhaus Malicious Hosts' },
@@ -25,6 +28,7 @@ module.exports = {
 	'crypto/cryptojacking/Snota418/Crypto-streams.fork.txt': { title: 'YouTube Crypto Streams Blocklist' },
 	'crypto/cryptojacking/firebog/Prigent/Crypto.fork.txt': { title: 'Firebog Prigent Crypto Blocklist' },
 	'crypto/cryptojacking/hoshsadiq/adblock-nocoin-list.fork.txt': { title: 'No-Coin Adblock List', license: 'https://mit-license.org' },
+	'crypto/services/ShadowWhisperer/cryptocurrency.fork.txt': { title: 'ShadowWhisperer Cryptocurrency Services Blocklist', description: 'Blocks cryptocurrency exchanges, mining and related services.', license: 'Unlicense' },
 
 	// ── Dating services ──────────────────────────────────────────────────────
 	'dating-services/ShadowWhisperer/dating.fork.txt': { title: 'ShadowWhisperer Dating Blocklist' },
@@ -60,7 +64,8 @@ module.exports = {
 	'malicious/RPiList/Malware.fork.txt': { title: 'RPiList Malware Blocklist' },
 	'malicious/ShadowWhisperer/malware.fork.txt': { title: 'ShadowWhisperer Malware Blocklist' },
 	'malicious/Spam404/main-blacklist.fork.txt': { title: 'Spam404 Main Blacklist' },
-	'malicious/bigdargon/hostsVN.fork.txt': { title: 'HostsVN Malware Blocklist' },
+	'malicious/bigdargon/hostsVN.fork.txt': { title: 'hostsVN Threat Blocklist', license: 'MIT, Copyright (c) 2026 BigDargon - https://github.com/bigdargon/hostsVN/blob/master/LICENSE' },
+	'malicious/DNSBunker/cti.fork.txt': { title: 'DNSBunker CTI', license: 'CC0-1.0' },
 	'malicious/blocklistproject/malware.fork.txt': { title: 'Malware Blocklist' },
 	'malicious/disconnectme/simple-malvertising.fork.txt': { title: 'Disconnect.me Simple Malvertising Blocklist' },
 
@@ -75,9 +80,13 @@ module.exports = {
 	'phishing/RPiList/Phishing-Angriffe.fork.txt': { title: 'RPiList Phishing Blocklist' },
 	'phishing/blocklistproject/phishing.fork.txt': { title: 'Phishing Blocklist' },
 	'phishing/phishing.army/blocklist-extended.fork.txt': { title: 'Phishing Army Extended Blocklist' },
+	'phishing/PhishDestroy/content-active.fork.txt': { title: 'PhishDestroy Primary Content', description: 'Curated phishing domains with verified active HTTP content.', license: 'MIT, Copyright (c) 2019 PhishDestroy - https://github.com/phishdestroy/destroylist/blob/main/LICENSE' },
 
 	// ── Piracy ───────────────────────────────────────────────────────────────
 	'piracy/blocklistproject/piracy.fork.txt': { title: 'Piracy Blocklist' },
+
+	// ── Remote access ────────────────────────────────────────────────────────
+	'remote-access/ShadowWhisperer/remote.fork.txt': { title: 'ShadowWhisperer Remote Access Blocklist', description: 'Blocks remote access and support tools.', license: 'Unlicense' },
 
 	// ── Porn & Adult ─────────────────────────────────────────────────────────
 	'porn/ShadowWhisperer/adult.fork.txt': { title: 'ShadowWhisperer Adult Blocklist' },
