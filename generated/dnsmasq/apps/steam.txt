@@ -7,23 +7,22 @@
 #
 # Title: Block all Steam domains
 # Description: Blocks all Steam-related domains, preventing access via your DNS server to Valve's Steam gaming platform.
-# Entries: 35 domains
+# Entries: 27 domains
 # Author: Sefinek <contact@sefinek.net> (https://sefinek.net)
 # License: CC BY-NC-ND 4.0
 # Format: Dnsmasq
 # Expires: 1 day
-# Last updated: April 18, 2026 at 11:03 PM UTC | 2026-04-18T23:03:04.908Z
+# Last updated: December 5, 2026 at 1:19 PM UTC | 2026-12-05T13:19:24.088Z
 #
 # This file is part of the Sefinek Blocklist Collection, maintained by Sefinek.
 # Homepage: https://blocklist.sefinek.net
 # Report false positives: https://blocklist.sefinek.net/false-positives
 # -------------------------------------------------------------------------------------------------------------------------------------------------------
-server=/akamaihd.net/
-server=/akamaized.net/
 server=/api.steampowered.com/
 server=/avatars.akamai.steamstatic.com/
 server=/avatars.cloudflare.steamstatic.com/
 server=/cdn.akamai.steamstatic.com/
+server=/checkout.steampowered.com/
 server=/community.akamai.steamstatic.com/
 server=/cs.steampowered.com/
 server=/ext1-fra1.steamserver.net/
@@ -32,24 +31,17 @@ server=/forums.steampowered.com/
 server=/help.steampowered.com/
 server=/ipv6check-http.steamserver.net/
 server=/ipv6check-udp.steamserver.net/
-server=/steam-dns.top/
-server=/steam.live/
+server=/login.steampowered.com/
 server=/steamcommunity.com/
 server=/steamcontent.com/
-server=/steamdb.info/
 server=/steamgames.com/
-server=/steamgifts.com/
+server=/steampowered.com/
 server=/steamstatic.com/
 server=/steamusercontent-a.akamaihd.net/
-server=/steamusercontent-a.akamaized.net/
-server=/steamusercontent-a.steamstatic.com/
 server=/steamusercontent.com/
 server=/steamuserimages-a.akamaihd.net/
-server=/steamuserimages-a.akamaized.net/
 server=/store.akamai.steamstatic.com/
 server=/store.steampowered.com/
 server=/test.steampowered.com/
-server=/vortigaunt.steamstat.us/
 server=/www.steamcommunity.com/
-server=/www.steamdb.info/
-server=/www.steamgifts.com/
+server=/www.steampowered.com/

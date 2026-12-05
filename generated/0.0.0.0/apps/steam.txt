@@ -7,23 +7,22 @@
 #
 # Title: Block all Steam domains
 # Description: Blocks all Steam-related domains, preventing access via your DNS server to Valve's Steam gaming platform.
-# Entries: 35 domains
+# Entries: 27 domains
 # Author: Sefinek <contact@sefinek.net> (https://sefinek.net)
 # License: CC BY-NC-ND 4.0
 # Format: 0.0.0.0 before each domain
 # Expires: 1 day
-# Last updated: April 18, 2026 at 11:03 PM UTC | 2026-04-18T23:03:04.880Z
+# Last updated: December 5, 2026 at 1:19 PM UTC | 2026-12-05T13:19:23.868Z
 #
 # This file is part of the Sefinek Blocklist Collection, maintained by Sefinek.
 # Homepage: https://blocklist.sefinek.net
 # Report false positives: https://blocklist.sefinek.net/false-positives
 # -------------------------------------------------------------------------------------------------------------------------------------------------------
-0.0.0.0 akamaihd.net
-0.0.0.0 akamaized.net
 0.0.0.0 api.steampowered.com
 0.0.0.0 avatars.akamai.steamstatic.com
 0.0.0.0 avatars.cloudflare.steamstatic.com
 0.0.0.0 cdn.akamai.steamstatic.com
+0.0.0.0 checkout.steampowered.com
 0.0.0.0 community.akamai.steamstatic.com
 0.0.0.0 cs.steampowered.com
 0.0.0.0 ext1-fra1.steamserver.net
@@ -32,24 +31,17 @@
 0.0.0.0 help.steampowered.com
 0.0.0.0 ipv6check-http.steamserver.net
 0.0.0.0 ipv6check-udp.steamserver.net
-0.0.0.0 steam-dns.top
-0.0.0.0 steam.live
+0.0.0.0 login.steampowered.com
 0.0.0.0 steamcommunity.com
 0.0.0.0 steamcontent.com
-0.0.0.0 steamdb.info
 0.0.0.0 steamgames.com
-0.0.0.0 steamgifts.com
+0.0.0.0 steampowered.com
 0.0.0.0 steamstatic.com
 0.0.0.0 steamusercontent-a.akamaihd.net
-0.0.0.0 steamusercontent-a.akamaized.net
-0.0.0.0 steamusercontent-a.steamstatic.com
 0.0.0.0 steamusercontent.com
 0.0.0.0 steamuserimages-a.akamaihd.net
-0.0.0.0 steamuserimages-a.akamaized.net
 0.0.0.0 store.akamai.steamstatic.com
 0.0.0.0 store.steampowered.com
 0.0.0.0 test.steampowered.com
-0.0.0.0 vortigaunt.steamstat.us
 0.0.0.0 www.steamcommunity.com
-0.0.0.0 www.steamdb.info
-0.0.0.0 www.steamgifts.com
+0.0.0.0 www.steampowered.com

@@ -7,23 +7,22 @@
 !
 ! Title: Block all Steam domains
 ! Description: Blocks all Steam-related domains, preventing access via your DNS server to Valve's Steam gaming platform.
-! Entries: 35 domains
+! Entries: 27 domains
 ! Author: Sefinek <contact@sefinek.net> (https://sefinek.net)
 ! License: CC BY-NC-ND 4.0
 ! Format: AdGuard [adguard.com]
 ! Expires: 1 day
-! Last updated: April 18, 2026 at 11:03 PM UTC | 2026-04-18T23:03:04.951Z
+! Last updated: December 5, 2026 at 1:19 PM UTC | 2026-12-05T13:19:23.869Z
 !
 ! This file is part of the Sefinek Blocklist Collection, maintained by Sefinek.
 ! Homepage: https://blocklist.sefinek.net
 ! Report false positives: https://blocklist.sefinek.net/false-positives
 ! -------------------------------------------------------------------------------------------------------------------------------------------------------
-||akamaihd.net^
-||akamaized.net^
 ||api.steampowered.com^
 ||avatars.akamai.steamstatic.com^
 ||avatars.cloudflare.steamstatic.com^
 ||cdn.akamai.steamstatic.com^
+||checkout.steampowered.com^
 ||community.akamai.steamstatic.com^
 ||cs.steampowered.com^
 ||ext1-fra1.steamserver.net^
@@ -32,24 +31,17 @@
 ||help.steampowered.com^
 ||ipv6check-http.steamserver.net^
 ||ipv6check-udp.steamserver.net^
-||steam-dns.top^
-||steam.live^
+||login.steampowered.com^
 ||steamcommunity.com^
 ||steamcontent.com^
-||steamdb.info^
 ||steamgames.com^
-||steamgifts.com^
+||steampowered.com^
 ||steamstatic.com^
 ||steamusercontent-a.akamaihd.net^
-||steamusercontent-a.akamaized.net^
-||steamusercontent-a.steamstatic.com^
 ||steamusercontent.com^
 ||steamuserimages-a.akamaihd.net^
-||steamuserimages-a.akamaized.net^
 ||store.akamai.steamstatic.com^
 ||store.steampowered.com^
 ||test.steampowered.com^
-||vortigaunt.steamstat.us^
 ||www.steamcommunity.com^
-||www.steamdb.info^
-||www.steamgifts.com^
+||www.steampowered.com^
