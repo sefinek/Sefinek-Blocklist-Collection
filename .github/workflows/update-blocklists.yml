@@ -75,6 +75,9 @@ jobs:
       - name: Update domain counts
         run: node scripts/update-counts.js
 
+      - name: Mark deprecated lists
+        run: node scripts/pipeline/mark-deprecated.js
+
       - name: Commit and push to blocklists branch
         run: |
           cd blocklists

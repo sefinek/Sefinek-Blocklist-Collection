@@ -2,16 +2,9 @@
 set -euo pipefail
 
 readonly urls=(
-  # Abuse
-  "https://blocklistproject.github.io/Lists/abuse.txt abuse/blocklistproject/hosts.fork.txt"
-  "https://urlhaus.abuse.ch/downloads/hostfile abuse/urlhaus.abuse.ch/hostfile.fork.txt"
-
   # Advertising
-  "https://adaway.org/hosts.txt ads/adaway/hosts.fork.txt"
-  "https://blocklistproject.github.io/Lists/ads.txt ads/blocklistproject/hosts.fork.txt"
   "https://pgl.yoyo.org/adservers/serverlist.php?hostformat=hosts&mimetype=plaintext&useip=0.0.0.0 ads/yoyo/ads-trackers-etc.fork.txt"
   "https://raw.githubusercontent.com/craiu/mobiletrackers/master/list.txt ads/craiu/mobiletrackers.fork.txt"
-  "https://raw.githubusercontent.com/crazy-max/WindowsSpyBlocker/master/data/hosts/spy.txt ads/crazy-max/spy.fork.txt"
   "https://raw.githubusercontent.com/MajkiIT/polish-ads-filter/master/polish-pihole-filters/SmartTV_ads.txt ads/MajkiIT/SmartTV-ads.fork.txt"
   "https://raw.githubusercontent.com/r-a-y/mobile-hosts/master/AdguardMobileAds.txt ads/r-a-y/AdguardMobileAds.fork.txt"
   "https://raw.githubusercontent.com/ShadowWhisperer/BlockLists/master/Lists/Ads ads/ShadowWhisperer/Ads.fork.txt"
@@ -21,70 +14,54 @@ readonly urls=(
   "https://v.firebog.net/hosts/Easylist.txt ads/firebog/Easylist.fork.txt"
   "https://v.firebog.net/hosts/Prigent-Ads.txt ads/firebog/Prigent-Ads.fork.txt"
 
+  # Service restrictions (not part of the default collection)
+  "https://raw.githubusercontent.com/ShadowWhisperer/BlockLists/master/Lists/AI ai/ShadowWhisperer/ai.fork.txt"
+  "https://raw.githubusercontent.com/ShadowWhisperer/BlockLists/master/Lists/Cryptocurrency crypto/services/ShadowWhisperer/cryptocurrency.fork.txt"
+  "https://raw.githubusercontent.com/ShadowWhisperer/BlockLists/master/Lists/Remote remote-access/ShadowWhisperer/remote.fork.txt"
+
   # AMP hosts
   "https://ente.dev/api/blocklist/google-amp-hosts amp/ente-dev/google-amp-hosts.fork.txt"
 
   # CryptoJacking
   "https://raw.githubusercontent.com/hoshsadiq/adblock-nocoin-list/master/hosts.txt crypto/cryptojacking/hoshsadiq/adblock-nocoin-list.fork.txt"
-  "https://raw.githubusercontent.com/Snota418/Youtube-spam-host-list/main/Crypto%20streams crypto/cryptojacking/Snota418/Crypto-streams.fork.txt"
   "https://v.firebog.net/hosts/Prigent-Crypto.txt crypto/cryptojacking/firebog/Prigent/Crypto.fork.txt"
 
   # Dating services
   "https://raw.githubusercontent.com/ShadowWhisperer/BlockLists/master/Lists/Dating dating-services/ShadowWhisperer/dating.fork.txt"
-
-  # Drugs
-  "https://blocklistproject.github.io/Lists/drugs.txt drugs/blocklistproject/drugs.fork.txt"
 
   # Fake news
   "https://raw.githubusercontent.com/StevenBlack/hosts/master/alternates/fakenews-only/hosts fakenews/StevenBlack/hosts.fork.txt"
 
   # Gambling
   "https://raw.githubusercontent.com/StevenBlack/hosts/master/alternates/gambling-only/hosts gambling/StevenBlack/hosts.fork.txt"
-  "https://blocklistproject.github.io/Lists/gambling.txt gambling/blocklistproject/hosts.fork.txt"
-  "https://raw.githubusercontent.com/alsyundawy/TrustPositif/main/gambling_indonesia.txt gambling/TrustPositif/gambling-indonesia.fork.txt"
+  "https://repo.alsyundawy.com/TrustPositif/gambling_indonesia.txt gambling/TrustPositif/gambling-indonesia.fork.txt"
   "https://raw.githubusercontent.com/MajkiIT/polish-ads-filter/master/polish-pihole-filters/gambling-hosts.txt gambling/MajkiIT/gambling-hosts.fork.txt"
   "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/gambling-onlydomains.txt gambling/hagezi/gambling-onlydomains.fork.txt"
 
   # Malicious
-  "https://blocklistproject.github.io/Lists/malware.txt malicious/blocklistproject/malware.fork.txt"
+  "https://raw.githubusercontent.com/DNSBunker/CTI/main/domains.txt malicious/DNSBunker/cti.fork.txt"
   "https://gitlab.com/quidsup/notrack-blocklists/raw/master/malware.list malicious/quidsup/notrack-malware.fork.txt"
   "https://malware-filter.gitlab.io/malware-filter/urlhaus-filter-hosts-online.txt malicious/malware-filter/urlhaus-filter-hosts-online.fork.txt"
   "https://raw.githubusercontent.com/AssoEchap/stalkerware-indicators/master/generated/hosts malicious/AssoEchap/stalkerware-indicators.fork.txt"
-  "https://raw.githubusercontent.com/bigdargon/hostsVN/master/hosts malicious/bigdargon/hostsVN.fork.txt"
+  "https://raw.githubusercontent.com/bigdargon/hostsVN/master/extensions/threat/hosts malicious/bigdargon/hostsVN.fork.txt"
   "https://raw.githubusercontent.com/DandelionSprout/adfilt/master/Alternate%20versions%20Anti-Malware%20List/AntiMalwareHosts.txt malicious/DandelionSprout-AntiMalwareHosts.fork.txt"
   "https://raw.githubusercontent.com/RPiList/specials/master/Blocklisten/malware malicious/RPiList/Malware.fork.txt"
   "https://raw.githubusercontent.com/ShadowWhisperer/BlockLists/master/Lists/Malware malicious/ShadowWhisperer/malware.fork.txt"
-  "https://raw.githubusercontent.com/Spam404/lists/master/main-blacklist.txt malicious/Spam404/main-blacklist.fork.txt"
-  "https://s3.amazonaws.com/lists.disconnect.me/simple_malvertising.txt malicious/disconnectme/simple-malvertising.fork.txt"
 
   # Phishing
-  "https://blocklistproject.github.io/Lists/phishing.txt phishing/blocklistproject/phishing.fork.txt"
+  "https://raw.githubusercontent.com/phishdestroy/destroylist/main/dns/content_active.txt phishing/PhishDestroy/content-active.fork.txt"
   "https://phishing.army/download/phishing_army_blocklist_extended.txt phishing/phishing.army/blocklist-extended.fork.txt"
-  "https://raw.githubusercontent.com/Dogino/Discord-Phishing-URLs/main/pihole-phishing-adlist.txt phishing/Dogino/Discord-Phishing-URLs-phishing.fork.txt"
   "https://raw.githubusercontent.com/RPiList/specials/master/Blocklisten/Phishing-Angriffe phishing/RPiList/Phishing-Angriffe.fork.txt"
 
-  # Piracy
-  "https://blocklistproject.github.io/Lists/piracy.txt piracy/blocklistproject/piracy.fork.txt"
-
   # Porn & Adult
-  "https://blocklistproject.github.io/Lists/porn.txt porn/blocklistproject/porn.fork.txt"
   "https://nsfw.oisd.nl/domainswild2 porn/oisd/nsfw.fork.txt"
   "https://raw.githubusercontent.com/ShadowWhisperer/BlockLists/master/Lists/Adult porn/ShadowWhisperer/adult.fork.txt"
   "https://raw.githubusercontent.com/Sinfonietta/hostfiles/master/pornography-hosts porn/Sinfonietta/pornography-hosts.fork.txt"
   "https://raw.githubusercontent.com/StevenBlack/hosts/master/alternates/porn-only/hosts porn/StevenBlack/porn.fork.txt"
   "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/nsfw-onlydomains.txt porn/hagezi/nsfw-onlydomains.fork.txt"
 
-  # Ransomware
-  "https://blocklistproject.github.io/Lists/ransomware.txt ransomware/blocklistproject/ransomware.fork.txt"
-
-  # Redirects
-  "https://blocklistproject.github.io/Lists/redirect.txt redirect/blocklistproject/redirect.fork.txt"
-
   # Scam
-  "https://blocklistproject.github.io/Lists/scam.txt scam/blocklistproject/scam.fork.txt"
-  "https://raw.githubusercontent.com/Dogino/Discord-Phishing-URLs/main/scam-urls.txt scam/Dogino/Discord-Phishing-URLs-scam.fork.txt"
   "https://raw.githubusercontent.com/durablenapkin/scamblocklist/master/hosts.txt scam/durablenapkin/scamblocklist.fork.txt"
-  "https://raw.githubusercontent.com/jarelllama/Scam-Blocklist/main/lists/wildcard_domains/scams.txt scam/jarelllama/scam.fork.txt"
   "https://raw.githubusercontent.com/ShadowWhisperer/BlockLists/master/Lists/Scam scam/ShadowWhisperer/scam.fork.txt"
 
   # Polish filters
@@ -110,23 +87,13 @@ readonly urls=(
 
   # Extension
   "https://big.oisd.nl/domainswild2 extensions/oisd/big.fork.txt"
-  "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/hosts/pro.txt extensions/hagezi/pro.fork.txt"
+  "https://raw.githubusercontent.com/hagezi/dns-blocklists-legacy/main/hosts/pro.txt extensions/hagezi/pro.fork.txt"
   "https://raw.githubusercontent.com/MajkiIT/polish-ads-filter/master/polish-pihole-filters/adguard_host.txt extensions/MajkiIT/adguard-host.fork.txt"
   "https://raw.githubusercontent.com/MajkiIT/polish-ads-filter/master/polish-pihole-filters/easy_privacy_host.txt extensions/MajkiIT/easy-privacy-host.fork.txt"
-  "https://raw.githubusercontent.com/r-a-y/mobile-hosts/master/AdguardApps.txt extensions/r-a-y/AdguardApps.fork.txt"
   "https://raw.githubusercontent.com/r-a-y/mobile-hosts/master/AdguardMobileSpyware.txt extensions/r-a-y/AdguardMobileSpyware.fork.txt"
-
-  # Fraud
-  "https://blocklistproject.github.io/Lists/fraud.txt fraud/blocklistproject/hosts.fork.txt"
 
   # StevenBlack hosts
   "https://raw.githubusercontent.com/StevenBlack/hosts/master/hosts other/StevenBlack/hosts.fork.txt"
-
-  # Useless websites
-  "https://raw.githubusercontent.com/jarelllama/Scam-Blocklist/main/data/parked_domains.txt useless-websites/jarelllama/parked-domains.fork.txt"
-
-  # Dead domains
-  "https://raw.githubusercontent.com/jarelllama/Scam-Blocklist/main/data/dead_domains.txt dead-domains/jarelllama/dead-domains.fork.txt"
 )
 
 readonly REQUIRED_COMMANDS=("curl" "node")
@@ -162,20 +129,16 @@ format_size() {
 download_file() {
   local -r entry="$1"
   local -r download_url="${entry%% *}"
-  local -r relative_path="${entry#* }"
-  local -r full_path="${BASE_OUTPUT_DIR}/${relative_path}"
-  local file_dir
+  local -r full_path="${BASE_OUTPUT_DIR}/${entry#* }"
+  local -r temp_path="${full_path}.tmp"
   local file_size
-  local formatted_size
-  local error_file
-  local error_msg
+  local error_msg=""
 
-  file_dir=$(dirname "$full_path")
-  error_file=$(mktemp -p /dev/shm)
+  mkdir -p "${full_path%/*}"
 
-  mkdir -p "$file_dir"
-
-  if file_size=$(curl \
+  # Download next to the target, so a failed or broken response keeps the previous copy
+  if ! error_msg=$(curl \
+    --fail \
     --silent \
     --show-error \
     --location \
@@ -183,18 +146,22 @@ download_file() {
     --retry "$CURL_RETRY" \
     --retry-delay "$CURL_RETRY_DELAY" \
     --max-time "$CURL_TIMEOUT" \
-    --output "$full_path" \
-    --write-out "%{size_download}" \
-    "$download_url" 2>"$error_file"); then
-
-    formatted_size=$(format_size "$file_size")
-    rm -f "$error_file"
-    echo "SUCCESS|$download_url|$formatted_size|$file_size"
+    --output "$temp_path" \
+    "$download_url" 2>&1); then
+    error_msg="${error_msg##*$'\n'}"
+  elif grep -m 1 -E '[^[:space:]]' "$temp_path" | grep -qE '^[[:space:]]*<'; then
+    error_msg="Received an HTML page instead of a list"
+  elif ! grep -qvE '^[[:space:]]*([#!]|$)' "$temp_path"; then
+    error_msg="The list has no entries"
   else
-    error_msg=$(head -n 1 "$error_file" 2>/dev/null || echo "Unknown error")
-    rm -f "$error_file"
-    echo "FAILED|$download_url|$error_msg"
+    file_size=$(wc -c < "$temp_path")
+    mv -f "$temp_path" "$full_path"
+    echo "SUCCESS|$download_url|$(format_size "$file_size")|$file_size"
+    return
   fi
+
+  rm -f "$temp_path"
+  echo "FAILED|$download_url|$error_msg"
 }
 
 process_result() {
