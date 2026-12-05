@@ -118,7 +118,7 @@ const ROUTES = [
 
 	// Sites
 	{ url: '/sites/youtube.txt', file: 'sites/youtube.txt' },
-	{ url: '/sites/youtube-extended.txt', file: 'sites/youtube-extended.txt' },
+	{ url: '/sites/youtube-extended.txt', file: 'sites/youtube.txt' },
 	{ url: '/sites/pinterest.txt', file: 'sites/pinterest.txt' },
 	{ url: '/sites/pixiv.txt', file: 'sites/anime.txt' },
 	{ url: '/sites/omegle.txt', file: 'sites/ometv.txt' },
@@ -149,10 +149,14 @@ const REDIRECT_MAP = new Map();
 
 for (const { url, file } of ROUTES) {
 	for (const [key, { ext }] of Object.entries(BASE_DIRS)) {
-		const resolved = ext ? file.replace(/\.txt$/, ext) : file;
-		const target = `/generated/v1/${key}/${resolved}`;
-		REDIRECT_MAP.set(`/generated/${key}${url}`, target);
-		if (url !== `/${file}`) REDIRECT_MAP.set(`/generated/v1/${key}${url}`, target);
+		const withExt = path => ext ? path.replace(/\.txt$/, ext) : path;
+		const target = `/generated/v1/${key}/${withExt(file)}`;
+		// Formats with their own extension were published under both variants of the old URL
+		for (const alias of new Set([url, withExt(url)])) {
+			REDIRECT_MAP.set(`/generated/${key}${alias}`, target);
+			const versioned = `/generated/v1/${key}${alias}`;
+			if (versioned !== target) REDIRECT_MAP.set(versioned, target);
+		}
 	}
 }
 
