@@ -1,6 +1,6 @@
 {
   "name": "blocklist.sefinek.net",
-  "version": "0.25.0+20261205",
+  "version": "0.25.0+20261206",
   "private": true,
   "homepage": "https://blocklist.sefinek.net",
   "bugs": {
@@ -29,7 +29,7 @@
     "lzma-native@8.0.6": true
   },
   "dependencies": {
-    "axios": "^1.21.1",
+    "axios": "^1.22.0",
     "cron-parser": "^5.10.7",
     "ejs": "^7.0.2",
     "express": "^5.3.0",
@@ -39,17 +39,17 @@
     "helmet": "^8.3.0",
     "lzma-native": "^8.0.6",
     "marked": "^18.4.0",
-    "mongoose": "^9.13.1",
+    "mongoose": "^9.13.2",
     "morgan": "^1.12.1",
     "node-cron": "^4.6.0",
-    "nodemailer": "^10.6.2",
+    "nodemailer": "^10.6.3",
     "rate-limit-redis": "^6.0.2",
     "redis": "^6.4.0",
     "ws": "^8.23.1"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
-    "globals": "^17.14.0",
+    "globals": "^17.15.0",
     "ipaddr.js": "^2.5.0",
     "kleur": "^4.1.5",
     "unzipper": "^0.12.5",
