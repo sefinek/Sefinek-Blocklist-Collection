@@ -1,5 +1,5 @@
 $TTL 300
-@ SOA localhost. root.localhost. 2026120705 43200 3600 259200 300
+@ SOA localhost. root.localhost. 2026120718 43200 3600 259200 300
   NS  localhost.
 ;       _____   ______   ______   _____   _   _   ______   _  __        ____    _         ____     _____   _  __  _        _____    _____   _______
 ;      / ____| |  ____| |  ____| |_   _| | \ | | |  ____| | |/ /       |  _ \  | |       / __ \   / ____| | |/ / | |      |_   _|  / ____| |__   __|
@@ -9,12 +9,12 @@ $TTL 300
 ;     |_____/  |______| |_|      |_____| |_| \_| |______| |_|\_\       |____/  |______|  \____/   \_____| |_|\_\ |______| |_____| |_____/     |_|
 ;
 ; Title: ShadowWhisperer Tracking Blocklist
-; Entries: 134,523 domains
+; Entries: 134,537 domains
 ; Source: https://raw.githubusercontent.com/ShadowWhisperer/BlockLists/master/Lists/Tracking
 ; License: Unknown, check the source
 ; Format: RPZ
 ; Expires: 1 day
-; Last updated: December 7, 2026 at 5:44 AM UTC | 2026-12-07T05:44:21.974Z
+; Last updated: December 7, 2026 at 6:09 PM UTC | 2026-12-07T18:09:52.546Z
 ;
 ; This file is part of the Sefinek Blocklist Collection, maintained by Sefinek.
 ; Homepage: https://blocklist.sefinek.net
@@ -764,6 +764,8 @@ $TTL 300
 *.3.sinecosine.nl CNAME .
 3s.sreanalyze.com CNAME .
 *.3s.sreanalyze.com CNAME .
+3tt0xhv5u7.execute-api.us-east-1.amazonaws.com CNAME .
+*.3tt0xhv5u7.execute-api.us-east-1.amazonaws.com CNAME .
 3vr.com CNAME .
 *.3vr.com CNAME .
 3wn3w3skxpym.round.t3.gg CNAME .
@@ -42246,6 +42248,12 @@ benchmarkanalytics.com CNAME .
 *.benchmarkanalytics.com CNAME .
 benchmarkonline.app CNAME .
 *.benchmarkonline.app CNAME .
+benchmarks.cdn-b.compute-pipe.com CNAME .
+*.benchmarks.cdn-b.compute-pipe.com CNAME .
+benchmarks.cdn-c.compute-pipe.com CNAME .
+*.benchmarks.cdn-c.compute-pipe.com CNAME .
+benchmarks.cdn.compute-pipe.com CNAME .
+*.benchmarks.cdn.compute-pipe.com CNAME .
 beneath.co.in CNAME .
 *.beneath.co.in CNAME .
 beneficialbeef.com CNAME .
@@ -48886,6 +48894,8 @@ clickredirectors.org CNAME .
 *.clickredirectors.org CNAME .
 click.resourcesforclients.net CNAME .
 *.click.resourcesforclients.net CNAME .
+click.revsharecash.com CNAME .
+*.click.revsharecash.com CNAME .
 click.royalalbatross.sg CNAME .
 *.click.royalalbatross.sg CNAME .
 click.ru CNAME .
@@ -48928,6 +48938,8 @@ clicks.sharefile.com CNAME .
 *.clicks.sharefile.com CNAME .
 clicks.steinbock.at CNAME .
 *.clicks.steinbock.at CNAME .
+clickstack-prod-ingest.format.com CNAME .
+*.clickstack-prod-ingest.format.com CNAME .
 clickstream.events CNAME .
 *.clickstream.events CNAME .
 clickstream-prd.massmutual.com CNAME .
@@ -76132,6 +76144,8 @@ fiqaz.yourtmj.com CNAME .
 *.fiqaz.yourtmj.com CNAME .
 fir4trk.com CNAME .
 *.fir4trk.com CNAME .
+fireanalytics.firestream.to CNAME .
+*.fireanalytics.firestream.to CNAME .
 firebase.afafb.com CNAME .
 *.firebase.afafb.com CNAME .
 firebaselogging.googleapis.com CNAME .
@@ -99440,6 +99454,8 @@ kxj6y.buvanha.com CNAME .
 *.kxj6y.buvanha.com CNAME .
 kxj6y.buvanha.it CNAME .
 *.kxj6y.buvanha.it CNAME .
+k.xtslthb.com CNAME .
+*.k.xtslthb.com CNAME .
 kxzxqu.lojadointer.com.br CNAME .
 *.kxzxqu.lojadointer.com.br CNAME .
 kybdrd.com CNAME .
@@ -126792,6 +126808,8 @@ matomo.wirtschaftspsychologie-leadership.de CNAME .
 *.matomo.wirtschaftspsychologie-leadership.de CNAME .
 matomo.wisecat.net CNAME .
 *.matomo.wisecat.net CNAME .
+matomo.wist.win CNAME .
+*.matomo.wist.win CNAME .
 matomo.withgrips.com CNAME .
 *.matomo.withgrips.com CNAME .
 matomo.wittekindshof.de CNAME .
@@ -230062,6 +230080,8 @@ stats.duras.me CNAME .
 *.stats.duras.me CNAME .
 stats.duravit.com CNAME .
 *.stats.duravit.com CNAME .
+stats.duskcams.com CNAME .
+*.stats.duskcams.com CNAME .
 stats.dutchplanespotters.nl CNAME .
 *.stats.dutchplanespotters.nl CNAME .
 stats.dutchwow.com CNAME .
@@ -238614,6 +238634,8 @@ stats.thehomeofanime.de CNAME .
 *.stats.thehomeofanime.de CNAME .
 stats.theke2go.de CNAME .
 *.stats.theke2go.de CNAME .
+stats.theknotywhole.site CNAME .
+*.stats.theknotywhole.site CNAME .
 stats.themania.org CNAME .
 *.stats.themania.org CNAME .
 stats.themazzone.com CNAME .
@@ -252358,6 +252380,8 @@ tracking.codesmo.de CNAME .
 *.tracking.codesmo.de CNAME .
 tracking.codin9.de CNAME .
 *.tracking.codin9.de CNAME .
+tracking.codking.tech CNAME .
+*.tracking.codking.tech CNAME .
 tracking.coldbloodedmerch.com CNAME .
 *.tracking.coldbloodedmerch.com CNAME .
 tracking.collisionconf.com CNAME .
@@ -253576,6 +253600,8 @@ tracking.sp-software.org CNAME .
 *.tracking.sp-software.org CNAME .
 tracking.squareonegmbh.de CNAME .
 *.tracking.squareonegmbh.de CNAME .
+tracking.srovname.cz CNAME .
+*.tracking.srovname.cz CNAME .
 trackingssl.agemployeebenefits.be CNAME .
 *.trackingssl.agemployeebenefits.be CNAME .
 trackingssl.aginsurance.be CNAME .
@@ -256280,6 +256306,8 @@ trkkr.bugatti-newsroom.com CNAME .
 *.trkkr.bugatti-newsroom.com CNAME .
 trk.lcn.com CNAME .
 *.trk.lcn.com CNAME .
+trklc.petcareclub.com CNAME .
+*.trklc.petcareclub.com CNAME .
 trk.leapa.com CNAME .
 *.trk.leapa.com CNAME .
 trk.logic.expert CNAME .

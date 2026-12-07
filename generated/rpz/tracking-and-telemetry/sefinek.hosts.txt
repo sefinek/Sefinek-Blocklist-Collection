@@ -1,5 +1,5 @@
 $TTL 300
-@ SOA localhost. root.localhost. 2026120716 43200 3600 259200 300
+@ SOA localhost. root.localhost. 2026120718 43200 3600 259200 300
   NS  localhost.
 ;       _____   ______   ______   _____   _   _   ______   _  __        ____    _         ____     _____   _  __  _        _____    _____   _______
 ;      / ____| |  ____| |  ____| |_   _| | \ | | |  ____| | |/ /       |  _ \  | |       / __ \   / ____| | |/ / | |      |_   _|  / ____| |__   __|
@@ -10,12 +10,12 @@ $TTL 300
 ;
 ; Title: Tracking & telemetry
 ; Description: Blocks domains used for tracking user behavior, analytics collection, and telemetry reporting.
-; Entries: 15 domains
+; Entries: 16 domains
 ; Author: Sefinek <contact@sefinek.net> (https://sefinek.net)
 ; License: CC BY-NC-ND 4.0
 ; Format: RPZ
 ; Expires: 1 day
-; Last updated: December 7, 2026 at 4:43 PM UTC | 2026-12-07T16:43:41.364Z
+; Last updated: December 7, 2026 at 6:09 PM UTC | 2026-12-07T18:09:46.443Z
 ;
 ; This file is part of the Sefinek Blocklist Collection, maintained by Sefinek.
 ; Homepage: https://blocklist.sefinek.net
@@ -49,3 +49,5 @@ cdn.mouseflow.com CNAME .
 *.cdn.mouseflow.com CNAME .
 av-build-tel-api-v1.avaloniaui.net CNAME .
 *.av-build-tel-api-v1.avaloniaui.net CNAME .
+av-build-tel-api-v1-hzt.avaloniaui.net CNAME .
+*.av-build-tel-api-v1-hzt.avaloniaui.net CNAME .
