@@ -52,7 +52,7 @@ const removeRoutes = async routes => {
 	return { removed, failed };
 };
 
-// Returns the paths that are actually live afterwards. A retried POST can fail as a duplicate when the
+// Returns the paths that are actually live afterward. A retried POST can fail as a duplicate when the
 // first attempt was applied but its response lost, so failures are confirmed against the live list.
 const addRoutes = async paths => {
 	const results = await Promise.allSettled(paths.map(path => routesApi('post', '', { pattern: `${HOST}${path}`, script: WORKER_SCRIPT_NAME })));
