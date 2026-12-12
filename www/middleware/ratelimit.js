@@ -1,4 +1,4 @@
-const rateLimit = require('express-rate-limit');
+const { rateLimit } = require('express-rate-limit');
 const { RedisStore } = require('rate-limit-redis');
 const { rateLimit: rateLimitError } = require('./other/errors.js');
 const RedisClient = require('../services/redis.js');
