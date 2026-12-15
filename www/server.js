@@ -29,10 +29,10 @@ app.use(helmet({
 	crossOriginResourcePolicy: false,
 }));
 app.use(express.static('./www/public'));
-app.use(express.json({ limit: '8kb' }));
-app.use(express.urlencoded({ extended: false, limit: '8kb' }));
 app.use(morgan);
 if (isProd) app.use(limiter);
+app.use(express.json({ limit: '8kb' }));
+app.use(express.urlencoded({ extended: false, limit: '8kb' }));
 app.use(timeout());
 
 // Routes
