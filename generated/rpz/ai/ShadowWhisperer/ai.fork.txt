@@ -1,5 +1,5 @@
 $TTL 300
-@ SOA localhost. root.localhost. 2026121400 43200 3600 259200 300
+@ SOA localhost. root.localhost. 2026121608 43200 3600 259200 300
   NS  localhost.
 ;       _____   ______   ______   _____   _   _   ______   _  __        ____    _         ____     _____   _  __  _        _____    _____   _______
 ;      / ____| |  ____| |  ____| |_   _| | \ | | |  ____| | |/ /       |  _ \  | |       / __ \   / ____| | |/ / | |      |_   _|  / ____| |__   __|
@@ -10,12 +10,12 @@ $TTL 300
 ;
 ; Title: ShadowWhisperer AI Services Blocklist
 ; Description: Blocks AI assistants and generative AI services.
-; Entries: 159 domains
+; Entries: 166 domains
 ; Source: https://raw.githubusercontent.com/ShadowWhisperer/BlockLists/master/Lists/AI
 ; License: Unlicense
 ; Format: RPZ
 ; Expires: 1 day
-; Last updated: December 14, 2026 at 12:28 AM UTC | 2026-12-14T00:28:45.275Z
+; Last updated: December 16, 2026 at 8:21 AM UTC | 2026-12-16T08:21:51.081Z
 ;
 ; This file is part of the Sefinek Blocklist Collection, maintained by Sefinek.
 ; Homepage: https://blocklist.sefinek.net
@@ -37,6 +37,8 @@ agents.manage.microsoft.com CNAME .
 *.agents.manage.microsoft.com CNAME .
 ai-chat.bsg.brave.com CNAME .
 *.ai-chat.bsg.brave.com CNAME .
+ai-chat.pro CNAME .
+*.ai-chat.pro CNAME .
 aiease.ai CNAME .
 *.aiease.ai CNAME .
 aigirlfriend.wtf CNAME .
@@ -45,6 +47,8 @@ ai.google CNAME .
 *.ai.google CNAME .
 ai.google.com CNAME .
 *.ai.google.com CNAME .
+aiimagetovideo.pro CNAME .
+*.aiimagetovideo.pro CNAME .
 aipose.ai CNAME .
 *.aipose.ai CNAME .
 aiquickdraw.com CNAME .
@@ -73,6 +77,8 @@ avatarsdk.com CNAME .
 *.avatarsdk.com CNAME .
 bard.google.com CNAME .
 *.bard.google.com CNAME .
+bestimage.ai CNAME .
+*.bestimage.ai CNAME .
 blocklords.ai CNAME .
 *.blocklords.ai CNAME .
 character.ai CNAME .
@@ -117,6 +123,8 @@ deepseek.com CNAME .
 *.deepseek.com CNAME .
 deepswaper.net CNAME .
 *.deepswaper.net CNAME .
+deevision.cc CNAME .
+*.deevision.cc CNAME .
 designs.ai CNAME .
 *.designs.ai CNAME .
 domoai.app CNAME .
@@ -195,6 +203,8 @@ joyfun.ai CNAME .
 *.joyfun.ai CNAME .
 kling.ai CNAME .
 *.kling.ai CNAME .
+kore.ai CNAME .
+*.kore.ai CNAME .
 linke.ai CNAME .
 *.linke.ai CNAME .
 lmstudio.ai CNAME .
@@ -207,6 +217,8 @@ macaly.com CNAME .
 *.macaly.com CNAME .
 magichour.ai CNAME .
 *.magichour.ai CNAME .
+magiclight.ai CNAME .
+*.magiclight.ai CNAME .
 meshy.ai CNAME .
 *.meshy.ai CNAME .
 meta.ai CNAME .
@@ -271,6 +283,8 @@ scite.ai CNAME .
 *.scite.ai CNAME .
 scout.yahoo.com CNAME .
 *.scout.yahoo.com CNAME .
+senzia.cc CNAME .
+*.senzia.cc CNAME .
 shengshu-ai.com CNAME .
 *.shengshu-ai.com CNAME .
 softr.app CNAME .
