@@ -1,5 +1,5 @@
 $TTL 300
-@ SOA localhost. root.localhost. 2026121608 43200 3600 259200 300
+@ SOA localhost. root.localhost. 2026121701 43200 3600 259200 300
   NS  localhost.
 ;       _____   ______   ______   _____   _   _   ______   _  __        ____    _         ____     _____   _  __  _        _____    _____   _______
 ;      / ____| |  ____| |  ____| |_   _| | \ | | |  ____| | |/ /       |  _ \  | |       / __ \   / ____| | |/ / | |      |_   _|  / ____| |__   __|
@@ -9,12 +9,12 @@ $TTL 300
 ;     |_____/  |______| |_|      |_____| |_| \_| |______| |_|\_\       |____/  |______|  \____/   \_____| |_|\_\ |______| |_____| |_____/     |_|
 ;
 ; Title: EasyPrivacy Hosts Blocklist
-; Entries: 40,676 domains
+; Entries: 40,680 domains
 ; Source: https://raw.githubusercontent.com/0Zinc/easylists-for-pihole/master/easyprivacy.txt
 ; License: Unknown, check the source
 ; Format: RPZ
 ; Expires: 1 day
-; Last updated: December 16, 2026 at 8:21 AM UTC | 2026-12-16T08:21:52.738Z
+; Last updated: December 17, 2026 at 1:46 AM UTC | 2026-12-17T01:46:24.618Z
 ;
 ; This file is part of the Sefinek Blocklist Collection, maintained by Sefinek.
 ; Homepage: https://blocklist.sefinek.net
@@ -186,6 +186,8 @@ bx-cloud.com CNAME .
 *.bx-cloud.com CNAME .
 bxtag.com CNAME .
 *.bxtag.com CNAME .
+bydata.com CNAME .
+*.bydata.com CNAME .
 bydst.com CNAME .
 *.bydst.com CNAME .
 bytes.media CNAME .
@@ -3080,6 +3082,8 @@ px.mountain.com CNAME .
 *.px.mountain.com CNAME .
 px.owneriq.net CNAME .
 *.px.owneriq.net CNAME .
+px.tds.bid CNAME .
+*.px.tds.bid CNAME .
 pylon.micstatic.com CNAME .
 *.pylon.micstatic.com CNAME .
 qubitanalytics.appspot.com CNAME .
@@ -6556,6 +6560,8 @@ hlogger.heraldcorp.com CNAME .
 *.hlogger.heraldcorp.com CNAME .
 htrace.wetvinfo.com CNAME .
 *.htrace.wetvinfo.com CNAME .
+hub2.eldorado.gg CNAME .
+*.hub2.eldorado.gg CNAME .
 i.pokernews.com CNAME .
 *.i.pokernews.com CNAME .
 iam-rum-intake.datadoghq.com CNAME .
@@ -7056,6 +7062,8 @@ rta2.newzit.com CNAME .
 *.rta2.newzit.com CNAME .
 rtds.progressive.com CNAME .
 *.rtds.progressive.com CNAME .
+rudtrack.theepochtimes.com CNAME .
+*.rudtrack.theepochtimes.com CNAME .
 rum.api.intuit.com CNAME .
 *.rum.api.intuit.com CNAME .
 rum.battle.net CNAME .
