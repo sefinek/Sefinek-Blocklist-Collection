@@ -439,6 +439,9 @@ android-safebrowsing.google.com tracking-and-telemetry/ShadowWhisperer/tracking.
 # ogads-pa.clients6.google.com (blocking this domain, most likely also in combination with blocking feedback-pa.clients6.google.com, prevents app publishing from a Google Play Console developer account and causes a "Prediction check failed" error)
 ogads-pa.clients6.google.com extensions/hagezi/pro.fork.txt
 
+# feedback-pa.clients6.google.com (blocking this domain, most likely also in combination with blocking feedback-pa.clients6.google.com, prevents app publishing from a Google Play Console developer account and causes a "Prediction check failed" error)
+feedback-pa.clients6.google.com tracking-and-telemetry/ShadowWhisperer/tracking.fork.txt
+
 # BugSnag
 bugsnag.com tracking-and-telemetry/neodevpro/host.fork.txt
 bugsnag.com tracking-and-telemetry/quidsup/trackers-hosts.fork.txt
