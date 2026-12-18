@@ -93,6 +93,5 @@ https://blocklist.sefinek.net/generated/v1/adguard/tracking-and-telemetry/MajkiI
 https://blocklist.sefinek.net/generated/v1/adguard/tracking-and-telemetry/neodevpro/host.fork.txt
 https://blocklist.sefinek.net/generated/v1/adguard/tracking-and-telemetry/quidsup/trackers-hosts.fork.txt
 https://blocklist.sefinek.net/generated/v1/adguard/tracking-and-telemetry/sefinek.hosts.txt
-https://blocklist.sefinek.net/generated/v1/adguard/tracking-and-telemetry/ShadowWhisperer/tracking.fork.txt
 https://blocklist.sefinek.net/generated/v1/adguard/useless-websites/sefinek.hosts.txt
 ```

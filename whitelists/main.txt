@@ -36,8 +36,8 @@ email-link.adtidy.org ads/yoyo/ads-trackers-etc.fork.txt
 afrinic.net spam/RPiList/spam-mails.fork.txt
 
 # Ahrefs (SEO and marketing tool)
+ahrefs.com paranoid/ShadowWhisperer/tracking.fork.txt
 ahrefs.com tracking-and-telemetry/neodevpro/host.fork.txt
-ahrefs.com tracking-and-telemetry/ShadowWhisperer/tracking.fork.txt
 
 # Akamai (CDN and IP lookup service)
 whatismyip.akamai.com ads/blocklistproject/hosts.fork.txt
@@ -89,10 +89,10 @@ booth.pm porn/StevenBlack/porn.fork.txt
 
 # Brave (web browser)
 referrals.brave.com ads/firebog/Prigent-Ads.fork.txt
-safebrowsing.brave.com tracking-and-telemetry/ShadowWhisperer/tracking.fork.txt
+safebrowsing.brave.com paranoid/ShadowWhisperer/tracking.fork.txt
 
 # Broadcom (A-GPS satellite orbit data for faster positioning)
-glpals.com tracking-and-telemetry/ShadowWhisperer/tracking.fork.txt
+glpals.com paranoid/ShadowWhisperer/tracking.fork.txt
 
 # Buffer (social media management tool)
 buffer-media-uploads.s3.amazonaws.com phishing/blocklistproject/phishing.fork.txt
@@ -107,7 +107,7 @@ upload.bugsnag.com
 www.bugsnag.com
 
 # CARTO (geospatial data visualization and analytics platform)
-carto.com tracking-and-telemetry/ShadowWhisperer/tracking.fork.txt
+carto.com paranoid/ShadowWhisperer/tracking.fork.txt
 
 # Cedexis (performance monitoring and load balancing)
 cedexis.net ads/ShadowWhisperer/Ads.fork.txt
@@ -127,7 +127,7 @@ s8802.chomikuj.pl malicious/blocklistproject/malware.fork.txt
 learn.cisecurity.org tracking-and-telemetry/frogeye/firstparty-trackers-hosts.txt
 
 # Cloudflare Radar (internet traffic trends and insights)
-radar.cloudflare.com tracking-and-telemetry/ShadowWhisperer/tracking.fork.txt
+radar.cloudflare.com paranoid/ShadowWhisperer/tracking.fork.txt
 
 # CloudFront (Amazon CDN)
 cloudfront.net phishing/Dogino/Discord-Phishing-URLs-phishing.fork.txt
@@ -192,16 +192,16 @@ www.g2a.com fraud/blocklistproject/hosts.fork.txt
 
 # Google (search engine and technology company)
 # NOTE: blocking ogads-pa.clients6.google.com or feedback-pa.clients6.google.com (most likely in combination) prevents publishing apps from a Google Play Console developer account and causes a "Prediction check failed" error.
-android-safebrowsing.google.com tracking-and-telemetry/ShadowWhisperer/tracking.fork.txt
+android-safebrowsing.google.com paranoid/ShadowWhisperer/tracking.fork.txt
 developers.google.com tracking-and-telemetry/neodevpro/host.fork.txt
 feedback-pa.clients6.google.com
 lh7-rt.googleusercontent.com spam/RPiList/spam-mails.fork.txt
 ogads-pa.clients6.google.com
-safebrowsing.googleapis.com tracking-and-telemetry/ShadowWhisperer/tracking.fork.txt
+safebrowsing.googleapis.com paranoid/ShadowWhisperer/tracking.fork.txt
 scholar.google.com ads/jerryn70/GoodbyeAds.fork.txt
 storage.googleapis.com gambling/TrustPositif/gambling-indonesia.fork.txt
-t1.gstatic.com tracking-and-telemetry/ShadowWhisperer/tracking.fork.txt
-t2.gstatic.com tracking-and-telemetry/ShadowWhisperer/tracking.fork.txt
+t1.gstatic.com paranoid/ShadowWhisperer/tracking.fork.txt
+t2.gstatic.com paranoid/ShadowWhisperer/tracking.fork.txt
 
 # Hatch (customer loyalty platform)
 gethatch.com ads/ShadowWhisperer/Ads.fork.txt
@@ -231,7 +231,7 @@ ip2location.com ads/blocklistproject/hosts.fork.txt
 # IPify (simple IP address API)
 api.ipify.org ads/blocklistproject/hosts.fork.txt
 ipify.org ads/blocklistproject/hosts.fork.txt
-ipify.org tracking-and-telemetry/ShadowWhisperer/tracking.fork.txt
+ipify.org paranoid/ShadowWhisperer/tracking.fork.txt
 www.ipify.org ads/blocklistproject/hosts.fork.txt
 
 # IPQualityScore (fraud detection and IP reputation)
@@ -272,8 +272,8 @@ trk.mail.ru paranoid/hagezi/ultimate.fork.txt
 mailgun.org malicious/RPiList/Malware.fork.txt
 
 # MaxMind (GeoIP database provider)
-download.maxmind.com tracking-and-telemetry/ShadowWhisperer/tracking.fork.txt
-maxmind.com tracking-and-telemetry/ShadowWhisperer/tracking.fork.txt
+download.maxmind.com paranoid/ShadowWhisperer/tracking.fork.txt
+maxmind.com paranoid/ShadowWhisperer/tracking.fork.txt
 
 # Microsoft (technology company)
 arc.msn.com ads/blocklistproject/hosts.fork.txt
@@ -306,7 +306,7 @@ nsfwjs.com porn/oisd/nsfw.fork.txt
 # Nvidia (GeForce Experience services and telemetry)
 events.gfe.nvidia.com tracking-and-telemetry/quidsup/trackers-hosts.fork.txt
 gfe.nvidia.com ads/blocklistproject/hosts.fork.txt
-gfe.nvidia.com tracking-and-telemetry/ShadowWhisperer/tracking.fork.txt
+gfe.nvidia.com paranoid/ShadowWhisperer/tracking.fork.txt
 
 # o2.pl (Polish email and internet service provider)
 poczta.o2.pl porn/Sinfonietta/pornography-hosts.fork.txt
@@ -422,7 +422,7 @@ www.trustpilot.com scam/blocklistproject/scam.fork.txt
 tryhackme.com spam/RPiList/spam-mails.fork.txt
 
 # UptimeRobot (website monitoring service)
-uptimerobot.com tracking-and-telemetry/ShadowWhisperer/tracking.fork.txt
+uptimerobot.com paranoid/ShadowWhisperer/tracking.fork.txt
 
 # Userlike (live chat software)
 userlike-cdn-widgets.s3-eu-west-1.amazonaws.com ads/ShadowWhisperer/Ads.fork.txt
