@@ -25,7 +25,7 @@
 # 2ip.io (IP address lookup service)
 2ip.io malicious/RPiList/Malware.fork.txt
 
-# 2kglobaltrading.com
+# 2K Global Trading (Thai international trading company)
 2kglobaltrading.com malicious/blocklistproject/malware.fork.txt
 2kglobaltrading.com scam/jarelllama/scam.fork.txt
 
@@ -51,9 +51,6 @@ s.click.aliexpress.com malicious/bigdargon/hostsVN.fork.txt
 
 # American Girl (toy company)
 americangirl.com porn/blocklistproject/porn.fork.txt
-
-# android-safebrowsing.google.com
-android-safebrowsing.google.com tracking-and-telemetry/ShadowWhisperer/tracking.fork.txt
 
 # Archive Genocide (Gaza/West Bank war crimes documentation archive)
 archivegenocide.com porn/blocklistproject/porn.fork.txt
@@ -92,6 +89,10 @@ booth.pm porn/StevenBlack/porn.fork.txt
 
 # Brave (web browser)
 referrals.brave.com ads/firebog/Prigent-Ads.fork.txt
+safebrowsing.brave.com tracking-and-telemetry/ShadowWhisperer/tracking.fork.txt
+
+# Broadcom (A-GPS satellite orbit data for faster positioning)
+glpals.com tracking-and-telemetry/ShadowWhisperer/tracking.fork.txt
 
 # Buffer (social media management tool)
 buffer-media-uploads.s3.amazonaws.com phishing/blocklistproject/phishing.fork.txt
@@ -189,15 +190,14 @@ go.fossa.com malicious/RPiList/Malware.fork.txt
 g2a.com fraud/blocklistproject/hosts.fork.txt
 www.g2a.com fraud/blocklistproject/hosts.fork.txt
 
-# glpals.com
-glpals.com tracking-and-telemetry/ShadowWhisperer/tracking.fork.txt
-
 # Google (search engine and technology company)
 # NOTE: blocking ogads-pa.clients6.google.com or feedback-pa.clients6.google.com (most likely in combination) prevents publishing apps from a Google Play Console developer account and causes a "Prediction check failed" error.
+android-safebrowsing.google.com tracking-and-telemetry/ShadowWhisperer/tracking.fork.txt
 developers.google.com tracking-and-telemetry/neodevpro/host.fork.txt
 feedback-pa.clients6.google.com
 lh7-rt.googleusercontent.com spam/RPiList/spam-mails.fork.txt
 ogads-pa.clients6.google.com
+safebrowsing.googleapis.com tracking-and-telemetry/ShadowWhisperer/tracking.fork.txt
 scholar.google.com ads/jerryn70/GoodbyeAds.fork.txt
 storage.googleapis.com gambling/TrustPositif/gambling-indonesia.fork.txt
 t1.gstatic.com tracking-and-telemetry/ShadowWhisperer/tracking.fork.txt
@@ -231,6 +231,7 @@ ip2location.com ads/blocklistproject/hosts.fork.txt
 # IPify (simple IP address API)
 api.ipify.org ads/blocklistproject/hosts.fork.txt
 ipify.org ads/blocklistproject/hosts.fork.txt
+ipify.org tracking-and-telemetry/ShadowWhisperer/tracking.fork.txt
 www.ipify.org ads/blocklistproject/hosts.fork.txt
 
 # IPQualityScore (fraud detection and IP reputation)
@@ -280,6 +281,10 @@ arc.msn.com ads/ShadowWhisperer/Ads.fork.txt
 microsoft.design phishing/RPiList/Phishing-Angriffe.fork.txt
 wcpstatic.microsoft.com ads/ShadowWhisperer/Ads.fork.txt
 
+# Mozilla Thunderbird (email client)
+notifications.thunderbird.net ads/blocklistproject/hosts.fork.txt
+notifications.thunderbird.net ads/ShadowWhisperer/Ads.fork.txt
+
 # MSI (computer hardware manufacturer)
 storage-asset.msi.com gambling/TrustPositif/gambling-indonesia.fork.txt
 
@@ -298,8 +303,10 @@ www.nicovideo.jp porn/StevenBlack/porn.fork.txt
 # NSFWJS (machine learning library for NSFW detection)
 nsfwjs.com porn/oisd/nsfw.fork.txt
 
-# Nvidia (usage telemetry endpoint)
+# Nvidia (GeForce Experience services and telemetry)
 events.gfe.nvidia.com tracking-and-telemetry/quidsup/trackers-hosts.fork.txt
+gfe.nvidia.com ads/blocklistproject/hosts.fork.txt
+gfe.nvidia.com tracking-and-telemetry/ShadowWhisperer/tracking.fork.txt
 
 # o2.pl (Polish email and internet service provider)
 poczta.o2.pl porn/Sinfonietta/pornography-hosts.fork.txt
@@ -313,6 +320,9 @@ cdn.cookielaw.org other/StevenBlack/hosts.fork.txt
 email.mg.outbyte.com malicious/RPiList/Malware.fork.txt
 outbyte.com malicious/DandelionSprout-AntiMalwareHosts.fork.txt
 outbyte.com malicious/RPiList/Malware.fork.txt
+
+# OVH (hosting and email provider)
+ovh.net malicious/DNSBunker/cti.fork.txt
 
 # Patreon (membership platform for creators)
 c6.patreon.com ads/ShadowWhisperer/Ads.fork.txt
@@ -343,8 +353,8 @@ ns2.parking.reg.ru extensions/hagezi/pro.fork.txt
 ns2.parking.reg.ru paranoid/hagezi/ultimate.fork.txt
 parking.reg.ru ads/blocklistproject/hosts.fork.txt
 parking.reg.ru extensions/hagezi/pro.fork.txt
-parking.reg.ru paranoid/hagezi/ultimate.fork.txt
 parking.reg.ru other/StevenBlack/fakenews-gambling-porn.fork.txt
+parking.reg.ru paranoid/hagezi/ultimate.fork.txt
 parking.reg.ru tracking-and-telemetry/neodevpro/host.fork.txt
 www.reg.ru ads/blocklistproject/hosts.fork.txt
 
