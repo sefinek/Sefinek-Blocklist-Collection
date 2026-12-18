@@ -79,4 +79,6 @@ REDIS_PASSWD=...
 
 User-submitted domains in `lists/` are organized by: `ads`, `crypto`, `dating`, `drugs`, `gambling`, `hate-and-junk`, `malicious`, `phishing`, `piracy`, `porn`, `scam`, `suspicious`, `tracking-and-telemetry`, `useless-websites`.
 
+`lists/paranoid/` and `paranoid/` output hold opt-in paranoid lists that may break apps: `telemetry.txt` (telemetry domains that standard lists allow only because apps, games or websites need them) and external lists such as HaGeZi Ultimate. Global whitelist entries (domain without a path) do not apply to it.
+
 False positives are added to `whitelists/main.txt`; file-specific exceptions are supported.

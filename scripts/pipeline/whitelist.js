@@ -38,7 +38,7 @@ const processDirectory = async (dirPath, whitelist, basePath) => {
 		const content = await readFile(fullPath, 'utf8');
 		const lines = content.split('\n');
 
-		const globalList = whitelist.get('*');
+		const globalList = relativePath.startsWith('paranoid/') ? null : whitelist.get('*');
 		const fileList = whitelist.get(relativePath);
 		let domainsRemoved = 0;
 

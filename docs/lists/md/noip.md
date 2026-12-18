@@ -4,7 +4,7 @@
     <h1>📝 Default blocklist collection (hosts)</h1>
     <p>
         📄 » <b>Format: domain.tld</b><br>
-        📥 » <b>Last update: 05.12.2026 / DD.MM.YYYY</b><br>
+        📥 » <b>Last update: 18.12.2026 / DD.MM.YYYY</b><br>
         ⭐ » <b>Mark this repository with a star if you find it useful.</b>
     </p>
 </div>
@@ -26,7 +26,6 @@ https://blocklist.sefinek.net/generated/v1/noip/ads/r-a-y/AdguardMobileAds.fork.
 https://blocklist.sefinek.net/generated/v1/noip/ads/sefinek.hosts.txt
 https://blocklist.sefinek.net/generated/v1/noip/ads/ShadowWhisperer/Ads.fork.txt
 https://blocklist.sefinek.net/generated/v1/noip/ads/yoyo/ads-trackers-etc.fork.txt
-https://blocklist.sefinek.net/generated/v1/noip/amp/ente-dev/google-amp-hosts.fork.txt
 https://blocklist.sefinek.net/generated/v1/noip/crypto/cryptojacking/firebog/Prigent/Crypto.fork.txt
 https://blocklist.sefinek.net/generated/v1/noip/crypto/cryptojacking/hoshsadiq/adblock-nocoin-list.fork.txt
 https://blocklist.sefinek.net/generated/v1/noip/dating-services/sefinek.hosts.txt
@@ -89,7 +88,6 @@ https://blocklist.sefinek.net/generated/v1/noip/suspicious/firebog/w3kbl.fork.tx
 https://blocklist.sefinek.net/generated/v1/noip/suspicious/sefinek.hosts.txt
 https://blocklist.sefinek.net/generated/v1/noip/test.txt
 https://blocklist.sefinek.net/generated/v1/noip/tracking-and-telemetry/0Zinc/easyprivacy.fork.txt
-https://blocklist.sefinek.net/generated/v1/noip/tracking-and-telemetry/ente-dev/tv.fork.txt
 https://blocklist.sefinek.net/generated/v1/noip/tracking-and-telemetry/frogeye/firstparty-trackers-hosts.txt
 https://blocklist.sefinek.net/generated/v1/noip/tracking-and-telemetry/MajkiIT/adguard-mobile-host.fork.txt
 https://blocklist.sefinek.net/generated/v1/noip/tracking-and-telemetry/neodevpro/host.fork.txt

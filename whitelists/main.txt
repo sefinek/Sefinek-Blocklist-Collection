@@ -10,6 +10,8 @@
 #  In case of encountering false positives, we encourage adding such exceptions to the whitelist.
 #  To ensure a smooth and efficient process, adherence to the required format when submitting a Pull Request is mandatory.
 #  The format necessitates including the domain name followed by the path to the file where the false positive was detected.
+#  A domain without a path is allowed in every list except the paranoid lists (lists/paranoid/). Use it for domains that are required
+#  for an app, game or website to work, and add the telemetry ones to lists/paranoid/telemetry.txt as well.
 #
 # - Example:
 #   # Spotify (music streaming)
@@ -30,6 +32,9 @@
 # AdTidy (ad blocking service)
 email-link.adtidy.org ads/yoyo/ads-trackers-etc.fork.txt
 
+# AFRINIC (African Internet registry)
+afrinic.net spam/RPiList/spam-mails.fork.txt
+
 # Ahrefs (SEO and marketing tool)
 ahrefs.com tracking-and-telemetry/neodevpro/host.fork.txt
 ahrefs.com tracking-and-telemetry/ShadowWhisperer/tracking.fork.txt
@@ -46,6 +51,9 @@ s.click.aliexpress.com malicious/bigdargon/hostsVN.fork.txt
 
 # American Girl (toy company)
 americangirl.com porn/blocklistproject/porn.fork.txt
+
+# android-safebrowsing.google.com
+android-safebrowsing.google.com tracking-and-telemetry/ShadowWhisperer/tracking.fork.txt
 
 # Archive Genocide (Gaza/West Bank war crimes documentation archive)
 archivegenocide.com porn/blocklistproject/porn.fork.txt
@@ -68,8 +76,11 @@ ayopramuka-kwarnas.id porn/oisd/nsfw.fork.txt
 bandlab.com gambling/judol/hosts.fork.txt
 
 # Binance (cryptocurrency exchange)
+bntrace.com extensions/hagezi/pro.fork.txt
+bntrace.com paranoid/hagezi/ultimate.fork.txt
 log.bntrace.com ads/jerryn70/GoodbyeAds.fork.txt
 log.bntrace.com extensions/hagezi/pro.fork.txt
+log.bntrace.com paranoid/hagezi/ultimate.fork.txt
 
 # Bitbucket (Git repository hosting)
 bitbucket.io ads/blocklistproject/hosts.fork.txt
@@ -84,6 +95,15 @@ referrals.brave.com ads/firebog/Prigent-Ads.fork.txt
 
 # Buffer (social media management tool)
 buffer-media-uploads.s3.amazonaws.com phishing/blocklistproject/phishing.fork.txt
+
+# BugSnag (error monitoring)
+api.bugsnag.com
+app.bugsnag.com
+bugsnag.com
+notify.bugsnag.com
+sessions.bugsnag.com
+upload.bugsnag.com
+www.bugsnag.com
 
 # CARTO (geospatial data visualization and analytics platform)
 carto.com tracking-and-telemetry/ShadowWhisperer/tracking.fork.txt
@@ -169,17 +189,15 @@ go.fossa.com malicious/RPiList/Malware.fork.txt
 g2a.com fraud/blocklistproject/hosts.fork.txt
 www.g2a.com fraud/blocklistproject/hosts.fork.txt
 
+# glpals.com
+glpals.com tracking-and-telemetry/ShadowWhisperer/tracking.fork.txt
+
 # Google (search engine and technology company)
+# NOTE: blocking ogads-pa.clients6.google.com or feedback-pa.clients6.google.com (most likely in combination) prevents publishing apps from a Google Play Console developer account and causes a "Prediction check failed" error.
 developers.google.com tracking-and-telemetry/neodevpro/host.fork.txt
+feedback-pa.clients6.google.com
 lh7-rt.googleusercontent.com spam/RPiList/spam-mails.fork.txt
-ogads-pa.clients6.google.com ads/blocklistproject/hosts.fork.txt
-ogads-pa.clients6.google.com ads/firebog/AdguardDNS.fork.txt
-ogads-pa.clients6.google.com ads/r-a-y/AdguardMobileAds.fork.txt
-ogads-pa.clients6.google.com ads/ShadowWhisperer/Ads.fork.txt
-ogads-pa.clients6.google.com extensions/MajkiIT/adguard-host.fork.txt
-ogads-pa.clients6.google.com malicious/bigdargon/hostsVN.fork.txt
-ogads-pa.clients6.google.com tracking-and-telemetry/MajkiIT/adguard-mobile-host.fork.txt
-ogads-pa.clients6.google.com tracking-and-telemetry/neodevpro/host.fork.txt
+ogads-pa.clients6.google.com
 scholar.google.com ads/jerryn70/GoodbyeAds.fork.txt
 storage.googleapis.com gambling/TrustPositif/gambling-indonesia.fork.txt
 t1.gstatic.com tracking-and-telemetry/ShadowWhisperer/tracking.fork.txt
@@ -236,6 +254,9 @@ www.komputerswiat.pl malicious/blocklistproject/malware.fork.txt
 # KuCoin (cryptocurrency exchange)
 kucoin.com crypto/cryptojacking/firebog/Prigent/Crypto.fork.txt
 
+# LaunchDarkly (feature flag platform)
+clientsdk.launchdarkly.com spam/RPiList/spam-mails.fork.txt
+
 # Leboncoin (French online classifieds marketplace)
 leboncoin.fr extensions/deathbybandaid/CountryCodesLists-France.fork.txt
 
@@ -244,9 +265,14 @@ secure.livechatinc.com gambling/TrustPositif/gambling-indonesia.fork.txt
 
 # Mail.ru (Russian email and portal service)
 trk.mail.ru extensions/hagezi/pro.fork.txt
+trk.mail.ru paranoid/hagezi/ultimate.fork.txt
 
 # Mailgun (email delivery service)
 mailgun.org malicious/RPiList/Malware.fork.txt
+
+# MaxMind (GeoIP database provider)
+download.maxmind.com tracking-and-telemetry/ShadowWhisperer/tracking.fork.txt
+maxmind.com tracking-and-telemetry/ShadowWhisperer/tracking.fork.txt
 
 # Microsoft (technology company)
 arc.msn.com ads/blocklistproject/hosts.fork.txt
@@ -292,6 +318,11 @@ outbyte.com malicious/RPiList/Malware.fork.txt
 c6.patreon.com ads/ShadowWhisperer/Ads.fork.txt
 email.mailgun.patreon.com ads/jerryn70/GoodbyeAds.fork.txt
 
+# Perfect World (Chinese game publisher)
+# NOTE: event.pwsdk.com is required for in-game events in Neverness to Everness, blocking it may cause errors.
+# https://blocklist.sefinek.net/images/false-positives/nte_etd-6s-mysterious-screen.jpg
+event.pwsdk.com
+
 # Pinterest (image sharing and social media)
 i.pinimg.com spam/RPiList/spam-mails.fork.txt
 
@@ -309,8 +340,10 @@ prepmymeal.com spam/RPiList/spam-mails.fork.txt
 
 # reg.ru (Russian domain registrar and hosting)
 ns2.parking.reg.ru extensions/hagezi/pro.fork.txt
+ns2.parking.reg.ru paranoid/hagezi/ultimate.fork.txt
 parking.reg.ru ads/blocklistproject/hosts.fork.txt
 parking.reg.ru extensions/hagezi/pro.fork.txt
+parking.reg.ru paranoid/hagezi/ultimate.fork.txt
 parking.reg.ru other/StevenBlack/fakenews-gambling-porn.fork.txt
 parking.reg.ru tracking-and-telemetry/neodevpro/host.fork.txt
 www.reg.ru ads/blocklistproject/hosts.fork.txt
@@ -349,6 +382,7 @@ cdn.tailwindcss.com malicious/RPiList/Malware.fork.txt
 
 # Taobao (Chinese e-commerce platform)
 ae-alimelog.taobao.com extensions/hagezi/pro.fork.txt
+ae-alimelog.taobao.com paranoid/hagezi/ultimate.fork.txt
 
 # Tawk.to (live chat application)
 embed.tawk.to ads/blocklistproject/hosts.fork.txt
@@ -383,6 +417,7 @@ uptimerobot.com tracking-and-telemetry/ShadowWhisperer/tracking.fork.txt
 # Userlike (live chat software)
 userlike-cdn-widgets.s3-eu-west-1.amazonaws.com ads/ShadowWhisperer/Ads.fork.txt
 userlike-cdn-widgets.s3-eu-west-1.amazonaws.com extensions/hagezi/pro.fork.txt
+userlike-cdn-widgets.s3-eu-west-1.amazonaws.com paranoid/hagezi/ultimate.fork.txt
 
 # uTorrent (BitTorrent client)
 download-new.utorrent.com abuse/blocklistproject/hosts.fork.txt
@@ -400,6 +435,7 @@ webparanoid.com gambling/TrustPositif/gambling-indonesia.fork.txt
 
 # Windows (Microsoft operating system)
 client.wns.windows.com ads/ShadowWhisperer/Ads.fork.txt
+wns.windows.com ads/ShadowWhisperer/Ads.fork.txt
 
 # WP (Polish web portal and email service)
 onelogin.wpcdn.pl ads/ShadowWhisperer/Ads.fork.txt
@@ -420,42 +456,3 @@ email.mail.zapier.com malicious/RPiList/Malware.fork.txt
 
 # Ziff Media (digital media company)
 cdn.ziffstatic.com ads/blocklistproject/hosts.fork.txt
-
-# afrinic.net
-afrinic.net spam/RPiList/spam-mails.fork.txt
-
-# glpals.com
-glpals.com tracking-and-telemetry/ShadowWhisperer/tracking.fork.txt
-
-# clientsdk.launchdarkly.com
-clientsdk.launchdarkly.com spam/RPiList/spam-mails.fork.txt
-
-# wns.windows.com
-wns.windows.com ads/ShadowWhisperer/Ads.fork.txt
-
-# android-safebrowsing.google.com
-android-safebrowsing.google.com tracking-and-telemetry/ShadowWhisperer/tracking.fork.txt
-
-# ogads-pa.clients6.google.com (blocking this domain, most likely also in combination with blocking feedback-pa.clients6.google.com, prevents app publishing from a Google Play Console developer account and causes a "Prediction check failed" error)
-ogads-pa.clients6.google.com extensions/hagezi/pro.fork.txt
-
-# feedback-pa.clients6.google.com (blocking this domain, most likely also in combination with blocking feedback-pa.clients6.google.com, prevents app publishing from a Google Play Console developer account and causes a "Prediction check failed" error)
-feedback-pa.clients6.google.com tracking-and-telemetry/ShadowWhisperer/tracking.fork.txt
-
-# BugSnag
-bugsnag.com tracking-and-telemetry/neodevpro/host.fork.txt
-bugsnag.com tracking-and-telemetry/quidsup/trackers-hosts.fork.txt
-bugsnag.com tracking-and-telemetry/ShadowWhisperer/tracking.fork.txt
-bugsnag.com extensions/hagezi/pro.fork.txt
-www.bugsnag.com extensions/hagezi/pro.fork.txt
-app.bugsnag.com tracking-and-telemetry/neodevpro/host.fork.txt
-app.bugsnag.com spam/RPiList/spam-mails.fork.txt
-app.bugsnag.com extensions/hagezi/pro.fork.txt
-app.bugsnag.com extensions/oisd/big.fork.txt
-
-# event.pwsdk.com (a domain owned by the Chinese game publisher **Perfect World**. It is required to support in-game events in Neverness to Everness. Blocking it may cause errors with in-game events. https://blocklist.sefinek.net/images/false-positives/nte_etd-6s-mysterious-screen.jpg)
-event.pwsdk.com tracking-and-telemetry/neodevpro/host.fork.txt
-event.pwsdk.com extensions/hagezi/pro.fork.txt
-
-# download.maxmind.com
-download.maxmind.com tracking-and-telemetry/ShadowWhisperer/tracking.fork.txt

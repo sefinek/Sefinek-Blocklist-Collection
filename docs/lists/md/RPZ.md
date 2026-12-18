@@ -4,7 +4,7 @@
     <h1>📝 Default blocklist collection (RPZ)</h1>
     <p>
         📄 » <b>Format: domain.tld CNAME .</b><br>
-        📥 » <b>Last update: 05.12.2026 / DD.MM.YYYY</b><br>
+        📥 » <b>Last update: 18.12.2026 / DD.MM.YYYY</b><br>
         ⭐ » <b>Mark this repository with a star if you find it useful.</b>
     </p>
 </div>
@@ -26,7 +26,6 @@ https://blocklist.sefinek.net/generated/v1/rpz/ads/r-a-y/AdguardMobileAds.fork.t
 https://blocklist.sefinek.net/generated/v1/rpz/ads/sefinek.hosts.txt
 https://blocklist.sefinek.net/generated/v1/rpz/ads/ShadowWhisperer/Ads.fork.txt
 https://blocklist.sefinek.net/generated/v1/rpz/ads/yoyo/ads-trackers-etc.fork.txt
-https://blocklist.sefinek.net/generated/v1/rpz/amp/ente-dev/google-amp-hosts.fork.txt
 https://blocklist.sefinek.net/generated/v1/rpz/crypto/cryptojacking/firebog/Prigent/Crypto.fork.txt
 https://blocklist.sefinek.net/generated/v1/rpz/crypto/cryptojacking/hoshsadiq/adblock-nocoin-list.fork.txt
 https://blocklist.sefinek.net/generated/v1/rpz/dating-services/sefinek.hosts.txt
@@ -89,7 +88,6 @@ https://blocklist.sefinek.net/generated/v1/rpz/suspicious/firebog/w3kbl.fork.txt
 https://blocklist.sefinek.net/generated/v1/rpz/suspicious/sefinek.hosts.txt
 https://blocklist.sefinek.net/generated/v1/rpz/test.txt
 https://blocklist.sefinek.net/generated/v1/rpz/tracking-and-telemetry/0Zinc/easyprivacy.fork.txt
-https://blocklist.sefinek.net/generated/v1/rpz/tracking-and-telemetry/ente-dev/tv.fork.txt
 https://blocklist.sefinek.net/generated/v1/rpz/tracking-and-telemetry/frogeye/firstparty-trackers-hosts.txt
 https://blocklist.sefinek.net/generated/v1/rpz/tracking-and-telemetry/MajkiIT/adguard-mobile-host.fork.txt
 https://blocklist.sefinek.net/generated/v1/rpz/tracking-and-telemetry/neodevpro/host.fork.txt
