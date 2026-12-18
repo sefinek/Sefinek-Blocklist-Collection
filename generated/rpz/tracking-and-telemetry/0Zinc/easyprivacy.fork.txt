@@ -1,5 +1,5 @@
 $TTL 300
-@ SOA localhost. root.localhost. 2026121701 43200 3600 259200 300
+@ SOA localhost. root.localhost. 2026121803 43200 3600 259200 300
   NS  localhost.
 ;       _____   ______   ______   _____   _   _   ______   _  __        ____    _         ____     _____   _  __  _        _____    _____   _______
 ;      / ____| |  ____| |  ____| |_   _| | \ | | |  ____| | |/ /       |  _ \  | |       / __ \   / ____| | |/ / | |      |_   _|  / ____| |__   __|
@@ -9,12 +9,12 @@ $TTL 300
 ;     |_____/  |______| |_|      |_____| |_| \_| |______| |_|\_\       |____/  |______|  \____/   \_____| |_|\_\ |______| |_____| |_____/     |_|
 ;
 ; Title: EasyPrivacy Hosts Blocklist
-; Entries: 40,680 domains
+; Entries: 40,683 domains
 ; Source: https://raw.githubusercontent.com/0Zinc/easylists-for-pihole/master/easyprivacy.txt
 ; License: Unknown, check the source
 ; Format: RPZ
 ; Expires: 1 day
-; Last updated: December 17, 2026 at 1:46 AM UTC | 2026-12-17T01:46:24.618Z
+; Last updated: December 18, 2026 at 3:38 AM UTC | 2026-12-18T03:38:51.949Z
 ;
 ; This file is part of the Sefinek Blocklist Collection, maintained by Sefinek.
 ; Homepage: https://blocklist.sefinek.net
@@ -1438,6 +1438,8 @@ analytics.growthphysics.com CNAME .
 *.analytics.growthphysics.com CNAME .
 analytics.gtflixtv.com CNAME .
 *.analytics.gtflixtv.com CNAME .
+analytics.iatitools.com CNAME .
+*.analytics.iatitools.com CNAME .
 analytics.iraiser.eu CNAME .
 *.analytics.iraiser.eu CNAME .
 analytics.jazel.net CNAME .
@@ -2446,6 +2448,8 @@ gi-client-tracking.goodgamestudios.com CNAME .
 *.gi-client-tracking.goodgamestudios.com CNAME .
 globale-analytics-sdk.global-e.com CNAME .
 *.globale-analytics-sdk.global-e.com CNAME .
+gmn.gloo.com CNAME .
+*.gmn.gloo.com CNAME .
 go.activengage.com CNAME .
 *.go.activengage.com CNAME .
 gollum.monotote.com CNAME .
@@ -3076,6 +3080,8 @@ pv-track.pxtrkapp.com CNAME .
 *.pv-track.pxtrkapp.com CNAME .
 pv-track.venatus.com CNAME .
 *.pv-track.venatus.com CNAME .
+px.f4pz.com CNAME .
+*.px.f4pz.com CNAME .
 px.marchex.io CNAME .
 *.px.marchex.io CNAME .
 px.mountain.com CNAME .
