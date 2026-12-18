@@ -1,9 +1,5 @@
 # CLAUDE.md
 
-This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
-
-## Project Overview
-
 DNS blocklist aggregation and distribution platform. Curates domains across categories (ads, malware, phishing, gambling, tracking, etc.), processes them through a cleaning pipeline, generates output in 7+ DNS server formats, and serves them via a Node.js/Express web interface with real-time metrics.
 
 ## Commands
@@ -58,10 +54,7 @@ Stats exclude bot traffic via a UA regex (`www/utils/isBot.js`) plus an IP-verif
 
 ## Code Style
 
-ESLint enforced (`eslint.config.mjs`):
-- CommonJS modules (`require`/`module.exports`)
-- Tabs for indentation, single quotes, semicolons required
-- Max 4 nested callbacks
+CommonJS; the rest is enforced by ESLint.
 
 ## Environment Variables (`.env`)
 
