@@ -93,6 +93,5 @@ https://blocklist.sefinek.net/generated/v1/unbound/tracking-and-telemetry/MajkiI
 https://blocklist.sefinek.net/generated/v1/unbound/tracking-and-telemetry/neodevpro/host.fork.conf
 https://blocklist.sefinek.net/generated/v1/unbound/tracking-and-telemetry/quidsup/trackers-hosts.fork.conf
 https://blocklist.sefinek.net/generated/v1/unbound/tracking-and-telemetry/sefinek.hosts.conf
-https://blocklist.sefinek.net/generated/v1/unbound/tracking-and-telemetry/ShadowWhisperer/tracking.fork.conf
 https://blocklist.sefinek.net/generated/v1/unbound/useless-websites/sefinek.hosts.conf
 ```

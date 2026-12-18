@@ -117,7 +117,7 @@ module.exports = {
 	// ── Tracking & telemetry ─────────────────────────────────────────────────
 	'tracking-and-telemetry/0Zinc/easyprivacy.fork.txt': { title: 'EasyPrivacy Hosts Blocklist' },
 	'tracking-and-telemetry/MajkiIT/adguard-mobile-host.fork.txt': { title: 'Polish AdGuard Mobile Host Filter', license: 'https://creativecommons.org/licenses/by-nc-sa/4.0' },
-	'tracking-and-telemetry/ShadowWhisperer/tracking.fork.txt': { title: 'ShadowWhisperer Tracking Blocklist' },
+	'paranoid/ShadowWhisperer/tracking.fork.txt': { title: 'ShadowWhisperer Tracking Blocklist' },
 	'tracking-and-telemetry/ente-dev/tv.fork.txt': { title: 'Ente.dev TV Tracking Blocklist' },
 	'tracking-and-telemetry/frogeye/firstparty-trackers-hosts.txt': { title: 'First-Party Trackers Hosts' },
 	'tracking-and-telemetry/neodevpro/host.fork.txt': { title: 'NeoDevPro Host Blocklist' },
