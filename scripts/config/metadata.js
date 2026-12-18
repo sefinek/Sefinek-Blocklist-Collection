@@ -42,6 +42,7 @@ module.exports = {
 	// ── Extensions ───────────────────────────────────────────────────────────
 	'extensions/MajkiIT/adguard-host.fork.txt': { title: 'Polish AdGuard Host Filter', license: 'https://creativecommons.org/licenses/by-nc-sa/4.0' },
 	'extensions/MajkiIT/easy-privacy-host.fork.txt': { title: 'Polish Easy Privacy Host Filter', license: 'https://creativecommons.org/licenses/by-nc-sa/4.0' },
+	'paranoid/hagezi/ultimate.fork.txt': { title: 'HaGeZi Ultimate Blocklist', description: 'The most aggressive HaGeZi multi list. It can break apps and websites, so use it only if you are ready to unblock domains.' },
 	'extensions/hagezi/pro.fork.txt': { description: 'Big broom - Cleans the Internet and protects your privacy! Blocks Ads, Affiliate, Tracking, Metrics, Telemetry, Phishing, Malware, Scam, Fake, Cryptojacking and other "Crap".' },
 	'extensions/r-a-y/AdguardApps.fork.txt': { title: 'AdGuard Apps Blocklist' },
 	'extensions/r-a-y/AdguardMobileSpyware.fork.txt': { title: 'AdGuard Mobile Spyware Blocklist' },

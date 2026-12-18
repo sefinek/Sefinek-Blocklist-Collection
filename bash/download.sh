@@ -88,6 +88,7 @@ readonly urls=(
   # Extension
   "https://big.oisd.nl/domainswild2 extensions/oisd/big.fork.txt"
   "https://raw.githubusercontent.com/hagezi/dns-blocklists-legacy/main/hosts/pro.txt extensions/hagezi/pro.fork.txt"
+  "https://raw.githubusercontent.com/hagezi/dns-blocklists-legacy/main/hosts/ultimate.txt paranoid/hagezi/ultimate.fork.txt"
   "https://raw.githubusercontent.com/MajkiIT/polish-ads-filter/master/polish-pihole-filters/adguard_host.txt extensions/MajkiIT/adguard-host.fork.txt"
   "https://raw.githubusercontent.com/MajkiIT/polish-ads-filter/master/polish-pihole-filters/easy_privacy_host.txt extensions/MajkiIT/easy-privacy-host.fork.txt"
   "https://raw.githubusercontent.com/r-a-y/mobile-hosts/master/AdguardMobileSpyware.txt extensions/r-a-y/AdguardMobileSpyware.fork.txt"
@@ -151,8 +152,8 @@ download_file() {
     error_msg="${error_msg##*$'\n'}"
   elif grep -m 1 -E '[^[:space:]]' "$temp_path" | grep -qE '^[[:space:]]*<'; then
     error_msg="Received an HTML page instead of a list"
-  elif ! grep -qvE '^[[:space:]]*([#!]|$)' "$temp_path"; then
-    error_msg="The list has no entries"
+  elif ! grep -qE '^[[:space:]]*([0-9a-fA-F.:]+[[:space:]]+|\|\||\*\.)?[A-Za-z0-9_-]+(\.[A-Za-z0-9_-]+)+\.?([[:space:]^#]|$)' "$temp_path"; then
+    error_msg="The list has no domain entries"
   else
     file_size=$(wc -c < "$temp_path")
     mv -f "$temp_path" "$full_path"

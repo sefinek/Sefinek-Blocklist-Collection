@@ -4,7 +4,7 @@
     <h1>📝 Default blocklist collection for Unbound</h1>
     <p>
         📄 » <b>Format: local-zone: "domain.tld." always_nxdomain</b><br>
-        📥 » <b>Last update: 05.12.2026 / DD.MM.YYYY</b><br>
+        📥 » <b>Last update: 18.12.2026 / DD.MM.YYYY</b><br>
         ⭐ » <b>Mark this repository with a star if you find it useful.</b>
     </p>
 </div>
@@ -26,7 +26,6 @@ https://blocklist.sefinek.net/generated/v1/unbound/ads/r-a-y/AdguardMobileAds.fo
 https://blocklist.sefinek.net/generated/v1/unbound/ads/sefinek.hosts.conf
 https://blocklist.sefinek.net/generated/v1/unbound/ads/ShadowWhisperer/Ads.fork.conf
 https://blocklist.sefinek.net/generated/v1/unbound/ads/yoyo/ads-trackers-etc.fork.conf
-https://blocklist.sefinek.net/generated/v1/unbound/amp/ente-dev/google-amp-hosts.fork.conf
 https://blocklist.sefinek.net/generated/v1/unbound/crypto/cryptojacking/firebog/Prigent/Crypto.fork.conf
 https://blocklist.sefinek.net/generated/v1/unbound/crypto/cryptojacking/hoshsadiq/adblock-nocoin-list.fork.conf
 https://blocklist.sefinek.net/generated/v1/unbound/dating-services/sefinek.hosts.conf
@@ -89,7 +88,6 @@ https://blocklist.sefinek.net/generated/v1/unbound/suspicious/firebog/w3kbl.fork
 https://blocklist.sefinek.net/generated/v1/unbound/suspicious/sefinek.hosts.conf
 https://blocklist.sefinek.net/generated/v1/unbound/test.conf
 https://blocklist.sefinek.net/generated/v1/unbound/tracking-and-telemetry/0Zinc/easyprivacy.fork.conf
-https://blocklist.sefinek.net/generated/v1/unbound/tracking-and-telemetry/ente-dev/tv.fork.conf
 https://blocklist.sefinek.net/generated/v1/unbound/tracking-and-telemetry/frogeye/firstparty-trackers-hosts.conf
 https://blocklist.sefinek.net/generated/v1/unbound/tracking-and-telemetry/MajkiIT/adguard-mobile-host.fork.conf
 https://blocklist.sefinek.net/generated/v1/unbound/tracking-and-telemetry/neodevpro/host.fork.conf
