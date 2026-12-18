@@ -54,6 +54,7 @@ jobs:
           else
             FILE_COUNT=$(git diff --name-only --cached | grep -c . || true)
             git commit -m "Deduplicate lists/ (${{ github.sha }}) [$FILE_COUNT files] [skip ci] - $(date -u '+%Y-%m-%d %H:%M:%S UTC')"
+            git pull --rebase origin main
             git push origin main
           fi
 
