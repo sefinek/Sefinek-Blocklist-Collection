@@ -1,9 +1,5 @@
-; DEPRECATED: This list is no longer supported.
-; It will no longer receive updates. Please remove it from your DNS filter.
-; Generate an up-to-date blocklist collection: https://sefinek.net/tools/blocklist-generator
-
 $TTL 300
-@ SOA localhost. root.localhost. 2026112206 43200 3600 259200 300
+@ SOA localhost. root.localhost. 2026121816 43200 3600 259200 300
   NS  localhost.
 ;       _____   ______   ______   _____   _   _   ______   _  __        ____    _         ____     _____   _  __  _        _____    _____   _______
 ;      / ____| |  ____| |  ____| |_   _| | \ | | |  ____| | |/ /       |  _ \  | |       / __ \   / ____| | |/ / | |      |_   _|  / ____| |__   __|
@@ -13,12 +9,12 @@ $TTL 300
 ;     |_____/  |______| |_|      |_____| |_| \_| |______| |_|\_\       |____/  |______|  \____/   \_____| |_|\_\ |______| |_____| |_____/     |_|
 ;
 ; Title: Ads Blocklist
-; Entries: 235,877 domains
-; Source: https://blocklistproject.github.io/Lists/ads.txt
+; Entries: 235,870 domains
+; Source: Unknown source (external list)
 ; License: Unknown, check the source
 ; Format: RPZ
 ; Expires: 1 day
-; Last updated: November 22, 2026 at 6:11 AM UTC | 2026-11-22T06:11:21.547Z
+; Last updated: December 18, 2026 at 4:40 PM UTC | 2026-12-18T16:40:33.144Z
 ;
 ; This file is part of the Sefinek Blocklist Collection, maintained by Sefinek.
 ; Homepage: https://blocklist.sefinek.net
@@ -103354,8 +103350,6 @@ api.bugly.qq.com CNAME .
 *.api.bugly.qq.com CNAME .
 api.bugsee.com CNAME .
 *.api.bugsee.com CNAME .
-api.bugsnag.com CNAME .
-*.api.bugsnag.com CNAME .
 api.buysellads.com CNAME .
 *.api.buysellads.com CNAME .
 api.c-launcher.com CNAME .
@@ -105446,8 +105440,6 @@ app.bugfender.com CNAME .
 *.app.bugfender.com CNAME .
 app.bugreplay.com CNAME .
 *.app.bugreplay.com CNAME .
-app.bugsnag.com CNAME .
-*.app.bugsnag.com CNAME .
 app.cdn.lookbookhq.com CNAME .
 *.app.cdn.lookbookhq.com CNAME .
 app.chat.global.xiaomi.net CNAME .
@@ -133278,8 +133270,6 @@ bugsense.appspot.com CNAME .
 *.bugsense.appspot.com CNAME .
 bugsense.com CNAME .
 *.bugsense.com CNAME .
-bugsnag.com CNAME .
-*.bugsnag.com CNAME .
 bugstest.adition.com CNAME .
 *.bugstest.adition.com CNAME .
 bugsurf.com CNAME .
@@ -299786,8 +299776,6 @@ notify.bubble.is CNAME .
 *.notify.bubble.is CNAME .
 notify.bugsnag.appstore.a2z.com CNAME .
 *.notify.bugsnag.appstore.a2z.com CNAME .
-notify.bugsnag.com CNAME .
-*.notify.bugsnag.com CNAME .
 notify.dev CNAME .
 *.notify.dev CNAME .
 notify.hindustantimes.com CNAME .
@@ -363596,8 +363584,6 @@ sessionm.com CNAME .
 *.sessionm.com CNAME .
 sessionnewspaperthirteenth.com CNAME .
 *.sessionnewspaperthirteenth.com CNAME .
-sessions.bugsnag.com CNAME .
-*.sessions.bugsnag.com CNAME .
 sessions.exchange CNAME .
 *.sessions.exchange CNAME .
 sessions.mobileroadie.com CNAME .
@@ -413068,8 +413054,6 @@ upload.adtech.fr CNAME .
 *.upload.adtech.fr CNAME .
 upload.adtech.us CNAME .
 *.upload.adtech.us CNAME .
-upload.bugsnag.com CNAME .
-*.upload.bugsnag.com CNAME .
 upload.juxiao.mediav.com CNAME .
 *.upload.juxiao.mediav.com CNAME .
 upload.kipa.co.il CNAME .
