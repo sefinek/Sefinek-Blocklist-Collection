@@ -1,5 +1,5 @@
 $TTL 300
-@ SOA localhost. root.localhost. 2026121400 43200 3600 259200 300
+@ SOA localhost. root.localhost. 2026122016 43200 3600 259200 300
   NS  localhost.
 ;       _____   ______   ______   _____   _   _   ______   _  __        ____    _         ____     _____   _  __  _        _____    _____   _______
 ;      / ____| |  ____| |  ____| |_   _| | \ | | |  ____| | |/ /       |  _ \  | |       / __ \   / ____| | |/ / | |      |_   _|  / ____| |__   __|
@@ -9,17 +9,19 @@ $TTL 300
 ;     |_____/  |______| |_|      |_____| |_| \_| |______| |_|\_\       |____/  |______|  \____/   \_____| |_|\_\ |______| |_____| |_____/     |_|
 ;
 ; Title: First-Party Trackers Hosts
-; Entries: 15,122 domains
+; Entries: 15,136 domains
 ; Source: https://hostfiles.frogeye.fr/firstparty-trackers-hosts.txt
 ; License: Unknown, check the source
 ; Format: RPZ
 ; Expires: 1 day
-; Last updated: December 14, 2026 at 12:28 AM UTC | 2026-12-14T00:28:48.795Z
+; Last updated: December 20, 2026 at 4:41 PM UTC | 2026-12-20T16:41:50.378Z
 ;
 ; This file is part of the Sefinek Blocklist Collection, maintained by Sefinek.
 ; Homepage: https://blocklist.sefinek.net
 ; Report false positives: https://blocklist.sefinek.net/false-positives
 ; -------------------------------------------------------------------------------------------------------------------------------------------------------
+101230059950694.wt-eu02.net CNAME .
+*.101230059950694.wt-eu02.net CNAME .
 106075.genieessp.com CNAME .
 *.106075.genieessp.com CNAME .
 107006243521810.wt-eu02.net CNAME .
@@ -28,6 +30,8 @@ $TTL 300
 *.108557.genieessp.com CNAME .
 112686412066259.wt-eu02.net CNAME .
 *.112686412066259.wt-eu02.net CNAME .
+117490221505998.wt-eu02.net CNAME .
+*.117490221505998.wt-eu02.net CNAME .
 145003564476173.wt-eu02.net CNAME .
 *.145003564476173.wt-eu02.net CNAME .
 148749046266446.wt-eu02.net CNAME .
@@ -44,6 +48,8 @@ $TTL 300
 *.196380495960676.mateti.net CNAME .
 1976.hallswindowcenter.com CNAME .
 *.1976.hallswindowcenter.com CNAME .
+208005830805862.wt-eu02.net CNAME .
+*.208005830805862.wt-eu02.net CNAME .
 215973748390194.wt-eu02.net CNAME .
 *.215973748390194.wt-eu02.net CNAME .
 227633596530844.wt-eu02.net CNAME .
@@ -60,8 +66,6 @@ $TTL 300
 *.285545256993116.wt-eu02.net CNAME .
 286813086616891.wt-eu02.net CNAME .
 *.286813086616891.wt-eu02.net CNAME .
-2.brinkshome.com CNAME .
-*.2.brinkshome.com CNAME .
 2.krayden.com CNAME .
 *.2.krayden.com CNAME .
 2k.trackgecko.pl CNAME .
@@ -92,8 +96,6 @@ $TTL 300
 *.349655011509897.mateti.net CNAME .
 367171131378433.wt-eu02.net CNAME .
 *.367171131378433.wt-eu02.net CNAME .
-368352020330673.wt-eu02.net CNAME .
-*.368352020330673.wt-eu02.net CNAME .
 370212450674777.mateti.net CNAME .
 *.370212450674777.mateti.net CNAME .
 371033713452477.wt-eu02.net CNAME .
@@ -120,8 +122,8 @@ $TTL 300
 *.469816027576686.mateti.net CNAME .
 470719744966924.wt-eu02.net CNAME .
 *.470719744966924.wt-eu02.net CNAME .
-4711.lineadirecta.com CNAME .
-*.4711.lineadirecta.com CNAME .
+4711.vivaz.com CNAME .
+*.4711.vivaz.com CNAME .
 482221458407393.wt-eu02.net CNAME .
 *.482221458407393.wt-eu02.net CNAME .
 484879729086450.wt-eu02.net CNAME .
@@ -142,6 +144,8 @@ $TTL 300
 *.554833903189763.wt-eu02.net CNAME .
 5709751.ab.soul-cycle.email CNAME .
 *.5709751.ab.soul-cycle.email CNAME .
+579960529907681.wt-eu02.net CNAME .
+*.579960529907681.wt-eu02.net CNAME .
 590838755166551.wt-eu02.net CNAME .
 *.590838755166551.wt-eu02.net CNAME .
 598189357306993.wt-eu02.net CNAME .
@@ -194,10 +198,10 @@ $TTL 300
 *.729347163621496.wt-eu02.net CNAME .
 730059294506327.wt-eu02.net CNAME .
 *.730059294506327.wt-eu02.net CNAME .
+734235127041830.wt-eu02.net CNAME .
+*.734235127041830.wt-eu02.net CNAME .
 734297997850272.wt-eu02.net CNAME .
 *.734297997850272.wt-eu02.net CNAME .
-737859735586197.wt-eu02.net CNAME .
-*.737859735586197.wt-eu02.net CNAME .
 752542050590835.wt-eu02.net CNAME .
 *.752542050590835.wt-eu02.net CNAME .
 752828619977374.wt-eu02.net CNAME .
@@ -232,18 +236,20 @@ $TTL 300
 *.823532764568303.wt-eu02.net CNAME .
 827040521851188.wt-eu02.net CNAME .
 *.827040521851188.wt-eu02.net CNAME .
+842359050480299.mateti.net CNAME .
+*.842359050480299.mateti.net CNAME .
 842359050480299.wt-eu02.net CNAME .
 *.842359050480299.wt-eu02.net CNAME .
 849036415619964.wt-eu02.net CNAME .
 *.849036415619964.wt-eu02.net CNAME .
+849715076759606.mateti.net CNAME .
+*.849715076759606.mateti.net CNAME .
 854652424848633.wt-eu02.net CNAME .
 *.854652424848633.wt-eu02.net CNAME .
 864229213109397.wt-eu02.net CNAME .
 *.864229213109397.wt-eu02.net CNAME .
 865411762489824.wt-eu02.net CNAME .
 *.865411762489824.wt-eu02.net CNAME .
-877979016491790.wt-eu02.net CNAME .
-*.877979016491790.wt-eu02.net CNAME .
 893825625040746.wt-eu02.net CNAME .
 *.893825625040746.wt-eu02.net CNAME .
 913854712272815.wt-eu02.net CNAME .
@@ -290,8 +296,6 @@ a10255.actonsoftware.com CNAME .
 *.a10255.actonsoftware.com CNAME .
 a1069.actonsoftware.com CNAME .
 *.a1069.actonsoftware.com CNAME .
-a11058.actonservice.com CNAME .
-*.a11058.actonservice.com CNAME .
 a11426.actonservice.com CNAME .
 *.a11426.actonservice.com CNAME .
 a11468.actonservice.com CNAME .
@@ -354,8 +358,6 @@ a1.api.bbc.co.uk CNAME .
 *.a1.api.bbc.co.uk CNAME .
 a20069.actonsoftware.com CNAME .
 *.a20069.actonsoftware.com CNAME .
-a2006.actonsoftware.com CNAME .
-*.a2006.actonsoftware.com CNAME .
 a20130.actonsoftware.com CNAME .
 *.a20130.actonsoftware.com CNAME .
 a20210.actonsoftware.com CNAME .
@@ -374,8 +376,6 @@ a21703.actonsoftware.com CNAME .
 *.a21703.actonsoftware.com CNAME .
 a21709.actonsoftware.com CNAME .
 *.a21709.actonsoftware.com CNAME .
-a21814.actonsoftware.com CNAME .
-*.a21814.actonsoftware.com CNAME .
 a22527.actonsoftware.com CNAME .
 *.a22527.actonsoftware.com CNAME .
 a2263.actonsoftware.com CNAME .
@@ -412,8 +412,8 @@ a29565.actonservice.com CNAME .
 *.a29565.actonservice.com CNAME .
 a29798.actonservice.com CNAME .
 *.a29798.actonservice.com CNAME .
-a30331.actonsoftware.com CNAME .
-*.a30331.actonsoftware.com CNAME .
+a29868.actonservice.com CNAME .
+*.a29868.actonservice.com CNAME .
 a30616.actonsoftware.com CNAME .
 *.a30616.actonsoftware.com CNAME .
 a30667.actonservice.com CNAME .
@@ -452,12 +452,16 @@ a35827.actonservice.com CNAME .
 *.a35827.actonservice.com CNAME .
 a35940.actonsoftware.com CNAME .
 *.a35940.actonsoftware.com CNAME .
+a3662.actonsoftware.com CNAME .
+*.a3662.actonsoftware.com CNAME .
 a36734.actonsoftware.com CNAME .
 *.a36734.actonsoftware.com CNAME .
 a37128.actonsoftware.com CNAME .
 *.a37128.actonsoftware.com CNAME .
 a37371.actonsoftware.com CNAME .
 *.a37371.actonsoftware.com CNAME .
+a38839.actonsoftware.com CNAME .
+*.a38839.actonsoftware.com CNAME .
 a39176.actonservice.com CNAME .
 *.a39176.actonservice.com CNAME .
 a39204.actonsoftware.com CNAME .
@@ -468,24 +472,16 @@ a40587.actonservice.com CNAME .
 *.a40587.actonservice.com CNAME .
 a40856.actonsoftware.com CNAME .
 *.a40856.actonsoftware.com CNAME .
-a41559.actonsoftware.com CNAME .
-*.a41559.actonsoftware.com CNAME .
 a41664.actonsoftware.com CNAME .
 *.a41664.actonsoftware.com CNAME .
-a41765.actonsoftware.com CNAME .
-*.a41765.actonsoftware.com CNAME .
 a41864.actonsoftware.com CNAME .
 *.a41864.actonsoftware.com CNAME .
-a42327.actonsoftware.com CNAME .
-*.a42327.actonsoftware.com CNAME .
 a43821.actonservice.com CNAME .
 *.a43821.actonservice.com CNAME .
 a44263.actonservice.com CNAME .
 *.a44263.actonservice.com CNAME .
 a46534.actonservice.com CNAME .
 *.a46534.actonservice.com CNAME .
-a4712.actonsoftware.com CNAME .
-*.a4712.actonsoftware.com CNAME .
 a6689.actonsoftware.com CNAME .
 *.a6689.actonsoftware.com CNAME .
 a856e4fc.eulerian.io CNAME .
@@ -588,14 +584,14 @@ ablink.daily.pray.com CNAME .
 *.ablink.daily.pray.com CNAME .
 ablink.e.jackpocket.com CNAME .
 *.ablink.e.jackpocket.com CNAME .
+ablink.email.etsy.com CNAME .
+*.ablink.email.etsy.com CNAME .
 ablink.emails.spothero.com CNAME .
 *.ablink.emails.spothero.com CNAME .
 ablink.em.redmart.com CNAME .
 *.ablink.em.redmart.com CNAME .
 ablink.help.shopwell.com CNAME .
 *.ablink.help.shopwell.com CNAME .
-ablink.mail1.iheart.com CNAME .
-*.ablink.mail1.iheart.com CNAME .
 ablink.marketing.li.me CNAME .
 *.ablink.marketing.li.me CNAME .
 ablink.marketing.onxmaps.com CNAME .
@@ -636,6 +632,8 @@ ablinks.marketing.numi.com CNAME .
 *.ablinks.marketing.numi.com CNAME .
 ablinks.news.learnwithhomer.com CNAME .
 *.ablinks.news.learnwithhomer.com CNAME .
+ablinksuni.a.grubhub.com CNAME .
+*.ablinksuni.a.grubhub.com CNAME .
 ablinksuni.a.seamless.com CNAME .
 *.ablinksuni.a.seamless.com CNAME .
 ablink.tchicken.popeyes.com CNAME .
@@ -688,6 +686,8 @@ acemetrics.aaa.com CNAME .
 *.acemetrics.aaa.com CNAME .
 acl.wowma.jp CNAME .
 *.acl.wowma.jp CNAME .
+acmilanitalia01.wt-eu02.net CNAME .
+*.acmilanitalia01.wt-eu02.net CNAME .
 acoor-environnement.com CNAME .
 *.acoor-environnement.com CNAME .
 acs.woolworths.com.au CNAME .
@@ -702,8 +702,6 @@ act.convergencetraining.com CNAME .
 *.act.convergencetraining.com CNAME .
 action.advisorycloud.com CNAME .
 *.action.advisorycloud.com CNAME .
-activation.depop.com CNAME .
-*.activation.depop.com CNAME .
 activity.newlook.com CNAME .
 *.activity.newlook.com CNAME .
 act.jonasconstruction.com CNAME .
@@ -712,16 +710,12 @@ acton1.avisbudget.com CNAME .
 *.acton1.avisbudget.com CNAME .
 acton.avisbudget.com CNAME .
 *.acton.avisbudget.com CNAME .
-act-on.bdoalliance.com CNAME .
-*.act-on.bdoalliance.com CNAME .
 acton.enrollment.org CNAME .
 *.acton.enrollment.org CNAME .
 acton.glic.com CNAME .
 *.acton.glic.com CNAME .
 acton.highroadsolution.com CNAME .
 *.acton.highroadsolution.com CNAME .
-acton.learninga-z.com CNAME .
-*.acton.learninga-z.com CNAME .
 act-on-marketing.asidesignsoftware.com CNAME .
 *.act-on-marketing.asidesignsoftware.com CNAME .
 acton.prolabs.com CNAME .
@@ -748,8 +742,6 @@ adalytics.adastra.digital CNAME .
 *.adalytics.adastra.digital CNAME .
 adamhall01.webtrekk.net CNAME .
 *.adamhall01.webtrekk.net CNAME .
-adbedgeexp.aircanada.com CNAME .
-*.adbedgeexp.aircanada.com CNAME .
 adb-secured.kijk.nl CNAME .
 *.adb-secured.kijk.nl CNAME .
 adbsmetrics.hyundai.com CNAME .
@@ -780,8 +772,6 @@ adobeanalytics.aerotek.com CNAME .
 *.adobeanalytics.aerotek.com CNAME .
 adobeanalytics.bws.com.au CNAME .
 *.adobeanalytics.bws.com.au CNAME .
-adobeanalytics.danmurphys.com.au CNAME .
-*.adobeanalytics.danmurphys.com.au CNAME .
 adobe-analytics-dc.belastingdienst.nl CNAME .
 *.adobe-analytics-dc.belastingdienst.nl CNAME .
 adobeanalytics.geico.com CNAME .
@@ -814,8 +804,6 @@ adobe.tt.omtrdc.net CNAME .
 *.adobe.tt.omtrdc.net CNAME .
 ads.as.criteo.com CNAME .
 *.ads.as.criteo.com CNAME .
-adservice.hani.co.kr CNAME .
-*.adservice.hani.co.kr CNAME .
 ads.eu.criteo.com CNAME .
 *.ads.eu.criteo.com CNAME .
 ads.genieessp.com CNAME .
@@ -912,8 +900,6 @@ aem.hb.omtrdc.net CNAME .
 *.aem.hb.omtrdc.net CNAME .
 aentcj.kingarthurflour.com CNAME .
 *.aentcj.kingarthurflour.com CNAME .
-aeonbankltd.tt.omtrdc.net CNAME .
-*.aeonbankltd.tt.omtrdc.net CNAME .
 aep.att.com CNAME .
 *.aep.att.com CNAME .
 aepxlg.adobe.com CNAME .
@@ -926,18 +912,12 @@ aetna.tt.omtrdc.net CNAME .
 *.aetna.tt.omtrdc.net CNAME .
 aetv.hb.omtrdc.net CNAME .
 *.aetv.hb.omtrdc.net CNAME .
-aetv.tt.omtrdc.net CNAME .
-*.aetv.tt.omtrdc.net CNAME .
-a.evergage.com CNAME .
-*.a.evergage.com CNAME .
 affiliate.amplifi.com CNAME .
 *.affiliate.amplifi.com CNAME .
 affiliate.entireweb.com CNAME .
 *.affiliate.entireweb.com CNAME .
 affiliate.fsastore.com CNAME .
 *.affiliate.fsastore.com CNAME .
-affiliate.hsastore.com CNAME .
-*.affiliate.hsastore.com CNAME .
 affiliate.hypercentage.com CNAME .
 *.affiliate.hypercentage.com CNAME .
 affiliates.purevpn.com CNAME .
@@ -982,8 +962,6 @@ aip.actonservice.com CNAME .
 *.aip.actonservice.com CNAME .
 airbusgroup-de01.wt-eu02.net CNAME .
 *.airbusgroup-de01.wt-eu02.net CNAME .
-aktionrsbank01.wt-eu02.net CNAME .
-*.aktionrsbank01.wt-eu02.net CNAME .
 al01.eulerian.com CNAME .
 *.al01.eulerian.com CNAME .
 al01.eulerian.fr CNAME .
@@ -1014,8 +992,6 @@ aleloinst.tt.omtrdc.net CNAME .
 *.aleloinst.tt.omtrdc.net CNAME .
 alerts.act-on.com CNAME .
 *.alerts.act-on.com CNAME .
-allianz01.webtrekk.net CNAME .
-*.allianz01.webtrekk.net CNAME .
 allianz-voyage-fr.eulerian.net CNAME .
 *.allianz-voyage-fr.eulerian.net CNAME .
 allinde01.wt-eu02.net CNAME .
@@ -1024,6 +1000,8 @@ allstate.tt.omtrdc.net CNAME .
 *.allstate.tt.omtrdc.net CNAME .
 ally.tt.omtrdc.net CNAME .
 *.ally.tt.omtrdc.net CNAME .
+al-smetrics.vizio.com CNAME .
+*.al-smetrics.vizio.com CNAME .
 also01.wt-eu02.net CNAME .
 *.also01.wt-eu02.net CNAME .
 amazonhr.tt.omtrdc.net CNAME .
@@ -1068,8 +1046,6 @@ analytics.airindia.com CNAME .
 *.analytics.airindia.com CNAME .
 analytics.americanfunds.com CNAME .
 *.analytics.americanfunds.com CNAME .
-analytics-api.musicmagpie.co.uk CNAME .
-*.analytics-api.musicmagpie.co.uk CNAME .
 analytics.asml.com CNAME .
 *.analytics.asml.com CNAME .
 analytics.capitalgroup.com CNAME .
@@ -1078,6 +1054,8 @@ analytics.changiairport.com CNAME .
 *.analytics.changiairport.com CNAME .
 analytics.cibc.com CNAME .
 *.analytics.cibc.com CNAME .
+analytics.data.lloydsbankinggroup.com CNAME .
+*.analytics.data.lloydsbankinggroup.com CNAME .
 analytics.hardrock.com CNAME .
 *.analytics.hardrock.com CNAME .
 analytics.hermesworld.com CNAME .
@@ -1108,8 +1086,6 @@ analytics.nordea.se CNAME .
 *.analytics.nordea.se CNAME .
 analytics.pnc.com CNAME .
 *.analytics.pnc.com CNAME .
-analytics.porsche.com CNAME .
-*.analytics.porsche.com CNAME .
 analytics.qualcomm.com CNAME .
 *.analytics.qualcomm.com CNAME .
 analytics.reliant.com CNAME .
@@ -1166,8 +1142,6 @@ ans.mlb.com CNAME .
 *.ans.mlb.com CNAME .
 ans.sny.tv CNAME .
 *.ans.sny.tv CNAME .
-an.yesnetwork.com CNAME .
-*.an.yesnetwork.com CNAME .
 anz7.allianz-voyage.fr CNAME .
 *.anz7.allianz-voyage.fr CNAME .
 ao.csgactuarial.com CNAME .
@@ -1268,12 +1242,12 @@ api.relevantonline.eu CNAME .
 *.api.relevantonline.eu CNAME .
 api.weltevree.eu CNAME .
 *.api.weltevree.eu CNAME .
-apm6.chausport.com CNAME .
-*.apm6.chausport.com CNAME .
 apodiscounterpl01.webtrekk.net CNAME .
 *.apodiscounterpl01.webtrekk.net CNAME .
 aponeo01.webtrekk.net CNAME .
 *.aponeo01.webtrekk.net CNAME .
+appartements-vacances.eulerian.net CNAME .
+*.appartements-vacances.eulerian.net CNAME .
 app.dickssportinggoods.com CNAME .
 *.app.dickssportinggoods.com CNAME .
 app.golfgalaxy.com CNAME .
@@ -1318,8 +1292,6 @@ arg.mail.pampers.com CNAME .
 *.arg.mail.pampers.com CNAME .
 arg.mail.pantene.com CNAME .
 *.arg.mail.pantene.com CNAME .
-arg.pg-multimarca-ar.com CNAME .
-*.arg.pg-multimarca-ar.com CNAME .
 ar.i-run.fr CNAME .
 *.ar.i-run.fr CNAME .
 arkena.hb.omtrdc.net CNAME .
@@ -1358,8 +1330,6 @@ as.fitbook.de CNAME .
 *.as.fitbook.de CNAME .
 asideasiconistshop01.wt-eu02.net CNAME .
 *.asideasiconistshop01.wt-eu02.net CNAME .
-as.myhomebook.de CNAME .
-*.as.myhomebook.de CNAME .
 aspiagitalia01.wt-eu02.net CNAME .
 *.aspiagitalia01.wt-eu02.net CNAME .
 aspringer01.wt-eu02.net CNAME .
@@ -1370,6 +1340,8 @@ as.saiglobal.com CNAME .
 *.as.saiglobal.com CNAME .
 assetmanagement.att.com CNAME .
 *.assetmanagement.att.com CNAME .
+associate.foreclosure.com CNAME .
+*.associate.foreclosure.com CNAME .
 association.locktonaffinity.net CNAME .
 *.association.locktonaffinity.net CNAME .
 as.stylebook.de CNAME .
@@ -1504,6 +1476,8 @@ a-weareknitters-fr.eulerian.net CNAME .
 *.a-weareknitters-fr.eulerian.net CNAME .
 awuapj.landwatch.com CNAME .
 *.awuapj.landwatch.com CNAME .
+axalta.wt-eu02.net CNAME .
+*.axalta.wt-eu02.net CNAME .
 axisbank.tt.omtrdc.net CNAME .
 *.axisbank.tt.omtrdc.net CNAME .
 ax-mms.autoexpress.co.uk CNAME .
@@ -1540,6 +1514,8 @@ axp.ksn.com CNAME .
 *.axp.ksn.com CNAME .
 axp.ktla.com CNAME .
 *.axp.ktla.com CNAME .
+axp.kxan.com CNAME .
+*.axp.kxan.com CNAME .
 axp.myfox8.com CNAME .
 *.axp.myfox8.com CNAME .
 axp.nbc4i.com CNAME .
@@ -1560,8 +1536,6 @@ axp.wfla.com CNAME .
 *.axp.wfla.com CNAME .
 axp.wgntv.com CNAME .
 *.axp.wgntv.com CNAME .
-axp.who13.com CNAME .
-*.axp.who13.com CNAME .
 axp.wjtv.com CNAME .
 *.axp.wjtv.com CNAME .
 axp.wkbn.com CNAME .
@@ -1598,8 +1572,6 @@ b2binfo.canon-europe.com CNAME .
 *.b2binfo.canon-europe.com CNAME .
 b2b.intrum.lt CNAME .
 *.b2b.intrum.lt CNAME .
-b6ft.zone-turf.fr CNAME .
-*.b6ft.zone-turf.fr CNAME .
 b.aecf.org CNAME .
 *.b.aecf.org CNAME .
 baet.outiland.fr CNAME .
@@ -1610,8 +1582,6 @@ bamboo-external.act-on.net CNAME .
 *.bamboo-external.act-on.net CNAME .
 bamtech.tt.omtrdc.net CNAME .
 *.bamtech.tt.omtrdc.net CNAME .
-bancaifisitalia01.wt-eu02.net CNAME .
-*.bancaifisitalia01.wt-eu02.net CNAME .
 bancoazteca.tt.omtrdc.net CNAME .
 *.bancoazteca.tt.omtrdc.net CNAME .
 bancobmg.tt.omtrdc.net CNAME .
@@ -1664,8 +1634,6 @@ bcl8.barcelo.com CNAME .
 *.bcl8.barcelo.com CNAME .
 b.criteo.com CNAME .
 *.b.criteo.com CNAME .
-b.da1.us.criteo.com CNAME .
-*.b.da1.us.criteo.com CNAME .
 b.dl.redcrossblood.org CNAME .
 *.b.dl.redcrossblood.org CNAME .
 beatselectronicsllc.tt.omtrdc.net CNAME .
@@ -1724,6 +1692,8 @@ b.fr3.eu.criteo.com CNAME .
 *.b.fr3.eu.criteo.com CNAME .
 bft5.destinia.fr CNAME .
 *.bft5.destinia.fr CNAME .
+bfv01.wt-eu02.net CNAME .
+*.bfv01.wt-eu02.net CNAME .
 b.fxnetworks.com CNAME .
 *.b.fxnetworks.com CNAME .
 bge.webtrekk.net CNAME .
@@ -1742,6 +1712,8 @@ bidder.criteo.com CNAME .
 *.bidder.criteo.com CNAME .
 bidder.eu.criteo.com CNAME .
 *.bidder.eu.criteo.com CNAME .
+bigfishgamesinc.tt.omtrdc.net CNAME .
+*.bigfishgamesinc.tt.omtrdc.net CNAME .
 bigtime.floridacitrussports.com CNAME .
 *.bigtime.floridacitrussports.com CNAME .
 b.iheart.southwest.com CNAME .
@@ -1754,16 +1726,10 @@ bins.recycleaway.com CNAME .
 *.bins.recycleaway.com CNAME .
 biorad.tt.omtrdc.net CNAME .
 *.biorad.tt.omtrdc.net CNAME .
-bioscience.biomb.ca CNAME .
-*.bioscience.biomb.ca CNAME .
 bis.lexisnexis.com CNAME .
 *.bis.lexisnexis.com CNAME .
 bismetrics.experian.com CNAME .
 *.bismetrics.experian.com CNAME .
-biz.directenergy.com CNAME .
-*.biz.directenergy.com CNAME .
-bizjournals.com.102.112.2o7.net CNAME .
-*.bizjournals.com.102.112.2o7.net CNAME .
 bizupitalia01.wt-eu02.net CNAME .
 *.bizupitalia01.wt-eu02.net CNAME .
 bja2.destinia.cz CNAME .
@@ -1780,6 +1746,8 @@ blackdogadvertising.actonsoftware.com CNAME .
 *.blackdogadvertising.actonsoftware.com CNAME .
 blackhawknet.tt.omtrdc.net CNAME .
 *.blackhawknet.tt.omtrdc.net CNAME .
+blackwoods.tt.omtrdc.net CNAME .
+*.blackwoods.tt.omtrdc.net CNAME .
 b.law.com CNAME .
 *.b.law.com CNAME .
 blog.trinityconsultants.com CNAME .
@@ -1806,8 +1774,6 @@ bmwag.tt.omtrdc.net CNAME .
 *.bmwag.tt.omtrdc.net CNAME .
 bmwofnorthamericallc.tt.omtrdc.net CNAME .
 *.bmwofnorthamericallc.tt.omtrdc.net CNAME .
-b.nl3.eu.criteo.com CNAME .
-*.b.nl3.eu.criteo.com CNAME .
 bnpparibasfortis.tt.omtrdc.net CNAME .
 *.bnpparibasfortis.tt.omtrdc.net CNAME .
 bodybuilding.com.102.112.2o7.net CNAME .
@@ -1816,8 +1782,6 @@ boeingemployeescredi.tt.omtrdc.net CNAME .
 *.boeingemployeescredi.tt.omtrdc.net CNAME .
 bolch02.webtrekk.net CNAME .
 *.bolch02.webtrekk.net CNAME .
-bolde02.webtrekk.net CNAME .
-*.bolde02.webtrekk.net CNAME .
 bombrw.netshoes.com.br CNAME .
 *.bombrw.netshoes.com.br CNAME .
 bonjour.akeneo.com CNAME .
@@ -1844,8 +1808,6 @@ boydgaming.com.102.112.2o7.net CNAME .
 *.boydgaming.com.102.112.2o7.net CNAME .
 bp.commercial.batteriesplus.com CNAME .
 *.bp.commercial.batteriesplus.com CNAME .
-bpe2.destinia.co.il CNAME .
-*.bpe2.destinia.co.il CNAME .
 bpe.mlb.com CNAME .
 *.bpe.mlb.com CNAME .
 bpeml.mlb.com CNAME .
@@ -1868,6 +1830,8 @@ brands.coxauto.co.uk CNAME .
 *.brands.coxauto.co.uk CNAME .
 brasil2.studentsforliberty.org CNAME .
 *.brasil2.studentsforliberty.org CNAME .
+brax01.webtrekk.net CNAME .
+*.brax01.webtrekk.net CNAME .
 br.bikeradar.com CNAME .
 *.br.bikeradar.com CNAME .
 brc.emails.rakuten.com CNAME .
@@ -1926,6 +1890,8 @@ buchde01.webtrekk.net CNAME .
 *.buchde01.webtrekk.net CNAME .
 buchde02.webtrekk.net CNAME .
 *.buchde02.webtrekk.net CNAME .
+budibu.saksfifthavenue.com CNAME .
+*.budibu.saksfifthavenue.com CNAME .
 buf.lemonde.fr CNAME .
 *.buf.lemonde.fr CNAME .
 build.level5.com CNAME .
@@ -1972,6 +1938,8 @@ c4bq.eulerian.net CNAME .
 *.c4bq.eulerian.net CNAME .
 c4dv.copinesdevoyage.com CNAME .
 *.c4dv.copinesdevoyage.com CNAME .
+cables.conwire.com CNAME .
+*.cables.conwire.com CNAME .
 ca.creditacceptance.com CNAME .
 *.ca.creditacceptance.com CNAME .
 cadenzza01.webtrekk.net CNAME .
@@ -2036,6 +2004,8 @@ carmax.tt.omtrdc.net CNAME .
 *.carmax.tt.omtrdc.net CNAME .
 carnivalbrands.tt.omtrdc.net CNAME .
 *.carnivalbrands.tt.omtrdc.net CNAME .
+carolina.actonservice.com CNAME .
+*.carolina.actonservice.com CNAME .
 carrefour-com.eulerian.net CNAME .
 *.carrefour-com.eulerian.net CNAME .
 cartoonnetworknewmedia.hb.omtrdc.net CNAME .
@@ -2120,6 +2090,8 @@ ccmd.coveredca.com CNAME .
 *.ccmd.coveredca.com CNAME .
 ccpd.jet2.com CNAME .
 *.ccpd.jet2.com CNAME .
+ccpd.jet2holidays.com CNAME .
+*.ccpd.jet2holidays.com CNAME .
 cc.pennstatehealth.org CNAME .
 *.cc.pennstatehealth.org CNAME .
 ccrg.tt.omtrdc.net CNAME .
@@ -2146,6 +2118,8 @@ cdn-ci32.actonsoftware.com CNAME .
 *.cdn-ci32.actonsoftware.com CNAME .
 cdn-ci36.actonsoftware.com CNAME .
 *.cdn-ci36.actonsoftware.com CNAME .
+cdn-ci43.actonsoftware.com CNAME .
+*.cdn-ci43.actonsoftware.com CNAME .
 cdn-ci58.actonsoftware.com CNAME .
 *.cdn-ci58.actonsoftware.com CNAME .
 cdn-ci71.actonsoftware.com CNAME .
@@ -2188,6 +2162,8 @@ cembusiness.bankofscotland.co.uk CNAME .
 *.cembusiness.bankofscotland.co.uk CNAME .
 cembusiness.lloydsbank.co.uk CNAME .
 *.cembusiness.lloydsbank.co.uk CNAME .
+cem.halifax.co.uk CNAME .
+*.cem.halifax.co.uk CNAME .
 cem.halifax-online.co.uk CNAME .
 *.cem.halifax-online.co.uk CNAME .
 cem.lloydsbank.com CNAME .
@@ -2236,8 +2212,6 @@ chelseafc.hb.omtrdc.net CNAME .
 *.chelseafc.hb.omtrdc.net CNAME .
 chevrolet.marketing CNAME .
 *.chevrolet.marketing CNAME .
-chevronlubricants.tt.omtrdc.net CNAME .
-*.chevronlubricants.tt.omtrdc.net CNAME .
 chiefexecutive.actonservice.com CNAME .
 *.chiefexecutive.actonservice.com CNAME .
 chiliitalia01.wt-eu02.net CNAME .
@@ -2312,12 +2286,10 @@ ci39.actonsoftware.com CNAME .
 *.ci39.actonsoftware.com CNAME .
 ci41.actonsoftware.com CNAME .
 *.ci41.actonsoftware.com CNAME .
-ci43.actonsoftware.com CNAME .
-*.ci43.actonsoftware.com CNAME .
+ci42.actonsoftware.com CNAME .
+*.ci42.actonsoftware.com CNAME .
 ci44.actonsoftware.com CNAME .
 *.ci44.actonsoftware.com CNAME .
-ci45.actonsoftware.com CNAME .
-*.ci45.actonsoftware.com CNAME .
 ci46.actonsoftware.com CNAME .
 *.ci46.actonsoftware.com CNAME .
 ci47.actonsoftware.com CNAME .
@@ -2326,6 +2298,8 @@ ci49.actonsoftware.com CNAME .
 *.ci49.actonsoftware.com CNAME .
 ci50.actonsoftware.com CNAME .
 *.ci50.actonsoftware.com CNAME .
+ci51.actonsoftware.com CNAME .
+*.ci51.actonsoftware.com CNAME .
 ci52.actonsoftware.com CNAME .
 *.ci52.actonsoftware.com CNAME .
 ci53.actonsoftware.com CNAME .
@@ -2438,8 +2412,6 @@ citisgsgipbmy.tt.omtrdc.net CNAME .
 *.citisgsgipbmy.tt.omtrdc.net CNAME .
 cjz3.hejkanariskeoer.com CNAME .
 *.cjz3.hejkanariskeoer.com CNAME .
-classeditori01.webtrekk.net CNAME .
-*.classeditori01.webtrekk.net CNAME .
 click1.visitorlando.com CNAME .
 *.click1.visitorlando.com CNAME .
 click2.visitorlando.com CNAME .
@@ -2520,8 +2492,6 @@ click.zoom.us CNAME .
 *.click.zoom.us CNAME .
 client-side-metrics.criteo.net CNAME .
 *.client-side-metrics.criteo.net CNAME .
-client-side-metrics.da1.us.criteo.net CNAME .
-*.client-side-metrics.da1.us.criteo.net CNAME .
 client-side-metrics.fr3.eu.criteo.net CNAME .
 *.client-side-metrics.fr3.eu.criteo.net CNAME .
 client-side-metrics.jp2.as.criteo.net CNAME .
@@ -2556,6 +2526,8 @@ cmp.infoworld.com CNAME .
 *.cmp.infoworld.com CNAME .
 cmp.macworld.com CNAME .
 *.cmp.macworld.com CNAME .
+cmp.macworld.co.uk CNAME .
+*.cmp.macworld.co.uk CNAME .
 cmp.networkworld.com CNAME .
 *.cmp.networkworld.com CNAME .
 cmp.pcworld.com CNAME .
@@ -2644,8 +2616,6 @@ commsvc.geo.de CNAME .
 *.commsvc.geo.de CNAME .
 commsvc.stern.de CNAME .
 *.commsvc.stern.de CNAME .
-commsvc.urbia.de CNAME .
-*.commsvc.urbia.de CNAME .
 commsvc.vorname.com CNAME .
 *.commsvc.vorname.com CNAME .
 communication.bestbuy.com CNAME .
@@ -2656,10 +2626,10 @@ communications.adpinfo.com CNAME .
 *.communications.adpinfo.com CNAME .
 communications.agi.com CNAME .
 *.communications.agi.com CNAME .
+communications.cmdagency.com CNAME .
+*.communications.cmdagency.com CNAME .
 communications.lapiana.org CNAME .
 *.communications.lapiana.org CNAME .
-communications.law360.com CNAME .
-*.communications.law360.com CNAME .
 communications.manatt.com CNAME .
 *.communications.manatt.com CNAME .
 communications.ypo.org CNAME .
@@ -2672,6 +2642,8 @@ compare.bedroomvillas.com CNAME .
 *.compare.bedroomvillas.com CNAME .
 compare-im.virail.com CNAME .
 *.compare-im.virail.com CNAME .
+compare.jetcost.com CNAME .
+*.compare.jetcost.com CNAME .
 compare.rentbyowner.com CNAME .
 *.compare.rentbyowner.com CNAME .
 compteczam-fr.eulerian.net CNAME .
@@ -2714,6 +2686,8 @@ connect.hexagonppm.com CNAME .
 *.connect.hexagonppm.com CNAME .
 connection.arrow.com CNAME .
 *.connection.arrow.com CNAME .
+connect.leaseplan.gr CNAME .
+*.connect.leaseplan.gr CNAME .
 connectlp.keysight.com CNAME .
 *.connectlp.keysight.com CNAME .
 connect.ndspro.com CNAME .
@@ -2860,6 +2834,8 @@ cookies.siemens.com CNAME .
 *.cookies.siemens.com CNAME .
 cook.shortest-route.com CNAME .
 *.cook.shortest-route.com CNAME .
+coopbank.tt.omtrdc.net CNAME .
+*.coopbank.tt.omtrdc.net CNAME .
 coopitalia01.wt-eu02.net CNAME .
 *.coopitalia01.wt-eu02.net CNAME .
 copinesdevoyage-com.eulerian.net CNAME .
@@ -2884,6 +2860,8 @@ corus.hb.omtrdc.net CNAME .
 *.corus.hb.omtrdc.net CNAME .
 cosmos01ssl.webtrekk.net CNAME .
 *.cosmos01ssl.webtrekk.net CNAME .
+cosmos01.webtrekk.net CNAME .
+*.cosmos01.webtrekk.net CNAME .
 costco.tt.omtrdc.net CNAME .
 *.costco.tt.omtrdc.net CNAME .
 costplusmanagementse.tt.omtrdc.net CNAME .
@@ -2928,8 +2906,6 @@ cp3.eulerian.fr CNAME .
 *.cp3.eulerian.fr CNAME .
 cp3.eulerian.net CNAME .
 *.cp3.eulerian.net CNAME .
-cp4.eulerian.com CNAME .
-*.cp4.eulerian.com CNAME .
 cp4.eulerian.eu CNAME .
 *.cp4.eulerian.eu CNAME .
 cp4.eulerian.fr CNAME .
@@ -3034,6 +3010,10 @@ ctlayn.talbots.com CNAME .
 *.ctlayn.talbots.com CNAME .
 ctyjsf.cellphones.com.vn CNAME .
 *.ctyjsf.cellphones.com.vn CNAME .
+customer.newsflare.com CNAME .
+*.customer.newsflare.com CNAME .
+custvpn.cainus.teradatadmc.com CNAME .
+*.custvpn.cainus.teradatadmc.com CNAME .
 custvpn.wcohus.teradatadmc.com CNAME .
 *.custvpn.wcohus.teradatadmc.com CNAME .
 cvi6.destinia.qa CNAME .
@@ -3182,8 +3162,12 @@ data.madridista-free.realmadrid.com CNAME .
 *.data.madridista-free.realmadrid.com CNAME .
 data.mail.americasbest.com CNAME .
 *.data.mail.americasbest.com CNAME .
+data.mail.firestonecompleteautocare.com CNAME .
+*.data.mail.firestonecompleteautocare.com CNAME .
 data.mail.mktg.truist.com CNAME .
 *.data.mail.mktg.truist.com CNAME .
+data.mail.voegol.com.br CNAME .
+*.data.mail.voegol.com.br CNAME .
 data.mail.warriors.com CNAME .
 *.data.mail.warriors.com CNAME .
 data.mainpost.de CNAME .
@@ -3218,14 +3202,14 @@ data.newsletter.avianca.com CNAME .
 *.data.newsletter.avianca.com CNAME .
 data.news.paypal.com CNAME .
 *.data.news.paypal.com CNAME .
+data.noreply.costco.com CNAME .
+*.data.noreply.costco.com CNAME .
 data.northeast.aaa.com CNAME .
 *.data.northeast.aaa.com CNAME .
 data.notify.macys.com CNAME .
 *.data.notify.macys.com CNAME .
 data.orders.costco.com CNAME .
 *.data.orders.costco.com CNAME .
-data.promo.timhortons.ca CNAME .
-*.data.promo.timhortons.ca CNAME .
 data.qrgroup.qatarairways.com CNAME .
 *.data.qrgroup.qatarairways.com CNAME .
 data.rts.ch CNAME .
@@ -3250,8 +3234,6 @@ data-ssl.stepstone.be CNAME .
 *.data-ssl.stepstone.be CNAME .
 data-ssl.stepstone.de CNAME .
 *.data-ssl.stepstone.de CNAME .
-data-ssl.totaljobs.com CNAME .
-*.data-ssl.totaljobs.com CNAME .
 data.trx.costco.com CNAME .
 *.data.trx.costco.com CNAME .
 data.uniformadvantage.com CNAME .
@@ -3428,8 +3410,6 @@ destinia-ie.eulerian.net CNAME .
 *.destinia-ie.eulerian.net CNAME .
 destinia-in.eulerian.net CNAME .
 *.destinia-in.eulerian.net CNAME .
-destinia-ir.eulerian.net CNAME .
-*.destinia-ir.eulerian.net CNAME .
 destinia-is.eulerian.net CNAME .
 *.destinia-is.eulerian.net CNAME .
 destinia-it.eulerian.net CNAME .
@@ -3482,6 +3462,8 @@ deutscheboerse01.wt-eu02.net CNAME .
 *.deutscheboerse01.wt-eu02.net CNAME .
 deutschepost01.webtrekk.net CNAME .
 *.deutschepost01.webtrekk.net CNAME .
+deutschlandcard01.wt-eu02.net CNAME .
+*.deutschlandcard01.wt-eu02.net CNAME .
 devialet.eulerian.net CNAME .
 *.devialet.eulerian.net CNAME .
 dev-intentmedia.actonservice.com CNAME .
@@ -3500,8 +3482,6 @@ dieessenz01.wt-eu02.net CNAME .
 *.dieessenz01.wt-eu02.net CNAME .
 dieti-natura.es.eulerian.net CNAME .
 *.dieti-natura.es.eulerian.net CNAME .
-digistats.westjet.com CNAME .
-*.digistats.westjet.com CNAME .
 digital1.kornit.com CNAME .
 *.digital1.kornit.com CNAME .
 digital.adtaxi.com CNAME .
@@ -3526,8 +3506,6 @@ dii2.zooplus.nl CNAME .
 *.dii2.zooplus.nl CNAME .
 di.ifolor.wt-eu02.net CNAME .
 *.di.ifolor.wt-eu02.net CNAME .
-dikhsb.vividseats.com CNAME .
-*.dikhsb.vividseats.com CNAME .
 dila.ent.et-gv.fr CNAME .
 *.dila.ent.et-gv.fr CNAME .
 dila.eulerian.net CNAME .
@@ -3542,6 +3520,8 @@ dip.tt.omtrdc.net CNAME .
 *.dip.tt.omtrdc.net CNAME .
 directv.hb.omtrdc.net CNAME .
 *.directv.hb.omtrdc.net CNAME .
+dis.as.criteo.com CNAME .
+*.dis.as.criteo.com CNAME .
 discounttireofameric.tt.omtrdc.net CNAME .
 *.discounttireofameric.tt.omtrdc.net CNAME .
 discover.10daily.com.au CNAME .
@@ -3560,14 +3540,14 @@ discover.immofinanz.com CNAME .
 *.discover.immofinanz.com CNAME .
 discover.intouchhealth.com CNAME .
 *.discover.intouchhealth.com CNAME .
-discover.jll.com CNAME .
-*.discover.jll.com CNAME .
 discover.selinc.com CNAME .
 *.discover.selinc.com CNAME .
 discover.servicios.com.ec CNAME .
 *.discover.servicios.com.ec CNAME .
 discover.tt.omtrdc.net CNAME .
 *.discover.tt.omtrdc.net CNAME .
+discoverydp.hb-api.omtrdc.net CNAME .
+*.discoverydp.hb-api.omtrdc.net CNAME .
 discoverydp.hb.omtrdc.net CNAME .
 *.discoverydp.hb.omtrdc.net CNAME .
 discovery.hb.omtrdc.net CNAME .
@@ -3576,12 +3556,12 @@ discoverynordics.hb.omtrdc.net CNAME .
 *.discoverynordics.hb.omtrdc.net CNAME .
 dis.criteo.com CNAME .
 *.dis.criteo.com CNAME .
+dis.da1.us.criteo.com CNAME .
+*.dis.da1.us.criteo.com CNAME .
 dis.da.us.criteo.com CNAME .
 *.dis.da.us.criteo.com CNAME .
 dis.eu.criteo.com CNAME .
 *.dis.eu.criteo.com CNAME .
-dis.fr3.eu.criteo.com CNAME .
-*.dis.fr3.eu.criteo.com CNAME .
 dishpurchasingcorporation.hb-api.omtrdc.net CNAME .
 *.dishpurchasingcorporation.hb-api.omtrdc.net CNAME .
 dishpurchasingcorporation.hb.omtrdc.net CNAME .
@@ -3598,6 +3578,8 @@ dis.nl3.eu.criteo.com CNAME .
 *.dis.nl3.eu.criteo.com CNAME .
 dispatch.com.102.112.2o7.net CNAME .
 *.dispatch.com.102.112.2o7.net CNAME .
+dis.sg1.as.criteo.com CNAME .
+*.dis.sg1.as.criteo.com CNAME .
 distrelec-02.webtrekk.net CNAME .
 *.distrelec-02.webtrekk.net CNAME .
 dis.us5.us.criteo.com CNAME .
@@ -3606,6 +3588,8 @@ dis.us.criteo.com CNAME .
 *.dis.us.criteo.com CNAME .
 ditzo.nl.102.122.2o7.net CNAME .
 *.ditzo.nl.102.122.2o7.net CNAME .
+divcom.tt.omtrdc.net CNAME .
+*.divcom.tt.omtrdc.net CNAME .
 diypxh.tillys.com CNAME .
 *.diypxh.tillys.com CNAME .
 dkb01.webtrekk.net CNAME .
@@ -3714,8 +3698,6 @@ dupontregistry.com.102.122.2o7.net CNAME .
 *.dupontregistry.com.102.122.2o7.net CNAME .
 d.us.criteo.com CNAME .
 *.d.us.criteo.com CNAME .
-dw7u.hotelsbarriere.com CNAME .
-*.dw7u.hotelsbarriere.com CNAME .
 dxpxgy.jdsports.com CNAME .
 *.dxpxgy.jdsports.com CNAME .
 dynamic.criteo.com CNAME .
@@ -3804,6 +3786,8 @@ ea.igraal.com CNAME .
 *.ea.igraal.com CNAME .
 ea.kauf-unique.at CNAME .
 *.ea.kauf-unique.at CNAME .
+ea.kauf-unique.de CNAME .
+*.ea.kauf-unique.de CNAME .
 ea.kidiliz.com CNAME .
 *.ea.kidiliz.com CNAME .
 ea.lacoste.com CNAME .
@@ -3832,6 +3816,8 @@ ea.odalys-vacation-rental.com CNAME .
 *.ea.odalys-vacation-rental.com CNAME .
 ea.officedepot.fr CNAME .
 *.ea.officedepot.fr CNAME .
+ea.pixmania.de CNAME .
+*.ea.pixmania.de CNAME .
 ea.pixmania.it CNAME .
 *.ea.pixmania.it CNAME .
 ea.placedestendances.com CNAME .
@@ -3856,8 +3842,6 @@ ea.tool-fitness.com CNAME .
 *.ea.tool-fitness.com CNAME .
 ea.venta-unica.com CNAME .
 *.ea.venta-unica.com CNAME .
-ea.vente-unique.be CNAME .
-*.ea.vente-unique.be CNAME .
 ea.vente-unique.ch CNAME .
 *.ea.vente-unique.ch CNAME .
 ea.vente-unique.com CNAME .
@@ -3866,8 +3850,6 @@ ea.vente-unique.lu CNAME .
 *.ea.vente-unique.lu CNAME .
 ea.videdressing.com CNAME .
 *.ea.videdressing.com CNAME .
-ea.voyage-prive.it CNAME .
-*.ea.voyage-prive.it CNAME .
 ea.voyagesleclerc.com CNAME .
 *.ea.voyagesleclerc.com CNAME .
 ea.warnerbros.fr CNAME .
@@ -3894,6 +3876,8 @@ ecdn04.eulerian.net CNAME .
 *.ecdn04.eulerian.net CNAME .
 ecdn05.eulerian.net CNAME .
 *.ecdn05.eulerian.net CNAME .
+ecdn06.eulerian.net CNAME .
+*.ecdn06.eulerian.net CNAME .
 ecdn07.eulerian.net CNAME .
 *.ecdn07.eulerian.net CNAME .
 ecdn08.eulerian.net CNAME .
@@ -3932,6 +3916,8 @@ ecdn24.eulerian.net CNAME .
 *.ecdn24.eulerian.net CNAME .
 ecdn25.eulerian.net CNAME .
 *.ecdn25.eulerian.net CNAME .
+ecdn26.eulerian.net CNAME .
+*.ecdn26.eulerian.net CNAME .
 ecdn27.eulerian.net CNAME .
 *.ecdn27.eulerian.net CNAME .
 ecdn28.eulerian.net CNAME .
@@ -3962,6 +3948,8 @@ ecotour.eulerian.net CNAME .
 *.ecotour.eulerian.net CNAME .
 e.crf.org CNAME .
 *.e.crf.org CNAME .
+ecrowd01.webtrekk.net CNAME .
+*.ecrowd01.webtrekk.net CNAME .
 ed.2.west.com CNAME .
 *.ed.2.west.com CNAME .
 edat01.webtrekk.net CNAME .
@@ -3980,12 +3968,16 @@ edge.faz.net CNAME .
 *.edge.faz.net CNAME .
 edge.globalnews.ca CNAME .
 *.edge.globalnews.ca CNAME .
+edge.globaltv.com CNAME .
+*.edge.globaltv.com CNAME .
 edge.postbank.de CNAME .
 *.edge.postbank.de CNAME .
 edge.truist.com CNAME .
 *.edge.truist.com CNAME .
 edidomus01.webtrekk.net CNAME .
 *.edidomus01.webtrekk.net CNAME .
+edimotive01.webtrekk.net CNAME .
+*.edimotive01.webtrekk.net CNAME .
 editorialelibero01.webtrekk.net CNAME .
 *.editorialelibero01.webtrekk.net CNAME .
 edm.kfc.com.my CNAME .
@@ -4016,6 +4008,8 @@ egzv.degriffstock.com CNAME .
 *.egzv.degriffstock.com CNAME .
 e.hanleywood.com CNAME .
 *.e.hanleywood.com CNAME .
+ehc.com.102.112.2o7.net CNAME .
+*.ehc.com.102.112.2o7.net CNAME .
 e.hertzusa.brierleycrm.com CNAME .
 *.e.hertzusa.brierleycrm.com CNAME .
 eht.endress.com CNAME .
@@ -4042,8 +4036,6 @@ ejbbcf.finishline.com CNAME .
 *.ejbbcf.finishline.com CNAME .
 ejrq.pimkie.fr CNAME .
 *.ejrq.pimkie.fr CNAME .
-ek8.voyage-prive.com CNAME .
-*.ek8.voyage-prive.com CNAME .
 ekontor01.webtrekk.net CNAME .
 *.ekontor01.webtrekk.net CNAME .
 ekosjs.outdoorvoices.com CNAME .
@@ -4054,8 +4046,8 @@ elcaminohospital.hrm.healthgrades.com CNAME .
 *.elcaminohospital.hrm.healthgrades.com CNAME .
 eloqua.incite-group.com CNAME .
 *.eloqua.incite-group.com CNAME .
-eloqua.pearsonvue.com CNAME .
-*.eloqua.pearsonvue.com CNAME .
+eloquatracking.iqvia.com CNAME .
+*.eloquatracking.iqvia.com CNAME .
 eloquatracking.mindbodyonline.com CNAME .
 *.eloquatracking.mindbodyonline.com CNAME .
 eloqua-trackings.unity3d.com CNAME .
@@ -4082,6 +4074,8 @@ elsevierlimited.tt.omtrdc.net CNAME .
 *.elsevierlimited.tt.omtrdc.net CNAME .
 elspgs.pearson.com CNAME .
 *.elspgs.pearson.com CNAME .
+em.acehelpfulemails.com CNAME .
+*.em.acehelpfulemails.com CNAME .
 em.acelocalemails.com CNAME .
 *.em.acelocalemails.com CNAME .
 email1.advisorycloud.com CNAME .
@@ -4132,6 +4126,8 @@ email.code.org CNAME .
 *.email.code.org CNAME .
 email.de.pampers.com CNAME .
 *.email.de.pampers.com CNAME .
+email.descubrapg.com.br CNAME .
+*.email.descubrapg.com.br CNAME .
 email.devchat.ru CNAME .
 *.email.devchat.ru CNAME .
 email-dmc.brierleyweb.com CNAME .
@@ -4234,8 +4230,6 @@ e.mail-pg.hu CNAME .
 *.e.mail-pg.hu CNAME .
 email.pgregistro.com CNAME .
 *.email.pgregistro.com CNAME .
-email.pgshop.com CNAME .
-*.email.pgshop.com CNAME .
 email.pizzaexpress.com CNAME .
 *.email.pizzaexpress.com CNAME .
 email.polynesia.com CNAME .
@@ -4244,6 +4238,8 @@ email.procterandgamble.com CNAME .
 *.email.procterandgamble.com CNAME .
 email.procterandgamble.ru CNAME .
 *.email.procterandgamble.ru CNAME .
+email.rhapsody.com CNAME .
+*.email.rhapsody.com CNAME .
 emails.7-eleven.com CNAME .
 *.emails.7-eleven.com CNAME .
 emails.accesscapgroup.com CNAME .
@@ -4254,8 +4250,6 @@ emails.astrixinc.com CNAME .
 *.emails.astrixinc.com CNAME .
 emails.avitru.com CNAME .
 *.emails.avitru.com CNAME .
-emails.bnp-solutions.com CNAME .
-*.emails.bnp-solutions.com CNAME .
 emails.clarityconsultants.com CNAME .
 *.emails.clarityconsultants.com CNAME .
 emailsendr.net CNAME .
@@ -4326,8 +4320,6 @@ emea-esp.wacom.com CNAME .
 *.emea-esp.wacom.com CNAME .
 emerils.com.102.122.2o7.net CNAME .
 *.emerils.com.102.122.2o7.net CNAME .
-emerite01.webtrekk.net CNAME .
-*.emerite01.webtrekk.net CNAME .
 e.mer.org CNAME .
 *.e.mer.org CNAME .
 emerson.tt.omtrdc.net CNAME .
@@ -4378,8 +4370,6 @@ engage.cachatto.jp CNAME .
 *.engage.cachatto.jp CNAME .
 engage.cbslocal.com CNAME .
 *.engage.cbslocal.com CNAME .
-engage.dovetailinsurance.com CNAME .
-*.engage.dovetailinsurance.com CNAME .
 engage-emea.jll.com CNAME .
 *.engage-emea.jll.com CNAME .
 engage.gsehd.gwu.edu CNAME .
@@ -4402,8 +4392,6 @@ engage.physicstoday.org CNAME .
 *.engage.physicstoday.org CNAME .
 engage.shb.com CNAME .
 *.engage.shb.com CNAME .
-engage.shl.com CNAME .
-*.engage.shl.com CNAME .
 engage.swaindestinations.com CNAME .
 *.engage.swaindestinations.com CNAME .
 engagetax.wolterskluwer.com CNAME .
@@ -4416,8 +4404,6 @@ engage.us.victorinsurance.com CNAME .
 *.engage.us.victorinsurance.com CNAME .
 engage.valley.com CNAME .
 *.engage.valley.com CNAME .
-engage.westpac.co.nz CNAME .
-*.engage.westpac.co.nz CNAME .
 eniobs.moncler.com CNAME .
 *.eniobs.moncler.com CNAME .
 ens.eulerian.com CNAME .
@@ -4464,6 +4450,8 @@ er12.eulerian.net CNAME .
 *.er12.eulerian.net CNAME .
 er13.eulerian.net CNAME .
 *.er13.eulerian.net CNAME .
+er14.eulerian.net CNAME .
+*.er14.eulerian.net CNAME .
 er15.eulerian.net CNAME .
 *.er15.eulerian.net CNAME .
 er16.eulerian.net CNAME .
@@ -4512,8 +4500,6 @@ esprit01.webtrekk.net CNAME .
 *.esprit01.webtrekk.net CNAME .
 esprit-at01.webtrekk.net CNAME .
 *.esprit-at01.webtrekk.net CNAME .
-esprit-cz.wt-eu02.net CNAME .
-*.esprit-cz.wt-eu02.net CNAME .
 esprit-de01.webtrekk.net CNAME .
 *.esprit-de01.webtrekk.net CNAME .
 esprit-es.wt-eu02.net CNAME .
@@ -4540,8 +4526,6 @@ e.synchronybank.com CNAME .
 *.e.synchronybank.com CNAME .
 et11.eulerian.net CNAME .
 *.et11.eulerian.net CNAME .
-et12.eulerian.net CNAME .
-*.et12.eulerian.net CNAME .
 et13.eulerian.net CNAME .
 *.et13.eulerian.net CNAME .
 et14.eulerian.net CNAME .
@@ -4600,6 +4584,8 @@ et31.eulerian.net CNAME .
 *.et31.eulerian.net CNAME .
 et32.eulerian.net CNAME .
 *.et32.eulerian.net CNAME .
+et33.eulerian.net CNAME .
+*.et33.eulerian.net CNAME .
 et34.eulerian.net CNAME .
 *.et34.eulerian.net CNAME .
 et35.eulerian.net CNAME .
@@ -4620,8 +4606,6 @@ et41.eulerian.net CNAME .
 *.et41.eulerian.net CNAME .
 et42.eulerian.net CNAME .
 *.et42.eulerian.net CNAME .
-et43.eulerian.net CNAME .
-*.et43.eulerian.net CNAME .
 et44.eulerian.net CNAME .
 *.et44.eulerian.net CNAME .
 et45.eulerian.net CNAME .
@@ -4630,12 +4614,12 @@ et46.eulerian.net CNAME .
 *.et46.eulerian.net CNAME .
 et48.eulerian.net CNAME .
 *.et48.eulerian.net CNAME .
-et4.etr.im CNAME .
-*.et4.etr.im CNAME .
 et4.eulerian.com CNAME .
 *.et4.eulerian.com CNAME .
 et4.eulerian.eu CNAME .
 *.et4.eulerian.eu CNAME .
+et4.eulerian.fr CNAME .
+*.et4.eulerian.fr CNAME .
 et4.eulerian.net CNAME .
 *.et4.eulerian.net CNAME .
 et51.eulerian.net CNAME .
@@ -4716,6 +4700,8 @@ et8.etr.im CNAME .
 *.et8.etr.im CNAME .
 et8.eulerian.com CNAME .
 *.et8.eulerian.com CNAME .
+et8.eulerian.fr CNAME .
+*.et8.eulerian.fr CNAME .
 et8.eulerian.net CNAME .
 *.et8.eulerian.net CNAME .
 et91.eulerian.net CNAME .
@@ -4724,6 +4710,8 @@ et92.eulerian.net CNAME .
 *.et92.eulerian.net CNAME .
 et93.eulerian.net CNAME .
 *.et93.eulerian.net CNAME .
+et94.eulerian.net CNAME .
+*.et94.eulerian.net CNAME .
 et95.eulerian.net CNAME .
 *.et95.eulerian.net CNAME .
 et9.etr.im CNAME .
@@ -4746,6 +4734,8 @@ eta.eulerian.fr CNAME .
 *.eta.eulerian.fr CNAME .
 eta.eulerian.net CNAME .
 *.eta.eulerian.net CNAME .
+etb1.eulerian.net CNAME .
+*.etb1.eulerian.net CNAME .
 etb2.eulerian.net CNAME .
 *.etb2.eulerian.net CNAME .
 etb3.eulerian.net CNAME .
@@ -4944,6 +4934,8 @@ f1.mailperf.com CNAME .
 *.f1.mailperf.com CNAME .
 f1.mailperformance.com CNAME .
 *.f1.mailperformance.com CNAME .
+f7ds.liberation.fr CNAME .
+*.f7ds.liberation.fr CNAME .
 fabfurnish01.webtrekk.net CNAME .
 *.fabfurnish01.webtrekk.net CNAME .
 fahmta.metoffice.gov.uk CNAME .
@@ -5030,6 +5022,8 @@ fdj.eulerian.net CNAME .
 *.fdj.eulerian.net CNAME .
 f.dnsdelegation.io CNAME .
 *.f.dnsdelegation.io CNAME .
+fdu.relaischateaux.com CNAME .
+*.fdu.relaischateaux.com CNAME .
 feas.efarma.com CNAME .
 *.feas.efarma.com CNAME .
 fedex.tt.omtrdc.net CNAME .
@@ -5116,6 +5110,8 @@ fmaster.webtrekk.net CNAME .
 *.fmaster.webtrekk.net CNAME .
 fmqidg.letras.com CNAME .
 *.fmqidg.letras.com CNAME .
+fmqidg.letras.mus.br CNAME .
+*.fmqidg.letras.mus.br CNAME .
 fmrcorp.tt.omtrdc.net CNAME .
 *.fmrcorp.tt.omtrdc.net CNAME .
 fnac.eulerian.net CNAME .
@@ -5154,6 +5150,8 @@ fordeu.tt.omtrdc.net CNAME .
 *.fordeu.tt.omtrdc.net CNAME .
 ford.tt.omtrdc.net CNAME .
 *.ford.tt.omtrdc.net CNAME .
+form401.webtrekk.net CNAME .
+*.form401.webtrekk.net CNAME .
 forms.elkayplastics.com CNAME .
 *.forms.elkayplastics.com CNAME .
 forms.goepson.com CNAME .
@@ -5210,6 +5208,8 @@ forpci38.actonsoftware.com CNAME .
 *.forpci38.actonsoftware.com CNAME .
 forpci39.actonsoftware.com CNAME .
 *.forpci39.actonsoftware.com CNAME .
+forpci3.actonsoftware.com CNAME .
+*.forpci3.actonsoftware.com CNAME .
 forpci40.actonsoftware.com CNAME .
 *.forpci40.actonsoftware.com CNAME .
 forpci41.actonsoftware.com CNAME .
@@ -5274,6 +5274,8 @@ forpci68.actonsoftware.com CNAME .
 *.forpci68.actonsoftware.com CNAME .
 forpci69.actonsoftware.com CNAME .
 *.forpci69.actonsoftware.com CNAME .
+forpci6.actonsoftware.com CNAME .
+*.forpci6.actonsoftware.com CNAME .
 forpci70.actonsoftware.com CNAME .
 *.forpci70.actonsoftware.com CNAME .
 forpci71.actonsoftware.com CNAME .
@@ -5382,8 +5384,6 @@ foxnews.hb.omtrdc.net CNAME .
 *.foxnews.hb.omtrdc.net CNAME .
 foxnews.tt.omtrdc.net CNAME .
 *.foxnews.tt.omtrdc.net CNAME .
-foxsports.hb.omtrdc.net CNAME .
-*.foxsports.hb.omtrdc.net CNAME .
 fpc.cebglobal.com CNAME .
 *.fpc.cebglobal.com CNAME .
 fpcdallasstars.nhl.com CNAME .
@@ -5396,8 +5396,6 @@ fpcommerce01.webtrekk.net CNAME .
 *.fpcommerce01.webtrekk.net CNAME .
 fpc.pelican.com CNAME .
 *.fpc.pelican.com CNAME .
-fpcsbulls.nba.com CNAME .
-*.fpcsbulls.nba.com CNAME .
 fpc.spurs.com CNAME .
 *.fpc.spurs.com CNAME .
 fpt.absa.co.za CNAME .
@@ -5450,16 +5448,20 @@ fsm1.chip.de CNAME .
 *.fsm1.chip.de CNAME .
 fsm.tvspielfilm.de CNAME .
 *.fsm.tvspielfilm.de CNAME .
+fs.nintendolife.com CNAME .
+*.fs.nintendolife.com CNAME .
+fs.pushsquare.com CNAME .
+*.fs.pushsquare.com CNAME .
 fsresidential.actonservice.com CNAME .
 *.fsresidential.actonservice.com CNAME .
-fss.tt.omtrdc.net CNAME .
-*.fss.tt.omtrdc.net CNAME .
 fsz1.francoisesaget.com CNAME .
 *.fsz1.francoisesaget.com CNAME .
 ftn.fortuneo.fr CNAME .
 *.ftn.fortuneo.fr CNAME .
 ftp01.ru.teradatadmc.com CNAME .
 *.ftp01.ru.teradatadmc.com CNAME .
+ftp.actonservice.com CNAME .
+*.ftp.actonservice.com CNAME .
 ftp.a.shortest-route.com CNAME .
 *.ftp.a.shortest-route.com CNAME .
 ftp.cainus.teradatadmc.com CNAME .
@@ -5498,6 +5500,10 @@ fvw-de01.wt-eu02.net CNAME .
 *.fvw-de01.wt-eu02.net CNAME .
 fw-am5.criteo.com CNAME .
 *.fw-am5.criteo.com CNAME .
+fw-par.criteo.com CNAME .
+*.fw-par.criteo.com CNAME .
+fxa0.ekosport.fr CNAME .
+*.fxa0.ekosport.fr CNAME .
 fxj6.aireuropa.com CNAME .
 *.fxj6.aireuropa.com CNAME .
 fxyvcz.thecompanystore.com CNAME .
@@ -5522,12 +5528,16 @@ gat.nl3.eu.criteo.com CNAME .
 *.gat.nl3.eu.criteo.com CNAME .
 gat.sg1.as.criteo.com CNAME .
 *.gat.sg1.as.criteo.com CNAME .
+gat.us5.us.criteo.com CNAME .
+*.gat.us5.us.criteo.com CNAME .
 gbc0.da1.us.criteo.com CNAME .
 *.gbc0.da1.us.criteo.com CNAME .
 gbc0.da.us.criteo.com CNAME .
 *.gbc0.da.us.criteo.com CNAME .
 gbc0.fr3.eu.criteo.com CNAME .
 *.gbc0.fr3.eu.criteo.com CNAME .
+gbc0.jp2.as.criteo.com CNAME .
+*.gbc0.jp2.as.criteo.com CNAME .
 gbc0.nl3.eu.criteo.com CNAME .
 *.gbc0.nl3.eu.criteo.com CNAME .
 gbc0.sg1.as.criteo.com CNAME .
@@ -5550,14 +5560,16 @@ gbc1.us5.us.criteo.com CNAME .
 *.gbc1.us5.us.criteo.com CNAME .
 gbc2.da1.us.criteo.com CNAME .
 *.gbc2.da1.us.criteo.com CNAME .
+gbc2.da.us.criteo.com CNAME .
+*.gbc2.da.us.criteo.com CNAME .
 gbc2.fr3.eu.criteo.com CNAME .
 *.gbc2.fr3.eu.criteo.com CNAME .
-gbc2.jp2.as.criteo.com CNAME .
-*.gbc2.jp2.as.criteo.com CNAME .
 gbc2.nl3.eu.criteo.com CNAME .
 *.gbc2.nl3.eu.criteo.com CNAME .
 gbc2.sg1.as.criteo.com CNAME .
 *.gbc2.sg1.as.criteo.com CNAME .
+gbc2.us5.us.criteo.com CNAME .
+*.gbc2.us5.us.criteo.com CNAME .
 gbc3.da1.us.criteo.com CNAME .
 *.gbc3.da1.us.criteo.com CNAME .
 gbc3.da.us.criteo.com CNAME .
@@ -5596,16 +5608,12 @@ gbc5.jp2.as.criteo.com CNAME .
 *.gbc5.jp2.as.criteo.com CNAME .
 gbc5.nl3.eu.criteo.com CNAME .
 *.gbc5.nl3.eu.criteo.com CNAME .
-gbc5.sg1.as.criteo.com CNAME .
-*.gbc5.sg1.as.criteo.com CNAME .
 gbc5.us5.us.criteo.com CNAME .
 *.gbc5.us5.us.criteo.com CNAME .
 gbc6.da1.us.criteo.com CNAME .
 *.gbc6.da1.us.criteo.com CNAME .
 gbc6.da.us.criteo.com CNAME .
 *.gbc6.da.us.criteo.com CNAME .
-gbc6.fr3.eu.criteo.com CNAME .
-*.gbc6.fr3.eu.criteo.com CNAME .
 gbc6.jp2.as.criteo.com CNAME .
 *.gbc6.jp2.as.criteo.com CNAME .
 gbc6.nl3.eu.criteo.com CNAME .
@@ -5620,8 +5628,6 @@ gbc7.da.us.criteo.com CNAME .
 *.gbc7.da.us.criteo.com CNAME .
 gbc7.fr3.eu.criteo.com CNAME .
 *.gbc7.fr3.eu.criteo.com CNAME .
-gbc7.jp2.as.criteo.com CNAME .
-*.gbc7.jp2.as.criteo.com CNAME .
 gbc7.nl3.eu.criteo.com CNAME .
 *.gbc7.nl3.eu.criteo.com CNAME .
 gbc7.sg1.as.criteo.com CNAME .
@@ -5706,6 +5712,8 @@ get.siriuscom.com CNAME .
 *.get.siriuscom.com CNAME .
 gfgywe.abril.com.br CNAME .
 *.gfgywe.abril.com.br CNAME .
+gfn1.ugap.fr CNAME .
+*.gfn1.ugap.fr CNAME .
 gfv4.destinia.co.za CNAME .
 *.gfv4.destinia.co.za CNAME .
 gi7a.structube.com CNAME .
@@ -5732,6 +5740,8 @@ global.cognizant.com CNAME .
 *.global.cognizant.com CNAME .
 globalcommunications.sc.com CNAME .
 *.globalcommunications.sc.com CNAME .
+gmf01.eulerian.net CNAME .
+*.gmf01.eulerian.net CNAME .
 gmf02.eulerian.net CNAME .
 *.gmf02.eulerian.net CNAME .
 gmf03.eulerian.net CNAME .
@@ -6030,6 +6040,8 @@ go.campus.edu CNAME .
 *.go.campus.edu CNAME .
 go.capgeminigroup.com CNAME .
 *.go.capgeminigroup.com CNAME .
+go.capital.org CNAME .
+*.go.capital.org CNAME .
 go.capitolservices.com CNAME .
 *.go.capitolservices.com CNAME .
 go.captivate.com CNAME .
@@ -6132,6 +6144,8 @@ go.contelligent.com CNAME .
 *.go.contelligent.com CNAME .
 go.control4.com CNAME .
 *.go.control4.com CNAME .
+go.convenenow.com CNAME .
+*.go.convenenow.com CNAME .
 go.cooktravel.net CNAME .
 *.go.cooktravel.net CNAME .
 go.copyright.com CNAME .
@@ -6218,8 +6232,6 @@ go.ebq.com CNAME .
 *.go.ebq.com CNAME .
 go.eccles.utah.edu CNAME .
 *.go.eccles.utah.edu CNAME .
-go.echo.com CNAME .
-*.go.echo.com CNAME .
 go.econsultancy.com CNAME .
 *.go.econsultancy.com CNAME .
 go.edcast.com CNAME .
@@ -6252,8 +6264,6 @@ go.emoryexeced.com CNAME .
 *.go.emoryexeced.com CNAME .
 go.empea.org CNAME .
 *.go.empea.org CNAME .
-go.emtrain.com CNAME .
-*.go.emtrain.com CNAME .
 go.enchoice.com CNAME .
 *.go.enchoice.com CNAME .
 go.enfocus.com CNAME .
@@ -6292,8 +6302,6 @@ go.expedient.com CNAME .
 *.go.expedient.com CNAME .
 go.experityhealth.com CNAME .
 *.go.experityhealth.com CNAME .
-go.expertise.com CNAME .
-*.go.expertise.com CNAME .
 go.exponenthr.com CNAME .
 *.go.exponenthr.com CNAME .
 go.exterro.com CNAME .
@@ -6354,8 +6362,6 @@ go.frazierdeeter.com CNAME .
 *.go.frazierdeeter.com CNAME .
 go.freedomhouse.org CNAME .
 *.go.freedomhouse.org CNAME .
-go.fundera.com CNAME .
-*.go.fundera.com CNAME .
 go.funeralguide.co.uk CNAME .
 *.go.funeralguide.co.uk CNAME .
 go.funeralzone.co.uk CNAME .
@@ -6516,8 +6522,6 @@ go.ilpa.org CNAME .
 *.go.ilpa.org CNAME .
 go.imageskincare.com CNAME .
 *.go.imageskincare.com CNAME .
-go.imd.org CNAME .
-*.go.imd.org CNAME .
 go.imodules.com CNAME .
 *.go.imodules.com CNAME .
 go.impinj.com CNAME .
@@ -6582,8 +6586,6 @@ go.irvinecompanyworkplaces.com CNAME .
 *.go.irvinecompanyworkplaces.com CNAME .
 go.isminc.com CNAME .
 *.go.isminc.com CNAME .
-go.isometrix.com CNAME .
-*.go.isometrix.com CNAME .
 go.issuerdirect.com CNAME .
 *.go.issuerdirect.com CNAME .
 go.isystemsweb.com CNAME .
@@ -6598,6 +6600,8 @@ go.jabmo.com CNAME .
 *.go.jabmo.com CNAME .
 go.jaggaer.com CNAME .
 *.go.jaggaer.com CNAME .
+go.jeolusa.com CNAME .
+*.go.jeolusa.com CNAME .
 go.jlg.com CNAME .
 *.go.jlg.com CNAME .
 go.jobsforveterans.com CNAME .
@@ -6666,8 +6670,12 @@ go.legacybuildingsolutions.com CNAME .
 *.go.legacybuildingsolutions.com CNAME .
 go.legrand.us CNAME .
 *.go.legrand.us CNAME .
+go.lennox.com CNAME .
+*.go.lennox.com CNAME .
 go.lexitaslegal.com CNAME .
 *.go.lexitaslegal.com CNAME .
+go.lexology.com CNAME .
+*.go.lexology.com CNAME .
 go.lifefitness.com CNAME .
 *.go.lifefitness.com CNAME .
 go.livesafemobile.com CNAME .
@@ -6772,8 +6780,6 @@ go.millwardbrown.com CNAME .
 *.go.millwardbrown.com CNAME .
 go.mineraltree.com CNAME .
 *.go.mineraltree.com CNAME .
-go.missionbio.com CNAME .
-*.go.missionbio.com CNAME .
 go.mits.com CNAME .
 *.go.mits.com CNAME .
 go.mksinst.com CNAME .
@@ -6790,8 +6796,6 @@ go.mobilityworks.com CNAME .
 *.go.mobilityworks.com CNAME .
 go.mohawkgroup.com CNAME .
 *.go.mohawkgroup.com CNAME .
-go.moneyguide.com CNAME .
-*.go.moneyguide.com CNAME .
 go.moneyguidepro.com CNAME .
 *.go.moneyguidepro.com CNAME .
 go.monotaro.com CNAME .
@@ -6886,8 +6890,6 @@ go.onshape.com CNAME .
 *.go.onshape.com CNAME .
 go.openspacetrust.org CNAME .
 *.go.openspacetrust.org CNAME .
-go.opmantek.com CNAME .
-*.go.opmantek.com CNAME .
 go.optimahcs.com CNAME .
 *.go.optimahcs.com CNAME .
 go.oracle.com CNAME .
@@ -7028,8 +7030,6 @@ go.remedypartners.com CNAME .
 *.go.remedypartners.com CNAME .
 go.repligen.com CNAME .
 *.go.repligen.com CNAME .
-go.respondus.com CNAME .
-*.go.respondus.com CNAME .
 go.retailmenot.com CNAME .
 *.go.retailmenot.com CNAME .
 go.retailnext.net CNAME .
@@ -7088,6 +7088,8 @@ go.seeclickfix.com CNAME .
 *.go.seeclickfix.com CNAME .
 go.seesaw.com CNAME .
 *.go.seesaw.com CNAME .
+go.sejuku.net CNAME .
+*.go.sejuku.net CNAME .
 go.sepapower.org CNAME .
 *.go.sepapower.org CNAME .
 go.sfcof.org CNAME .
@@ -7112,8 +7114,6 @@ go.silvaco.com CNAME .
 *.go.silvaco.com CNAME .
 go.silverhillfunding.com CNAME .
 *.go.silverhillfunding.com CNAME .
-go.similarweb.com CNAME .
-*.go.similarweb.com CNAME .
 go.simplotfoods.com CNAME .
 *.go.simplotfoods.com CNAME .
 go.skylineusainc.com CNAME .
@@ -7128,8 +7128,6 @@ go.smartfoodservice.com CNAME .
 *.go.smartfoodservice.com CNAME .
 go.smartvault.com CNAME .
 *.go.smartvault.com CNAME .
-go.smashfly.com CNAME .
-*.go.smashfly.com CNAME .
 go.socalgrantmakers.org CNAME .
 *.go.socalgrantmakers.org CNAME .
 go.socialtalent.com CNAME .
@@ -7144,6 +7142,8 @@ go.solar.eu CNAME .
 *.go.solar.eu CNAME .
 go.som.yale.edu CNAME .
 *.go.som.yale.edu CNAME .
+go.southwire.com CNAME .
+*.go.southwire.com CNAME .
 go.spargoinc.com CNAME .
 *.go.spargoinc.com CNAME .
 go.sparkcognition.com CNAME .
@@ -7166,14 +7166,10 @@ go.staffmanagement.com CNAME .
 *.go.staffmanagement.com CNAME .
 go.starrez.com CNAME .
 *.go.starrez.com CNAME .
-go.steadyinvestor.com CNAME .
-*.go.steadyinvestor.com CNAME .
 go.stefanini.com CNAME .
 *.go.stefanini.com CNAME .
 go.sterlingrisk.com CNAME .
 *.go.sterlingrisk.com CNAME .
-go.stormtrap.com CNAME .
-*.go.stormtrap.com CNAME .
 go.storyhunter.com CNAME .
 *.go.storyhunter.com CNAME .
 go.strategasrp.com CNAME .
@@ -7294,8 +7290,6 @@ gotoaws.dresslily.com CNAME .
 *.gotoaws.dresslily.com CNAME .
 gotoaws.rosegal.com CNAME .
 *.gotoaws.rosegal.com CNAME .
-gotoaws.zaful.com CNAME .
-*.gotoaws.zaful.com CNAME .
 goto.blackbox.com CNAME .
 *.goto.blackbox.com CNAME .
 go.toolingu.com CNAME .
@@ -7354,8 +7348,6 @@ go.une.edu CNAME .
 *.go.une.edu CNAME .
 go.unitedtranzactions.com CNAME .
 *.go.unitedtranzactions.com CNAME .
-go.updates.iata.org CNAME .
-*.go.updates.iata.org CNAME .
 go.usaretirement.org CNAME .
 *.go.usaretirement.org CNAME .
 go.usatestprep.com CNAME .
@@ -7464,10 +7456,10 @@ go.xentegra.com CNAME .
 *.go.xentegra.com CNAME .
 go.yamada-cg.co.jp CNAME .
 *.go.yamada-cg.co.jp CNAME .
-go.yretirement.org CNAME .
-*.go.yretirement.org CNAME .
 go.zacksadvantage.com CNAME .
 *.go.zacksadvantage.com CNAME .
+go.zackspro.com CNAME .
+*.go.zackspro.com CNAME .
 go.zaner-bloser.com CNAME .
 *.go.zaner-bloser.com CNAME .
 go.zayo.com CNAME .
@@ -7484,6 +7476,8 @@ go.zillowgroup.com CNAME .
 *.go.zillowgroup.com CNAME .
 go.zodiac.com CNAME .
 *.go.zodiac.com CNAME .
+gqjppj.rentcafe.com CNAME .
+*.gqjppj.rentcafe.com CNAME .
 gqjppj.rentcafe.com.cdn.cloudflare.net CNAME .
 *.gqjppj.rentcafe.com.cdn.cloudflare.net CNAME .
 gqv7.turismodeislascanarias.com CNAME .
@@ -7590,8 +7584,6 @@ gum.us.criteo.com CNAME .
 *.gum.us.criteo.com CNAME .
 gundersenhealth.hrm.healthgrades.com CNAME .
 *.gundersenhealth.hrm.healthgrades.com CNAME .
-guq9.vente-unique.it CNAME .
-*.guq9.vente-unique.it CNAME .
 gwm.tt.omtrdc.net CNAME .
 *.gwm.tt.omtrdc.net CNAME .
 gyvcwd.cdiscount.com CNAME .
@@ -7658,6 +7650,8 @@ hdsupply.tt.omtrdc.net CNAME .
 *.hdsupply.tt.omtrdc.net CNAME .
 he6e.lavieimmo.com CNAME .
 *.he6e.lavieimmo.com CNAME .
+healthcaremarketing.actonsoftware.com CNAME .
+*.healthcaremarketing.actonsoftware.com CNAME .
 healthcare.teammed.com.au CNAME .
 *.healthcare.teammed.com.au CNAME .
 healthgrades.actonservice.com CNAME .
@@ -7708,8 +7702,6 @@ herbalife.tt.omtrdc.net CNAME .
 *.herbalife.tt.omtrdc.net CNAME .
 herma01.webtrekk.net CNAME .
 *.herma01.webtrekk.net CNAME .
-hermeslogistik01.wt-eu02.net CNAME .
-*.hermeslogistik01.wt-eu02.net CNAME .
 hermestest01.webtrekk.net CNAME .
 *.hermestest01.webtrekk.net CNAME .
 hexal01.webtrekk.net CNAME .
@@ -7766,14 +7758,20 @@ hornbach01.wt-eu02.net CNAME .
 *.hornbach01.wt-eu02.net CNAME .
 hornbach-02.wt-eu02.net CNAME .
 *.hornbach-02.wt-eu02.net CNAME .
+host11.traffic-builders.com CNAME .
+*.host11.traffic-builders.com CNAME .
 host11.vrgamehouse.nl CNAME .
 *.host11.vrgamehouse.nl CNAME .
+host12.onmodus.com CNAME .
+*.host12.onmodus.com CNAME .
 hotelde01.webtrekk.net CNAME .
 *.hotelde01.webtrekk.net CNAME .
 hotelsbarriere.eulerian.net CNAME .
 *.hotelsbarriere.eulerian.net CNAME .
 hpninfo.hoopis.com CNAME .
 *.hpninfo.hoopis.com CNAME .
+hpww.tt.omtrdc.net CNAME .
+*.hpww.tt.omtrdc.net CNAME .
 hqk3.monaco.edu CNAME .
 *.hqk3.monaco.edu CNAME .
 hrmann01.webtrekk.net CNAME .
@@ -7782,6 +7780,8 @@ hrm.healthgrades.com CNAME .
 *.hrm.healthgrades.com CNAME .
 hrz8.muchoviaje.com CNAME .
 *.hrz8.muchoviaje.com CNAME .
+hsfaffiliatesllc.tt.omtrdc.net CNAME .
+*.hsfaffiliatesllc.tt.omtrdc.net CNAME .
 hs.healthstream.com CNAME .
 *.hs.healthstream.com CNAME .
 hub.firestonecompleteautocare.com CNAME .
@@ -7856,8 +7856,6 @@ illinoisdepartmentof.tt.omtrdc.net CNAME .
 *.illinoisdepartmentof.tt.omtrdc.net CNAME .
 ilotteryillinois.tt.omtrdc.net CNAME .
 *.ilotteryillinois.tt.omtrdc.net CNAME .
-ilsecoloxixitalia01.wt-eu02.net CNAME .
-*.ilsecoloxixitalia01.wt-eu02.net CNAME .
 ilsole24oreitalia01.wt-eu02.net CNAME .
 *.ilsole24oreitalia01.wt-eu02.net CNAME .
 iluz.keepcool.fr CNAME .
@@ -7958,8 +7956,6 @@ info.alliedtelecom.net CNAME .
 *.info.alliedtelecom.net CNAME .
 info.apfepoxy.com CNAME .
 *.info.apfepoxy.com CNAME .
-info.atom-story.com CNAME .
-*.info.atom-story.com CNAME .
 info.ausonia.es CNAME .
 *.info.ausonia.es CNAME .
 info.ausonia.pt CNAME .
@@ -7968,6 +7964,8 @@ info.autozonepro.com CNAME .
 *.info.autozonepro.com CNAME .
 info.bewuzt.nl CNAME .
 *.info.bewuzt.nl CNAME .
+info.biz.yelp.com CNAME .
+*.info.biz.yelp.com CNAME .
 info.bonprix.de CNAME .
 *.info.bonprix.de CNAME .
 info.bruker-axs.com CNAME .
@@ -7980,14 +7978,20 @@ info.cpr.org CNAME .
 *.info.cpr.org CNAME .
 info.ctc.jp CNAME .
 *.info.ctc.jp CNAME .
+info.curriculumassociates.com CNAME .
+*.info.curriculumassociates.com CNAME .
 info.dealertire.com CNAME .
 *.info.dealertire.com CNAME .
 info.docupace.com CNAME .
 *.info.docupace.com CNAME .
+info.dodot.com CNAME .
+*.info.dodot.com CNAME .
 info.erepublic.com CNAME .
 *.info.erepublic.com CNAME .
 info.evaxtampax.es CNAME .
 *.info.evaxtampax.es CNAME .
+info.evaxtampax.pt CNAME .
+*.info.evaxtampax.pt CNAME .
 info.fourth.com CNAME .
 *.info.fourth.com CNAME .
 info.fuji-ki.co.jp CNAME .
@@ -8148,8 +8152,6 @@ in-ftd-172.jp2.vip.prod.criteo.com CNAME .
 *.in-ftd-172.jp2.vip.prod.criteo.com CNAME .
 in-ftd-172.nl3.vip.prod.criteo.com CNAME .
 *.in-ftd-172.nl3.vip.prod.criteo.com CNAME .
-in-ftd-172.sg1.vip.prod.criteo.com CNAME .
-*.in-ftd-172.sg1.vip.prod.criteo.com CNAME .
 in-ftd-172.us5.vip.prod.criteo.com CNAME .
 *.in-ftd-172.us5.vip.prod.criteo.com CNAME .
 in-ftd-188.da1.vip.prod.criteo.com CNAME .
@@ -8172,14 +8174,24 @@ in-ftd-248.us5.vip.prod.criteo.com CNAME .
 *.in-ftd-248.us5.vip.prod.criteo.com CNAME .
 in-ftd-258.da1.vip.prod.criteo.com CNAME .
 *.in-ftd-258.da1.vip.prod.criteo.com CNAME .
+in-ftd-258.fr3.v4only.vip.prod.criteo.com CNAME .
+*.in-ftd-258.fr3.v4only.vip.prod.criteo.com CNAME .
 in-ftd-258.fr3.vip.prod.criteo.com CNAME .
 *.in-ftd-258.fr3.vip.prod.criteo.com CNAME .
+in-ftd-258.jp2.v4only.vip.prod.criteo.com CNAME .
+*.in-ftd-258.jp2.v4only.vip.prod.criteo.com CNAME .
 in-ftd-258.jp2.vip.prod.criteo.com CNAME .
 *.in-ftd-258.jp2.vip.prod.criteo.com CNAME .
+in-ftd-258.nl3.v4only.vip.prod.criteo.com CNAME .
+*.in-ftd-258.nl3.v4only.vip.prod.criteo.com CNAME .
 in-ftd-258.nl3.vip.prod.criteo.com CNAME .
 *.in-ftd-258.nl3.vip.prod.criteo.com CNAME .
+in-ftd-258.sg1.v4only.vip.prod.criteo.com CNAME .
+*.in-ftd-258.sg1.v4only.vip.prod.criteo.com CNAME .
 in-ftd-258.sg1.vip.prod.criteo.com CNAME .
 *.in-ftd-258.sg1.vip.prod.criteo.com CNAME .
+in-ftd-258.us5.v4only.vip.prod.criteo.com CNAME .
+*.in-ftd-258.us5.v4only.vip.prod.criteo.com CNAME .
 in-ftd-258.us5.vip.prod.criteo.com CNAME .
 *.in-ftd-258.us5.vip.prod.criteo.com CNAME .
 in-ftd-269.da1.v4only.vip.prod.criteo.com CNAME .
@@ -8334,16 +8346,26 @@ in-ftd-706.nl3.vip.prod.criteo.com CNAME .
 *.in-ftd-706.nl3.vip.prod.criteo.com CNAME .
 in-ftd-706.us5.vip.prod.criteo.com CNAME .
 *.in-ftd-706.us5.vip.prod.criteo.com CNAME .
+in-ftd-707.da1.v4only.vip.prod.criteo.com CNAME .
+*.in-ftd-707.da1.v4only.vip.prod.criteo.com CNAME .
 in-ftd-707.da1.vip.prod.criteo.com CNAME .
 *.in-ftd-707.da1.vip.prod.criteo.com CNAME .
+in-ftd-707.fr3.v4only.vip.prod.criteo.com CNAME .
+*.in-ftd-707.fr3.v4only.vip.prod.criteo.com CNAME .
 in-ftd-707.fr3.vip.prod.criteo.com CNAME .
 *.in-ftd-707.fr3.vip.prod.criteo.com CNAME .
+in-ftd-707.jp2.v4only.vip.prod.criteo.com CNAME .
+*.in-ftd-707.jp2.v4only.vip.prod.criteo.com CNAME .
 in-ftd-707.jp2.vip.prod.criteo.com CNAME .
 *.in-ftd-707.jp2.vip.prod.criteo.com CNAME .
+in-ftd-707.nl3.v4only.vip.prod.criteo.com CNAME .
+*.in-ftd-707.nl3.v4only.vip.prod.criteo.com CNAME .
 in-ftd-707.nl3.vip.prod.criteo.com CNAME .
 *.in-ftd-707.nl3.vip.prod.criteo.com CNAME .
 in-ftd-707.sg1.vip.prod.criteo.com CNAME .
 *.in-ftd-707.sg1.vip.prod.criteo.com CNAME .
+in-ftd-707.us5.v4only.vip.prod.criteo.com CNAME .
+*.in-ftd-707.us5.v4only.vip.prod.criteo.com CNAME .
 in-ftd-707.us5.vip.prod.criteo.com CNAME .
 *.in-ftd-707.us5.vip.prod.criteo.com CNAME .
 in-ftd-730.fr3.vip.prod.criteo.com CNAME .
@@ -8384,8 +8406,6 @@ ins.eulerian.fr CNAME .
 *.ins.eulerian.fr CNAME .
 ins.eulerian.net CNAME .
 *.ins.eulerian.net CNAME .
-insights.academy.com CNAME .
-*.insights.academy.com CNAME .
 insper.tt.omtrdc.net CNAME .
 *.insper.tt.omtrdc.net CNAME .
 intelligence.tt.omtrdc.net CNAME .
@@ -8438,8 +8458,6 @@ iqmetrics.sueddeutsche.de CNAME .
 *.iqmetrics.sueddeutsche.de CNAME .
 iqmetrics.tagesspiegel.de CNAME .
 *.iqmetrics.tagesspiegel.de CNAME .
-iqmetrics.zeit.de CNAME .
-*.iqmetrics.zeit.de CNAME .
 iqrt.searchadvertising.it CNAME .
 *.iqrt.searchadvertising.it CNAME .
 iqyioj.harryanddavid.com CNAME .
@@ -8454,6 +8472,8 @@ iso.smartdealsemail.com CNAME .
 *.iso.smartdealsemail.com CNAME .
 isreportde01.webtrekk.net CNAME .
 *.isreportde01.webtrekk.net CNAME .
+istor01.webtrekk.net CNAME .
+*.istor01.webtrekk.net CNAME .
 italiaonline01.wt-eu02.net CNAME .
 *.italiaonline01.wt-eu02.net CNAME .
 itr1.la-source-bio.fr CNAME .
@@ -8558,8 +8578,6 @@ jpq0.ekosport.it CNAME .
 *.jpq0.ekosport.it CNAME .
 jp-tyo-as55569.anchors.atlas.ripe.net CNAME .
 *.jp-tyo-as55569.anchors.atlas.ripe.net CNAME .
-jrucbb.guestreservations.com CNAME .
-*.jrucbb.guestreservations.com CNAME .
 js.criteo.net CNAME .
 *.js.criteo.net CNAME .
 js.genieessp.com CNAME .
@@ -8584,6 +8602,8 @@ k12teachersalliance.actonsoftware.com CNAME .
 *.k12teachersalliance.actonsoftware.com CNAME .
 kaiser.tt.omtrdc.net CNAME .
 *.kaiser.tt.omtrdc.net CNAME .
+kaufland.tt.omtrdc.net CNAME .
+*.kaufland.tt.omtrdc.net CNAME .
 kbl4.hallocanarischeeilanden.com CNAME .
 *.kbl4.hallocanarischeeilanden.com CNAME .
 k.dnsdelegation.io CNAME .
@@ -8618,8 +8638,6 @@ kirklandsinc.tt.omtrdc.net CNAME .
 *.kirklandsinc.tt.omtrdc.net CNAME .
 kjfkinderundjugendhilfe01.wt-eu02.net CNAME .
 *.kjfkinderundjugendhilfe01.wt-eu02.net CNAME .
-klh2.celio.es CNAME .
-*.klh2.celio.es CNAME .
 kmr9.privetkanarskieostrova.com CNAME .
 *.kmr9.privetkanarskieostrova.com CNAME .
 knewmedia01.webtrekk.net CNAME .
@@ -8634,8 +8652,6 @@ kohlercoedge.kohler.com CNAME .
 *.kohlercoedge.kohler.com CNAME .
 kohlermetricssecure.kohler.com CNAME .
 *.kohlermetricssecure.kohler.com CNAME .
-komercnibanka01.webtrekk.net CNAME .
-*.komercnibanka01.webtrekk.net CNAME .
 kotakmahindrabank.tt.omtrdc.net CNAME .
 *.kotakmahindrabank.tt.omtrdc.net CNAME .
 kratzbaum01.webtrekk.net CNAME .
@@ -8660,14 +8676,14 @@ kwsjy9.oui.sncf CNAME .
 *.kwsjy9.oui.sncf CNAME .
 kwvbhj.jcpenney.com CNAME .
 *.kwvbhj.jcpenney.com CNAME .
-kwwvxn.uniqlo.com CNAME .
-*.kwwvxn.uniqlo.com CNAME .
 kyo7.supdepub.com CNAME .
 *.kyo7.supdepub.com CNAME .
 kzc6.czescwyspykanaryjskie.com CNAME .
 *.kzc6.czescwyspykanaryjskie.com CNAME .
 kzsicw.focus.de CNAME .
 *.kzsicw.focus.de CNAME .
+la7-italia01.webtrekk.net CNAME .
+*.la7-italia01.webtrekk.net CNAME .
 labcorp.tt.omtrdc.net CNAME .
 *.labcorp.tt.omtrdc.net CNAME .
 laboratoire-giphar-fr.eulerian.net CNAME .
@@ -8786,8 +8802,6 @@ locationdevoiture01.wt-eu02.net CNAME .
 *.locationdevoiture01.wt-eu02.net CNAME .
 login.dognet.sk CNAME .
 *.login.dognet.sk CNAME .
-loisirsencheres-com.eulerian.net CNAME .
-*.loisirsencheres-com.eulerian.net CNAME .
 lotoquebec-com.eulerian.net CNAME .
 *.lotoquebec-com.eulerian.net CNAME .
 lot.tt.omtrdc.net CNAME .
@@ -8830,6 +8844,8 @@ lwverlag01.webtrekk.net CNAME .
 *.lwverlag01.webtrekk.net CNAME .
 lzr0.ekosport.nl CNAME .
 *.lzr0.ekosport.nl CNAME .
+ma01.eulerian.net CNAME .
+*.ma01.eulerian.net CNAME .
 ma02.eulerian.net CNAME .
 *.ma02.eulerian.net CNAME .
 ma03.eulerian.net CNAME .
@@ -8898,6 +8914,8 @@ mail113.aosag.net CNAME .
 *.mail113.aosag.net CNAME .
 mail114.aosag.net CNAME .
 *.mail114.aosag.net CNAME .
+mail115.aosag.net CNAME .
+*.mail115.aosag.net CNAME .
 mail116.aosag.net CNAME .
 *.mail116.aosag.net CNAME .
 mail117.aosag.net CNAME .
@@ -9002,6 +9020,8 @@ mail158.aosag.net CNAME .
 *.mail158.aosag.net CNAME .
 mail159.aosag.net CNAME .
 *.mail159.aosag.net CNAME .
+mail15.aosag.net CNAME .
+*.mail15.aosag.net CNAME .
 mail15.b2b-mail.net CNAME .
 *.mail15.b2b-mail.net CNAME .
 mail160.aosag.net CNAME .
@@ -9056,6 +9076,8 @@ mail180.aosag.net CNAME .
 *.mail180.aosag.net CNAME .
 mail181.aosag.net CNAME .
 *.mail181.aosag.net CNAME .
+mail182.aosag.net CNAME .
+*.mail182.aosag.net CNAME .
 mail183.aosag.net CNAME .
 *.mail183.aosag.net CNAME .
 mail184.aosag.net CNAME .
@@ -9436,6 +9458,8 @@ mail63.aosag.net CNAME .
 *.mail63.aosag.net CNAME .
 mail64.aosag.net CNAME .
 *.mail64.aosag.net CNAME .
+mail65.aosag.net CNAME .
+*.mail65.aosag.net CNAME .
 mail66.aosag.net CNAME .
 *.mail66.aosag.net CNAME .
 mail67.aosag.net CNAME .
@@ -9478,6 +9502,8 @@ mail81.aosag.net CNAME .
 *.mail81.aosag.net CNAME .
 mail82.aosag.net CNAME .
 *.mail82.aosag.net CNAME .
+mail83.aosag.net CNAME .
+*.mail83.aosag.net CNAME .
 mail84.aosag.net CNAME .
 *.mail84.aosag.net CNAME .
 mail85.aosag.net CNAME .
@@ -9664,8 +9690,6 @@ mailer136.aosag.net CNAME .
 *.mailer136.aosag.net CNAME .
 mailer137.aosag.net CNAME .
 *.mailer137.aosag.net CNAME .
-mailer138.aosag.net CNAME .
-*.mailer138.aosag.net CNAME .
 mailer139.aosag.net CNAME .
 *.mailer139.aosag.net CNAME .
 mailer13.aosag.net CNAME .
@@ -9698,6 +9722,8 @@ mailer14.aosag.net CNAME .
 *.mailer14.aosag.net CNAME .
 mailer14.conad.com CNAME .
 *.mailer14.conad.com CNAME .
+mailer14.simpleviewinc.com CNAME .
+*.mailer14.simpleviewinc.com CNAME .
 mailer150.aosag.net CNAME .
 *.mailer150.aosag.net CNAME .
 mailer151.aosag.net CNAME .
@@ -9724,6 +9750,10 @@ mailer15.conad.com CNAME .
 *.mailer15.conad.com CNAME .
 mailer15.simpleviewinc.com CNAME .
 *.mailer15.simpleviewinc.com CNAME .
+mailer160.aosag.net CNAME .
+*.mailer160.aosag.net CNAME .
+mailer161.aosag.net CNAME .
+*.mailer161.aosag.net CNAME .
 mailer162.aosag.net CNAME .
 *.mailer162.aosag.net CNAME .
 mailer163.aosag.net CNAME .
@@ -9786,6 +9816,8 @@ mailer189.aosag.net CNAME .
 *.mailer189.aosag.net CNAME .
 mailer18.aosag.net CNAME .
 *.mailer18.aosag.net CNAME .
+mailer190.aosag.net CNAME .
+*.mailer190.aosag.net CNAME .
 mailer191.aosag.net CNAME .
 *.mailer191.aosag.net CNAME .
 mailer192.aosag.net CNAME .
@@ -9840,14 +9872,14 @@ mailer209.aosag.net CNAME .
 *.mailer209.aosag.net CNAME .
 mailer20.aosag.net CNAME .
 *.mailer20.aosag.net CNAME .
+mailer20.zoommeetingsclassaction.com CNAME .
+*.mailer20.zoommeetingsclassaction.com CNAME .
 mailer210.aosag.net CNAME .
 *.mailer210.aosag.net CNAME .
 mailer211.aosag.net CNAME .
 *.mailer211.aosag.net CNAME .
 mailer212.aosag.net CNAME .
 *.mailer212.aosag.net CNAME .
-mailer213.aosag.net CNAME .
-*.mailer213.aosag.net CNAME .
 mailer214.aosag.net CNAME .
 *.mailer214.aosag.net CNAME .
 mailer215.aosag.net CNAME .
@@ -9860,6 +9892,8 @@ mailer218.aosag.net CNAME .
 *.mailer218.aosag.net CNAME .
 mailer219.aosag.net CNAME .
 *.mailer219.aosag.net CNAME .
+mailer21.aosag.net CNAME .
+*.mailer21.aosag.net CNAME .
 mailer21.zoommeetingsclassaction.com CNAME .
 *.mailer21.zoommeetingsclassaction.com CNAME .
 mailer220.aosag.net CNAME .
@@ -9966,6 +10000,8 @@ mailer28.aosag.net CNAME .
 *.mailer28.aosag.net CNAME .
 mailer28.zoommeetingsclassaction.com CNAME .
 *.mailer28.zoommeetingsclassaction.com CNAME .
+mailer29.aosag.net CNAME .
+*.mailer29.aosag.net CNAME .
 mailer29.zoommeetingsclassaction.com CNAME .
 *.mailer29.zoommeetingsclassaction.com CNAME .
 mailer2.aosag.net CNAME .
@@ -9984,8 +10020,6 @@ mailer2.stationcasinos.com CNAME .
 *.mailer2.stationcasinos.com CNAME .
 mailer30.aosag.net CNAME .
 *.mailer30.aosag.net CNAME .
-mailer30.zoommeetingsclassaction.com CNAME .
-*.mailer30.zoommeetingsclassaction.com CNAME .
 mailer31.aosag.net CNAME .
 *.mailer31.aosag.net CNAME .
 mailer31.zoommeetingsclassaction.com CNAME .
@@ -10058,6 +10092,8 @@ mailer46.aosag.net CNAME .
 *.mailer46.aosag.net CNAME .
 mailer46.zoommeetingsclassaction.com CNAME .
 *.mailer46.zoommeetingsclassaction.com CNAME .
+mailer47.aosag.net CNAME .
+*.mailer47.aosag.net CNAME .
 mailer47.zoommeetingsclassaction.com CNAME .
 *.mailer47.zoommeetingsclassaction.com CNAME .
 mailer48.aosag.net CNAME .
@@ -10086,8 +10122,6 @@ mailer51.zoommeetingsclassaction.com CNAME .
 *.mailer51.zoommeetingsclassaction.com CNAME .
 mailer52.aosag.net CNAME .
 *.mailer52.aosag.net CNAME .
-mailer52.zoommeetingsclassaction.com CNAME .
-*.mailer52.zoommeetingsclassaction.com CNAME .
 mailer53.aosag.net CNAME .
 *.mailer53.aosag.net CNAME .
 mailer53.zoommeetingsclassaction.com CNAME .
@@ -10110,14 +10144,14 @@ mailer57.zoommeetingsclassaction.com CNAME .
 *.mailer57.zoommeetingsclassaction.com CNAME .
 mailer58.aosag.net CNAME .
 *.mailer58.aosag.net CNAME .
-mailer58.zoommeetingsclassaction.com CNAME .
-*.mailer58.zoommeetingsclassaction.com CNAME .
 mailer59.aosag.net CNAME .
 *.mailer59.aosag.net CNAME .
 mailer59.zoommeetingsclassaction.com CNAME .
 *.mailer59.zoommeetingsclassaction.com CNAME .
 mailer5.aosag.net CNAME .
 *.mailer5.aosag.net CNAME .
+mailer5.conad.com CNAME .
+*.mailer5.conad.com CNAME .
 mailer5.simpleviewinc.com CNAME .
 *.mailer5.simpleviewinc.com CNAME .
 mailer60.aosag.net CNAME .
@@ -10250,6 +10284,8 @@ mailer.grandecheese.com CNAME .
 *.mailer.grandecheese.com CNAME .
 mailer.growbinmaster.com CNAME .
 *.mailer.growbinmaster.com CNAME .
+mailer.gucu.org CNAME .
+*.mailer.gucu.org CNAME .
 mailer.healthcasts.co CNAME .
 *.mailer.healthcasts.co CNAME .
 mailer.holidayseniorliving.com CNAME .
@@ -10388,8 +10424,6 @@ mail.pantene.de CNAME .
 *.mail.pantene.de CNAME .
 mail.pg.com CNAME .
 *.mail.pg.com CNAME .
-mail.pgeveryday.ca CNAME .
-*.mail.pgeveryday.ca CNAME .
 mail.pgeveryday.com CNAME .
 *.mail.pgeveryday.com CNAME .
 mail.prima.com.tr CNAME .
@@ -10420,6 +10454,8 @@ mail.subscription-mag.com CNAME .
 *.mail.subscription-mag.com CNAME .
 mail.thebestirs.net CNAME .
 *.mail.thebestirs.net CNAME .
+mail.tide.com CNAME .
+*.mail.tide.com CNAME .
 mail-u.com.my CNAME .
 *.mail-u.com.my CNAME .
 mail.uk.pg.com CNAME .
@@ -10514,8 +10550,6 @@ marketing.millan.com.au CNAME .
 *.marketing.millan.com.au CNAME .
 marketing.nada.org CNAME .
 *.marketing.nada.org CNAME .
-marketing.nagaworld.biz CNAME .
-*.marketing.nagaworld.biz CNAME .
 marketing.net.brillen.de CNAME .
 *.marketing.net.brillen.de CNAME .
 marketing.ontrac.com CNAME .
@@ -10606,14 +10640,14 @@ mcgrawhill.tt.omtrdc.net CNAME .
 *.mcgrawhill.tt.omtrdc.net CNAME .
 mcheck.cainus.teradatadmc.com CNAME .
 *.mcheck.cainus.teradatadmc.com CNAME .
-mcheck.wcohus.teradatadmc.com CNAME .
-*.mcheck.wcohus.teradatadmc.com CNAME .
 mchmesse01.webtrekk.net CNAME .
 *.mchmesse01.webtrekk.net CNAME .
 mckinseyknow.tt.omtrdc.net CNAME .
 *.mckinseyknow.tt.omtrdc.net CNAME .
 mdanderson.tt.omtrdc.net CNAME .
 *.mdanderson.tt.omtrdc.net CNAME .
+mdg9.olailhascanarias.com CNAME .
+*.mdg9.olailhascanarias.com CNAME .
 mdr.esentire.com CNAME .
 *.mdr.esentire.com CNAME .
 measurement-api.criteo.com CNAME .
@@ -10640,6 +10674,8 @@ medtronicinc.tt.omtrdc.net CNAME .
 *.medtronicinc.tt.omtrdc.net CNAME .
 mefo1.zdf.de CNAME .
 *.mefo1.zdf.de CNAME .
+meijer.tt.omtrdc.net CNAME .
+*.meijer.tt.omtrdc.net CNAME .
 melijoe.eulerian.net CNAME .
 *.melijoe.eulerian.net CNAME .
 mercer.tt.omtrdc.net CNAME .
@@ -10650,6 +10686,8 @@ messefrankfurt01.wt-eu02.net CNAME .
 *.messefrankfurt01.wt-eu02.net CNAME .
 mestovsetin01.webtrekk.net CNAME .
 *.mestovsetin01.webtrekk.net CNAME .
+met2.hp.com CNAME .
+*.met2.hp.com CNAME .
 metlifeglobal.tt.omtrdc.net CNAME .
 *.metlifeglobal.tt.omtrdc.net CNAME .
 metrics1.citibankonline.com CNAME .
@@ -10666,10 +10704,10 @@ metrics.ally.com CNAME .
 *.metrics.ally.com CNAME .
 metrics.armstrongceilings.com CNAME .
 *.metrics.armstrongceilings.com CNAME .
-metrics.asos.com CNAME .
-*.metrics.asos.com CNAME .
 metrics.baitoru.com CNAME .
 *.metrics.baitoru.com CNAME .
+metrics.bizjournals.com CNAME .
+*.metrics.bizjournals.com CNAME .
 metrics.blackbaud.com CNAME .
 *.metrics.blackbaud.com CNAME .
 metrics.bodyandsoul.com.au CNAME .
@@ -10746,8 +10784,6 @@ metrics.postoffice.co.uk CNAME .
 *.metrics.postoffice.co.uk CNAME .
 metrics.radissonhotels.com CNAME .
 *.metrics.radissonhotels.com CNAME .
-metrics.rewe.de CNAME .
-*.metrics.rewe.de CNAME .
 metrics.saatva.com CNAME .
 *.metrics.saatva.com CNAME .
 metrics.samsclub.com CNAME .
@@ -10758,8 +10794,6 @@ metrics.sgproof.com CNAME .
 *.metrics.sgproof.com CNAME .
 metrics.skynews.com.au CNAME .
 *.metrics.skynews.com.au CNAME .
-metrics.steelcase.com CNAME .
-*.metrics.steelcase.com CNAME .
 metrics.supercoach.com.au CNAME .
 *.metrics.supercoach.com.au CNAME .
 metrics.taste.com.au CNAME .
@@ -10784,8 +10818,6 @@ metrics.usfoods.com CNAME .
 *.metrics.usfoods.com CNAME .
 metrics.westernunion.com CNAME .
 *.metrics.westernunion.com CNAME .
-metrics.xfinity.com CNAME .
-*.metrics.xfinity.com CNAME .
 metrics.yellowbook.com CNAME .
 *.metrics.yellowbook.com CNAME .
 metrics.yellowpages.com CNAME .
@@ -10800,8 +10832,6 @@ m.exactag.com CNAME .
 *.m.exactag.com CNAME .
 meya.goodrebels.com CNAME .
 *.meya.goodrebels.com CNAME .
-microntechnology.tt.omtrdc.net CNAME .
-*.microntechnology.tt.omtrdc.net CNAME .
 mi.eulerian.net CNAME .
 *.mi.eulerian.net CNAME .
 mikasa.com.102.122.2o7.net CNAME .
@@ -10836,6 +10866,8 @@ mit.db.com CNAME .
 *.mit.db.com CNAME .
 m.jagex.com CNAME .
 *.m.jagex.com CNAME .
+mkmree.dmm.co.jp CNAME .
+*.mkmree.dmm.co.jp CNAME .
 mktg.zebra.com CNAME .
 *.mktg.zebra.com CNAME .
 mktlife.windsoratcelebration.com CNAME .
@@ -10858,12 +10890,16 @@ ml07.eulerian.net CNAME .
 *.ml07.eulerian.net CNAME .
 ml08.eulerian.net CNAME .
 *.ml08.eulerian.net CNAME .
+ml09.eulerian.net CNAME .
+*.ml09.eulerian.net CNAME .
 mlbadvancedmedialp.tt.omtrdc.net CNAME .
 *.mlbadvancedmedialp.tt.omtrdc.net CNAME .
 ml.etr.im CNAME .
 *.ml.etr.im CNAME .
 ml.eulerian.com CNAME .
 *.ml.eulerian.com CNAME .
+ml.eulerian.eu CNAME .
+*.ml.eulerian.eu CNAME .
 ml.eulerian.fr CNAME .
 *.ml.eulerian.fr CNAME .
 ml.eulerian.net CNAME .
@@ -10894,10 +10930,6 @@ mm.eulerian.net CNAME .
 *.mm.eulerian.net CNAME .
 mml1.melia.com CNAME .
 *.mml1.melia.com CNAME .
-mm.masmovil.es CNAME .
-*.mm.masmovil.es CNAME .
-mms.cmpsky.com CNAME .
-*.mms.cmpsky.com CNAME .
 mnrddc.journeys.com CNAME .
 *.mnrddc.journeys.com CNAME .
 mobile-deeplink.clearme.com CNAME .
@@ -10908,6 +10940,8 @@ moebelde01.wt-eu02.net CNAME .
 *.moebelde01.wt-eu02.net CNAME .
 molex.tt.omtrdc.net CNAME .
 *.molex.tt.omtrdc.net CNAME .
+momox01.webtrekk.net CNAME .
+*.momox01.webtrekk.net CNAME .
 moncornerdeco.eulerian.net CNAME .
 *.moncornerdeco.eulerian.net CNAME .
 mondial-assistance.eulerian.net CNAME .
@@ -10968,6 +11002,8 @@ mta61-10.muc.bh-mail.com CNAME .
 *.mta61-10.muc.bh-mail.com CNAME .
 mta61-110.muc.bh-mail.com CNAME .
 *.mta61-110.muc.bh-mail.com CNAME .
+mta61-111.muc.bh-mail.com CNAME .
+*.mta61-111.muc.bh-mail.com CNAME .
 mta61-112.muc.bh-mail.com CNAME .
 *.mta61-112.muc.bh-mail.com CNAME .
 mta61-113.muc.bh-mail.com CNAME .
@@ -10982,6 +11018,8 @@ mta61-117.muc.bh-mail.com CNAME .
 *.mta61-117.muc.bh-mail.com CNAME .
 mta61-118.muc.bh-mail.com CNAME .
 *.mta61-118.muc.bh-mail.com CNAME .
+mta61-119.muc.bh-mail.com CNAME .
+*.mta61-119.muc.bh-mail.com CNAME .
 mta61-11.muc.bh-mail.com CNAME .
 *.mta61-11.muc.bh-mail.com CNAME .
 mta61-120.muc.bh-mail.com CNAME .
@@ -11130,6 +11168,8 @@ mta61-185.muc.bh-mail.com CNAME .
 *.mta61-185.muc.bh-mail.com CNAME .
 mta61-186.muc.bh-mail.com CNAME .
 *.mta61-186.muc.bh-mail.com CNAME .
+mta61-187.muc.bh-mail.com CNAME .
+*.mta61-187.muc.bh-mail.com CNAME .
 mta61-188.muc.bh-mail.com CNAME .
 *.mta61-188.muc.bh-mail.com CNAME .
 mta61-189.muc.bh-mail.com CNAME .
@@ -11164,6 +11204,8 @@ mta61-200.muc.bh-mail.com CNAME .
 *.mta61-200.muc.bh-mail.com CNAME .
 mta61-201.muc.bh-mail.com CNAME .
 *.mta61-201.muc.bh-mail.com CNAME .
+mta61-202.muc.bh-mail.com CNAME .
+*.mta61-202.muc.bh-mail.com CNAME .
 mta61-203.muc.bh-mail.com CNAME .
 *.mta61-203.muc.bh-mail.com CNAME .
 mta61-204.muc.bh-mail.com CNAME .
@@ -11204,6 +11246,8 @@ mta61-21.muc.bh-mail.com CNAME .
 *.mta61-21.muc.bh-mail.com CNAME .
 mta61-220.muc.bh-mail.com CNAME .
 *.mta61-220.muc.bh-mail.com CNAME .
+mta61-221.muc.bh-mail.com CNAME .
+*.mta61-221.muc.bh-mail.com CNAME .
 mta61-222.muc.bh-mail.com CNAME .
 *.mta61-222.muc.bh-mail.com CNAME .
 mta61-223.muc.bh-mail.com CNAME .
@@ -11216,8 +11260,6 @@ mta61-226.muc.bh-mail.com CNAME .
 *.mta61-226.muc.bh-mail.com CNAME .
 mta61-227.muc.bh-mail.com CNAME .
 *.mta61-227.muc.bh-mail.com CNAME .
-mta61-228.muc.bh-mail.com CNAME .
-*.mta61-228.muc.bh-mail.com CNAME .
 mta61-229.muc.bh-mail.com CNAME .
 *.mta61-229.muc.bh-mail.com CNAME .
 mta61-22.muc.bh-mail.com CNAME .
@@ -11284,8 +11326,6 @@ mta61-27.muc.bh-mail.com CNAME .
 *.mta61-27.muc.bh-mail.com CNAME .
 mta61-28.muc.bh-mail.com CNAME .
 *.mta61-28.muc.bh-mail.com CNAME .
-mta61-29.muc.bh-mail.com CNAME .
-*.mta61-29.muc.bh-mail.com CNAME .
 mta61-2.muc.bh-mail.com CNAME .
 *.mta61-2.muc.bh-mail.com CNAME .
 mta61-30.muc.bh-mail.com CNAME .
@@ -11326,6 +11366,8 @@ mta61-46.muc.bh-mail.com CNAME .
 *.mta61-46.muc.bh-mail.com CNAME .
 mta61-47.muc.bh-mail.com CNAME .
 *.mta61-47.muc.bh-mail.com CNAME .
+mta61-48.muc.bh-mail.com CNAME .
+*.mta61-48.muc.bh-mail.com CNAME .
 mta61-49.muc.bh-mail.com CNAME .
 *.mta61-49.muc.bh-mail.com CNAME .
 mta61-4.muc.bh-mail.com CNAME .
@@ -11340,8 +11382,6 @@ mta61-53.muc.bh-mail.com CNAME .
 *.mta61-53.muc.bh-mail.com CNAME .
 mta61-54.muc.bh-mail.com CNAME .
 *.mta61-54.muc.bh-mail.com CNAME .
-mta61-55.muc.bh-mail.com CNAME .
-*.mta61-55.muc.bh-mail.com CNAME .
 mta61-56.muc.bh-mail.com CNAME .
 *.mta61-56.muc.bh-mail.com CNAME .
 mta61-57.muc.bh-mail.com CNAME .
@@ -11350,8 +11390,6 @@ mta61-58.muc.bh-mail.com CNAME .
 *.mta61-58.muc.bh-mail.com CNAME .
 mta61-59.muc.bh-mail.com CNAME .
 *.mta61-59.muc.bh-mail.com CNAME .
-mta61-5.muc.bh-mail.com CNAME .
-*.mta61-5.muc.bh-mail.com CNAME .
 mta61-60.muc.bh-mail.com CNAME .
 *.mta61-60.muc.bh-mail.com CNAME .
 mta61-61.muc.bh-mail.com CNAME .
@@ -11426,6 +11464,8 @@ mta61-92.muc.bh-mail.com CNAME .
 *.mta61-92.muc.bh-mail.com CNAME .
 mta61-93.muc.bh-mail.com CNAME .
 *.mta61-93.muc.bh-mail.com CNAME .
+mta61-94.muc.bh-mail.com CNAME .
+*.mta61-94.muc.bh-mail.com CNAME .
 mta61-95.muc.bh-mail.com CNAME .
 *.mta61-95.muc.bh-mail.com CNAME .
 mta61-96.muc.bh-mail.com CNAME .
@@ -11460,8 +11500,6 @@ mta62-109.muc.bh-mail.com CNAME .
 *.mta62-109.muc.bh-mail.com CNAME .
 mta62-10.muc.bh-mail.com CNAME .
 *.mta62-10.muc.bh-mail.com CNAME .
-mta62-110.muc.bh-mail.com CNAME .
-*.mta62-110.muc.bh-mail.com CNAME .
 mta62-111.muc.bh-mail.com CNAME .
 *.mta62-111.muc.bh-mail.com CNAME .
 mta62-112.muc.bh-mail.com CNAME .
@@ -11516,8 +11554,6 @@ mta62-134.muc.bh-mail.com CNAME .
 *.mta62-134.muc.bh-mail.com CNAME .
 mta62-135.muc.bh-mail.com CNAME .
 *.mta62-135.muc.bh-mail.com CNAME .
-mta62-136.muc.bh-mail.com CNAME .
-*.mta62-136.muc.bh-mail.com CNAME .
 mta62-137.muc.bh-mail.com CNAME .
 *.mta62-137.muc.bh-mail.com CNAME .
 mta62-138.muc.bh-mail.com CNAME .
@@ -11628,6 +11664,8 @@ mta62-185.muc.bh-mail.com CNAME .
 *.mta62-185.muc.bh-mail.com CNAME .
 mta62-186.muc.bh-mail.com CNAME .
 *.mta62-186.muc.bh-mail.com CNAME .
+mta62-187.muc.bh-mail.com CNAME .
+*.mta62-187.muc.bh-mail.com CNAME .
 mta62-188.muc.bh-mail.com CNAME .
 *.mta62-188.muc.bh-mail.com CNAME .
 mta62-189.muc.bh-mail.com CNAME .
@@ -11996,8 +12034,6 @@ mta63-122.muc.bh-mail.com CNAME .
 *.mta63-122.muc.bh-mail.com CNAME .
 mta63-123.muc.bh-mail.com CNAME .
 *.mta63-123.muc.bh-mail.com CNAME .
-mta63-124.muc.bh-mail.com CNAME .
-*.mta63-124.muc.bh-mail.com CNAME .
 mta63-125.muc.bh-mail.com CNAME .
 *.mta63-125.muc.bh-mail.com CNAME .
 mta63-126.muc.bh-mail.com CNAME .
@@ -12194,6 +12230,8 @@ mta63-211.muc.bh-mail.com CNAME .
 *.mta63-211.muc.bh-mail.com CNAME .
 mta63-212.muc.bh-mail.com CNAME .
 *.mta63-212.muc.bh-mail.com CNAME .
+mta63-213.muc.bh-mail.com CNAME .
+*.mta63-213.muc.bh-mail.com CNAME .
 mta63-214.muc.bh-mail.com CNAME .
 *.mta63-214.muc.bh-mail.com CNAME .
 mta63-215.muc.bh-mail.com CNAME .
@@ -12342,8 +12380,6 @@ mta63-4.muc.bh-mail.com CNAME .
 *.mta63-4.muc.bh-mail.com CNAME .
 mta63-50.muc.bh-mail.com CNAME .
 *.mta63-50.muc.bh-mail.com CNAME .
-mta63-51.muc.bh-mail.com CNAME .
-*.mta63-51.muc.bh-mail.com CNAME .
 mta63-52.muc.bh-mail.com CNAME .
 *.mta63-52.muc.bh-mail.com CNAME .
 mta63-53.muc.bh-mail.com CNAME .
@@ -12552,8 +12588,6 @@ mta64-145.muc.bh-mail.com CNAME .
 *.mta64-145.muc.bh-mail.com CNAME .
 mta64-146.muc.bh-mail.com CNAME .
 *.mta64-146.muc.bh-mail.com CNAME .
-mta64-147.muc.bh-mail.com CNAME .
-*.mta64-147.muc.bh-mail.com CNAME .
 mta64-148.muc.bh-mail.com CNAME .
 *.mta64-148.muc.bh-mail.com CNAME .
 mta64-149.muc.bh-mail.com CNAME .
@@ -12700,8 +12734,6 @@ mta64-211.muc.bh-mail.com CNAME .
 *.mta64-211.muc.bh-mail.com CNAME .
 mta64-212.muc.bh-mail.com CNAME .
 *.mta64-212.muc.bh-mail.com CNAME .
-mta64-213.muc.bh-mail.com CNAME .
-*.mta64-213.muc.bh-mail.com CNAME .
 mta64-214.muc.bh-mail.com CNAME .
 *.mta64-214.muc.bh-mail.com CNAME .
 mta64-215.muc.bh-mail.com CNAME .
@@ -12718,8 +12750,6 @@ mta64-21.muc.bh-mail.com CNAME .
 *.mta64-21.muc.bh-mail.com CNAME .
 mta64-220.muc.bh-mail.com CNAME .
 *.mta64-220.muc.bh-mail.com CNAME .
-mta64-221.muc.bh-mail.com CNAME .
-*.mta64-221.muc.bh-mail.com CNAME .
 mta64-222.muc.bh-mail.com CNAME .
 *.mta64-222.muc.bh-mail.com CNAME .
 mta64-223.muc.bh-mail.com CNAME .
@@ -12888,6 +12918,8 @@ mta64-67.muc.bh-mail.com CNAME .
 *.mta64-67.muc.bh-mail.com CNAME .
 mta64-68.muc.bh-mail.com CNAME .
 *.mta64-68.muc.bh-mail.com CNAME .
+mta64-69.muc.bh-mail.com CNAME .
+*.mta64-69.muc.bh-mail.com CNAME .
 mta64-6.muc.bh-mail.com CNAME .
 *.mta64-6.muc.bh-mail.com CNAME .
 mta64-70.muc.bh-mail.com CNAME .
@@ -12986,8 +13018,8 @@ mta65-112.muc.bh-mail.com CNAME .
 *.mta65-112.muc.bh-mail.com CNAME .
 mta65-113.muc.bh-mail.com CNAME .
 *.mta65-113.muc.bh-mail.com CNAME .
-mta65-115.muc.bh-mail.com CNAME .
-*.mta65-115.muc.bh-mail.com CNAME .
+mta65-114.muc.bh-mail.com CNAME .
+*.mta65-114.muc.bh-mail.com CNAME .
 mta65-116.muc.bh-mail.com CNAME .
 *.mta65-116.muc.bh-mail.com CNAME .
 mta65-117.muc.bh-mail.com CNAME .
@@ -13062,6 +13094,8 @@ mta65-148.muc.bh-mail.com CNAME .
 *.mta65-148.muc.bh-mail.com CNAME .
 mta65-149.muc.bh-mail.com CNAME .
 *.mta65-149.muc.bh-mail.com CNAME .
+mta65-14.muc.bh-mail.com CNAME .
+*.mta65-14.muc.bh-mail.com CNAME .
 mta65-150.muc.bh-mail.com CNAME .
 *.mta65-150.muc.bh-mail.com CNAME .
 mta65-151.muc.bh-mail.com CNAME .
@@ -13210,8 +13244,6 @@ mta65-215.muc.bh-mail.com CNAME .
 *.mta65-215.muc.bh-mail.com CNAME .
 mta65-216.muc.bh-mail.com CNAME .
 *.mta65-216.muc.bh-mail.com CNAME .
-mta65-217.muc.bh-mail.com CNAME .
-*.mta65-217.muc.bh-mail.com CNAME .
 mta65-218.muc.bh-mail.com CNAME .
 *.mta65-218.muc.bh-mail.com CNAME .
 mta65-219.muc.bh-mail.com CNAME .
@@ -13366,6 +13398,8 @@ mta65-56.muc.bh-mail.com CNAME .
 *.mta65-56.muc.bh-mail.com CNAME .
 mta65-57.muc.bh-mail.com CNAME .
 *.mta65-57.muc.bh-mail.com CNAME .
+mta65-58.muc.bh-mail.com CNAME .
+*.mta65-58.muc.bh-mail.com CNAME .
 mta65-59.muc.bh-mail.com CNAME .
 *.mta65-59.muc.bh-mail.com CNAME .
 mta65-5.muc.bh-mail.com CNAME .
@@ -13380,8 +13414,6 @@ mta65-63.muc.bh-mail.com CNAME .
 *.mta65-63.muc.bh-mail.com CNAME .
 mta65-64.muc.bh-mail.com CNAME .
 *.mta65-64.muc.bh-mail.com CNAME .
-mta65-65.muc.bh-mail.com CNAME .
-*.mta65-65.muc.bh-mail.com CNAME .
 mta65-66.muc.bh-mail.com CNAME .
 *.mta65-66.muc.bh-mail.com CNAME .
 mta65-67.muc.bh-mail.com CNAME .
@@ -13400,6 +13432,8 @@ mta65-72.muc.bh-mail.com CNAME .
 *.mta65-72.muc.bh-mail.com CNAME .
 mta65-73.muc.bh-mail.com CNAME .
 *.mta65-73.muc.bh-mail.com CNAME .
+mta65-74.muc.bh-mail.com CNAME .
+*.mta65-74.muc.bh-mail.com CNAME .
 mta65-75.muc.bh-mail.com CNAME .
 *.mta65-75.muc.bh-mail.com CNAME .
 mta65-76.muc.bh-mail.com CNAME .
@@ -13552,6 +13586,8 @@ mta66-142.muc.bh-mail.com CNAME .
 *.mta66-142.muc.bh-mail.com CNAME .
 mta66-143.muc.bh-mail.com CNAME .
 *.mta66-143.muc.bh-mail.com CNAME .
+mta66-144.muc.bh-mail.com CNAME .
+*.mta66-144.muc.bh-mail.com CNAME .
 mta66-145.muc.bh-mail.com CNAME .
 *.mta66-145.muc.bh-mail.com CNAME .
 mta66-146.muc.bh-mail.com CNAME .
@@ -13738,8 +13774,6 @@ mta66-227.muc.bh-mail.com CNAME .
 *.mta66-227.muc.bh-mail.com CNAME .
 mta66-228.muc.bh-mail.com CNAME .
 *.mta66-228.muc.bh-mail.com CNAME .
-mta66-229.muc.bh-mail.com CNAME .
-*.mta66-229.muc.bh-mail.com CNAME .
 mta66-22.muc.bh-mail.com CNAME .
 *.mta66-22.muc.bh-mail.com CNAME .
 mta66-230.muc.bh-mail.com CNAME .
@@ -13846,6 +13880,8 @@ mta66-46.muc.bh-mail.com CNAME .
 *.mta66-46.muc.bh-mail.com CNAME .
 mta66-47.muc.bh-mail.com CNAME .
 *.mta66-47.muc.bh-mail.com CNAME .
+mta66-48.muc.bh-mail.com CNAME .
+*.mta66-48.muc.bh-mail.com CNAME .
 mta66-49.muc.bh-mail.com CNAME .
 *.mta66-49.muc.bh-mail.com CNAME .
 mta66-4.muc.bh-mail.com CNAME .
@@ -13920,8 +13956,6 @@ mta66-80.muc.bh-mail.com CNAME .
 *.mta66-80.muc.bh-mail.com CNAME .
 mta66-81.muc.bh-mail.com CNAME .
 *.mta66-81.muc.bh-mail.com CNAME .
-mta66-82.muc.bh-mail.com CNAME .
-*.mta66-82.muc.bh-mail.com CNAME .
 mta66-83.muc.bh-mail.com CNAME .
 *.mta66-83.muc.bh-mail.com CNAME .
 mta66-84.muc.bh-mail.com CNAME .
@@ -14244,6 +14278,8 @@ mta67-227.muc.bh-mail.com CNAME .
 *.mta67-227.muc.bh-mail.com CNAME .
 mta67-228.muc.bh-mail.com CNAME .
 *.mta67-228.muc.bh-mail.com CNAME .
+mta67-229.muc.bh-mail.com CNAME .
+*.mta67-229.muc.bh-mail.com CNAME .
 mta67-22.muc.bh-mail.com CNAME .
 *.mta67-22.muc.bh-mail.com CNAME .
 mta67-230.muc.bh-mail.com CNAME .
@@ -14254,8 +14290,6 @@ mta67-232.muc.bh-mail.com CNAME .
 *.mta67-232.muc.bh-mail.com CNAME .
 mta67-233.muc.bh-mail.com CNAME .
 *.mta67-233.muc.bh-mail.com CNAME .
-mta67-234.muc.bh-mail.com CNAME .
-*.mta67-234.muc.bh-mail.com CNAME .
 mta67-235.muc.bh-mail.com CNAME .
 *.mta67-235.muc.bh-mail.com CNAME .
 mta67-236.muc.bh-mail.com CNAME .
@@ -14272,6 +14306,8 @@ mta67-240.muc.bh-mail.com CNAME .
 *.mta67-240.muc.bh-mail.com CNAME .
 mta67-241.muc.bh-mail.com CNAME .
 *.mta67-241.muc.bh-mail.com CNAME .
+mta67-242.muc.bh-mail.com CNAME .
+*.mta67-242.muc.bh-mail.com CNAME .
 mta67-243.muc.bh-mail.com CNAME .
 *.mta67-243.muc.bh-mail.com CNAME .
 mta67-244.muc.bh-mail.com CNAME .
@@ -14284,6 +14320,8 @@ mta67-247.muc.bh-mail.com CNAME .
 *.mta67-247.muc.bh-mail.com CNAME .
 mta67-248.muc.bh-mail.com CNAME .
 *.mta67-248.muc.bh-mail.com CNAME .
+mta67-249.muc.bh-mail.com CNAME .
+*.mta67-249.muc.bh-mail.com CNAME .
 mta67-24.muc.bh-mail.com CNAME .
 *.mta67-24.muc.bh-mail.com CNAME .
 mta67-250.muc.bh-mail.com CNAME .
@@ -14300,6 +14338,8 @@ mta67-25.muc.bh-mail.com CNAME .
 *.mta67-25.muc.bh-mail.com CNAME .
 mta67-26.muc.bh-mail.com CNAME .
 *.mta67-26.muc.bh-mail.com CNAME .
+mta67-27.muc.bh-mail.com CNAME .
+*.mta67-27.muc.bh-mail.com CNAME .
 mta67-28.muc.bh-mail.com CNAME .
 *.mta67-28.muc.bh-mail.com CNAME .
 mta67-29.muc.bh-mail.com CNAME .
@@ -14432,8 +14472,6 @@ mta67-86.muc.bh-mail.com CNAME .
 *.mta67-86.muc.bh-mail.com CNAME .
 mta67-87.muc.bh-mail.com CNAME .
 *.mta67-87.muc.bh-mail.com CNAME .
-mta67-88.muc.bh-mail.com CNAME .
-*.mta67-88.muc.bh-mail.com CNAME .
 mta67-89.muc.bh-mail.com CNAME .
 *.mta67-89.muc.bh-mail.com CNAME .
 mta67-8.muc.bh-mail.com CNAME .
@@ -14468,8 +14506,6 @@ mtcs.nhk.or.jp CNAME .
 *.mtcs.nhk.or.jp CNAME .
 mtrustcompany.tt.omtrdc.net CNAME .
 *.mtrustcompany.tt.omtrdc.net CNAME .
-mtv0.hb-api.omtrdc.net CNAME .
-*.mtv0.hb-api.omtrdc.net CNAME .
 mtv.hb.omtrdc.net CNAME .
 *.mtv.hb.omtrdc.net CNAME .
 mtvnetworks.tt.omtrdc.net CNAME .
@@ -14566,6 +14602,8 @@ mx107-de.aosau.net CNAME .
 *.mx107-de.aosau.net CNAME .
 mx108-de.aosau.net CNAME .
 *.mx108-de.aosau.net CNAME .
+mx109-de.aosau.net CNAME .
+*.mx109-de.aosau.net CNAME .
 mx10.aosau.net CNAME .
 *.mx10.aosau.net CNAME .
 mx10.aosdelivery.com CNAME .
@@ -14574,8 +14612,6 @@ mx10-de.aosau.net CNAME .
 *.mx10-de.aosau.net CNAME .
 mx110-de.aosau.net CNAME .
 *.mx110-de.aosau.net CNAME .
-mx111-de.aosau.net CNAME .
-*.mx111-de.aosau.net CNAME .
 mx112-de.aosau.net CNAME .
 *.mx112-de.aosau.net CNAME .
 mx113-de.aosau.net CNAME .
@@ -14594,6 +14630,8 @@ mx119-de.aosau.net CNAME .
 *.mx119-de.aosau.net CNAME .
 mx11.aosau.net CNAME .
 *.mx11.aosau.net CNAME .
+mx11.aosdelivery.com CNAME .
+*.mx11.aosdelivery.com CNAME .
 mx11-de.aosau.net CNAME .
 *.mx11-de.aosau.net CNAME .
 mx120-de.aosau.net CNAME .
@@ -14616,8 +14654,6 @@ mx128-de.aosau.net CNAME .
 *.mx128-de.aosau.net CNAME .
 mx129-de.aosau.net CNAME .
 *.mx129-de.aosau.net CNAME .
-mx12.aosau.net CNAME .
-*.mx12.aosau.net CNAME .
 mx12.aosdelivery.com CNAME .
 *.mx12.aosdelivery.com CNAME .
 mx12-de.aosau.net CNAME .
@@ -14706,6 +14742,8 @@ mx155-de.aosau.net CNAME .
 *.mx155-de.aosau.net CNAME .
 mx156.aoscmt.com CNAME .
 *.mx156.aoscmt.com CNAME .
+mx156-de.aosau.net CNAME .
+*.mx156-de.aosau.net CNAME .
 mx157.aoscmt.com CNAME .
 *.mx157.aoscmt.com CNAME .
 mx157-de.aosau.net CNAME .
@@ -14716,6 +14754,8 @@ mx158-de.aosau.net CNAME .
 *.mx158-de.aosau.net CNAME .
 mx159.aoscmt.com CNAME .
 *.mx159.aoscmt.com CNAME .
+mx159-de.aosau.net CNAME .
+*.mx159-de.aosau.net CNAME .
 mx15.aosau.net CNAME .
 *.mx15.aosau.net CNAME .
 mx15-de.aosau.net CNAME .
@@ -14798,8 +14838,8 @@ mx17.aosau.net CNAME .
 *.mx17.aosau.net CNAME .
 mx17-de.aosau.net CNAME .
 *.mx17-de.aosau.net CNAME .
-mx181-de.aosau.net CNAME .
-*.mx181-de.aosau.net CNAME .
+mx180-de.aosau.net CNAME .
+*.mx180-de.aosau.net CNAME .
 mx182-de.aosau.net CNAME .
 *.mx182-de.aosau.net CNAME .
 mx183-de.aosau.net CNAME .
@@ -14830,8 +14870,6 @@ mx193-de.aosau.net CNAME .
 *.mx193-de.aosau.net CNAME .
 mx194-de.aosau.net CNAME .
 *.mx194-de.aosau.net CNAME .
-mx195-de.aosau.net CNAME .
-*.mx195-de.aosau.net CNAME .
 mx196-de.aosau.net CNAME .
 *.mx196-de.aosau.net CNAME .
 mx197-de.aosau.net CNAME .
@@ -14858,6 +14896,8 @@ mx1.eulerian.eu CNAME .
 *.mx1.eulerian.eu CNAME .
 mx1.eulerian.fr CNAME .
 *.mx1.eulerian.fr CNAME .
+mx1.eulerian.net CNAME .
+*.mx1.eulerian.net CNAME .
 mx200-de.aosau.net CNAME .
 *.mx200-de.aosau.net CNAME .
 mx201-de.aosau.net CNAME .
@@ -14900,14 +14940,14 @@ mx217-de.aosau.net CNAME .
 *.mx217-de.aosau.net CNAME .
 mx218-de.aosau.net CNAME .
 *.mx218-de.aosau.net CNAME .
+mx219-de.aosau.net CNAME .
+*.mx219-de.aosau.net CNAME .
 mx21.aosau.net CNAME .
 *.mx21.aosau.net CNAME .
 mx21-de.aosau.net CNAME .
 *.mx21-de.aosau.net CNAME .
 mx220-de.aosau.net CNAME .
 *.mx220-de.aosau.net CNAME .
-mx221-de.aosau.net CNAME .
-*.mx221-de.aosau.net CNAME .
 mx222-de.aosau.net CNAME .
 *.mx222-de.aosau.net CNAME .
 mx223-de.aosau.net CNAME .
@@ -14974,6 +15014,8 @@ mx248-de.aosau.net CNAME .
 *.mx248-de.aosau.net CNAME .
 mx249-de.aosau.net CNAME .
 *.mx249-de.aosau.net CNAME .
+mx24.aosau.net CNAME .
+*.mx24.aosau.net CNAME .
 mx24-de.aosau.net CNAME .
 *.mx24-de.aosau.net CNAME .
 mx250-de.aosau.net CNAME .
@@ -15068,14 +15110,14 @@ mx50-de.aosau.net CNAME .
 *.mx50-de.aosau.net CNAME .
 mx51-de.aosau.net CNAME .
 *.mx51-de.aosau.net CNAME .
-mx52-de.aosau.net CNAME .
-*.mx52-de.aosau.net CNAME .
 mx53-de.aosau.net CNAME .
 *.mx53-de.aosau.net CNAME .
 mx54-de.aosau.net CNAME .
 *.mx54-de.aosau.net CNAME .
 mx55-de.aosau.net CNAME .
 *.mx55-de.aosau.net CNAME .
+mx56-de.aosau.net CNAME .
+*.mx56-de.aosau.net CNAME .
 mx57-de.aosau.net CNAME .
 *.mx57-de.aosau.net CNAME .
 mx58-de.aosau.net CNAME .
@@ -15138,8 +15180,6 @@ mx79-de.aosau.net CNAME .
 *.mx79-de.aosau.net CNAME .
 mx7.aosau.net CNAME .
 *.mx7.aosau.net CNAME .
-mx7.aosdelivery.com CNAME .
-*.mx7.aosdelivery.com CNAME .
 mx7-de.aosau.net CNAME .
 *.mx7-de.aosau.net CNAME .
 mx80-de.aosau.net CNAME .
@@ -15242,8 +15282,6 @@ ncmec.tt.omtrdc.net CNAME .
 *.ncmec.tt.omtrdc.net CNAME .
 ncsecu.tt.omtrdc.net CNAME .
 *.ncsecu.tt.omtrdc.net CNAME .
-ncx2.voyage-prive.it CNAME .
-*.ncx2.voyage-prive.it CNAME .
 nczils.pristineauction.com CNAME .
 *.nczils.pristineauction.com CNAME .
 nd134.dieti-natura.es CNAME .
@@ -15254,8 +15292,6 @@ necorp.eulerian.net CNAME .
 *.necorp.eulerian.net CNAME .
 net1.gosportmontagne.com CNAME .
 *.net1.gosportmontagne.com CNAME .
-netaddiction01.webtrekk.net CNAME .
-*.netaddiction01.webtrekk.net CNAME .
 net.brillen.de CNAME .
 *.net.brillen.de CNAME .
 netc.sfr.fr CNAME .
@@ -15270,8 +15306,6 @@ news.bradken.com CNAME .
 *.news.bradken.com CNAME .
 news.bridgetowermedia.com CNAME .
 *.news.bridgetowermedia.com CNAME .
-news.chiefexecutive.net CNAME .
-*.news.chiefexecutive.net CNAME .
 newscorpau.hb.omtrdc.net CNAME .
 *.newscorpau.hb.omtrdc.net CNAME .
 news.eataly.net CNAME .
@@ -15398,8 +15432,6 @@ ns04.eulerian.com CNAME .
 *.ns04.eulerian.com CNAME .
 ns04.eulerian.eu CNAME .
 *.ns04.eulerian.eu CNAME .
-ns04.eulerian.fr CNAME .
-*.ns04.eulerian.fr CNAME .
 ns04.eulerian.net CNAME .
 *.ns04.eulerian.net CNAME .
 ns0.eulerian.com CNAME .
@@ -15414,6 +15446,8 @@ ns13.criteo.com CNAME .
 *.ns13.criteo.com CNAME .
 ns17.criteo.com CNAME .
 *.ns17.criteo.com CNAME .
+ns1.cainus.teradatadmc.com CNAME .
+*.ns1.cainus.teradatadmc.com CNAME .
 ns1.criteo.com CNAME .
 *.ns1.criteo.com CNAME .
 ns1.eulerian.com CNAME .
@@ -15464,6 +15498,8 @@ ns4.eulerian.eu CNAME .
 *.ns4.eulerian.eu CNAME .
 ns4.eulerian.fr CNAME .
 *.ns4.eulerian.fr CNAME .
+ns4.eulerian.net CNAME .
+*.ns4.eulerian.net CNAME .
 ns6.criteo.com CNAME .
 *.ns6.criteo.com CNAME .
 ns8.criteo.com CNAME .
@@ -15532,8 +15568,8 @@ ob11.aoscufe.com CNAME .
 *.ob11.aoscufe.com CNAME .
 ob120.aoscufe.com CNAME .
 *.ob120.aoscufe.com CNAME .
-ob121.aoscufe.com CNAME .
-*.ob121.aoscufe.com CNAME .
+ob122.aoscufe.com CNAME .
+*.ob122.aoscufe.com CNAME .
 ob123.aoscufe.com CNAME .
 *.ob123.aoscufe.com CNAME .
 ob124.aoscufe.com CNAME .
@@ -15580,6 +15616,8 @@ ob142.aoscufe.com CNAME .
 *.ob142.aoscufe.com CNAME .
 ob143.aoscufe.com CNAME .
 *.ob143.aoscufe.com CNAME .
+ob144.aoscufe.com CNAME .
+*.ob144.aoscufe.com CNAME .
 ob145.aoscufe.com CNAME .
 *.ob145.aoscufe.com CNAME .
 ob146.aoscufe.com CNAME .
@@ -15610,8 +15648,6 @@ ob157.aoscufe.com CNAME .
 *.ob157.aoscufe.com CNAME .
 ob158.aoscufe.com CNAME .
 *.ob158.aoscufe.com CNAME .
-ob159.aoscufe.com CNAME .
-*.ob159.aoscufe.com CNAME .
 ob15.aoscufe.com CNAME .
 *.ob15.aoscufe.com CNAME .
 ob160.aoscufe.com CNAME .
@@ -15628,10 +15664,6 @@ ob165.aoscufe.com CNAME .
 *.ob165.aoscufe.com CNAME .
 ob166.aoscufe.com CNAME .
 *.ob166.aoscufe.com CNAME .
-ob167.aoscufe.com CNAME .
-*.ob167.aoscufe.com CNAME .
-ob168.aoscufe.com CNAME .
-*.ob168.aoscufe.com CNAME .
 ob169.aoscufe.com CNAME .
 *.ob169.aoscufe.com CNAME .
 ob16.aoscufe.com CNAME .
@@ -15660,8 +15692,6 @@ ob180.aoscufe.com CNAME .
 *.ob180.aoscufe.com CNAME .
 ob181.aoscufe.com CNAME .
 *.ob181.aoscufe.com CNAME .
-ob182.aoscufe.com CNAME .
-*.ob182.aoscufe.com CNAME .
 ob183.aoscufe.com CNAME .
 *.ob183.aoscufe.com CNAME .
 ob184.aoscufe.com CNAME .
@@ -15670,8 +15700,6 @@ ob185.aoscufe.com CNAME .
 *.ob185.aoscufe.com CNAME .
 ob186.aoscufe.com CNAME .
 *.ob186.aoscufe.com CNAME .
-ob187.aoscufe.com CNAME .
-*.ob187.aoscufe.com CNAME .
 ob188.aoscufe.com CNAME .
 *.ob188.aoscufe.com CNAME .
 ob189.aoscufe.com CNAME .
@@ -15680,10 +15708,10 @@ ob18.aoscufe.com CNAME .
 *.ob18.aoscufe.com CNAME .
 ob190.aoscufe.com CNAME .
 *.ob190.aoscufe.com CNAME .
+ob191.aoscufe.com CNAME .
+*.ob191.aoscufe.com CNAME .
 ob192.aoscufe.com CNAME .
 *.ob192.aoscufe.com CNAME .
-ob193.aoscufe.com CNAME .
-*.ob193.aoscufe.com CNAME .
 ob194.aoscufe.com CNAME .
 *.ob194.aoscufe.com CNAME .
 ob195.aoscufe.com CNAME .
@@ -15732,10 +15760,14 @@ ob213.aoscufe.com CNAME .
 *.ob213.aoscufe.com CNAME .
 ob214.aoscufe.com CNAME .
 *.ob214.aoscufe.com CNAME .
+ob215.aoscufe.com CNAME .
+*.ob215.aoscufe.com CNAME .
 ob216.aoscufe.com CNAME .
 *.ob216.aoscufe.com CNAME .
 ob217.aoscufe.com CNAME .
 *.ob217.aoscufe.com CNAME .
+ob218.aoscufe.com CNAME .
+*.ob218.aoscufe.com CNAME .
 ob219.aoscufe.com CNAME .
 *.ob219.aoscufe.com CNAME .
 ob21.aoscufe.com CNAME .
@@ -15756,8 +15788,6 @@ ob226.aoscufe.com CNAME .
 *.ob226.aoscufe.com CNAME .
 ob227.aoscufe.com CNAME .
 *.ob227.aoscufe.com CNAME .
-ob228.aoscufe.com CNAME .
-*.ob228.aoscufe.com CNAME .
 ob229.aoscufe.com CNAME .
 *.ob229.aoscufe.com CNAME .
 ob22.aoscufe.com CNAME .
@@ -15766,8 +15796,6 @@ ob230.aoscufe.com CNAME .
 *.ob230.aoscufe.com CNAME .
 ob231.aoscufe.com CNAME .
 *.ob231.aoscufe.com CNAME .
-ob232.aoscufe.com CNAME .
-*.ob232.aoscufe.com CNAME .
 ob233.aoscufe.com CNAME .
 *.ob233.aoscufe.com CNAME .
 ob234.aoscufe.com CNAME .
@@ -15804,8 +15832,6 @@ ob26.aoscufe.com CNAME .
 *.ob26.aoscufe.com CNAME .
 ob27.aoscufe.com CNAME .
 *.ob27.aoscufe.com CNAME .
-ob28.aoscufe.com CNAME .
-*.ob28.aoscufe.com CNAME .
 ob29.aoscufe.com CNAME .
 *.ob29.aoscufe.com CNAME .
 ob2.aoscufe.com CNAME .
@@ -15834,10 +15860,10 @@ ob3.aoscufe.com CNAME .
 *.ob3.aoscufe.com CNAME .
 ob40.aoscufe.com CNAME .
 *.ob40.aoscufe.com CNAME .
+ob41.aoscufe.com CNAME .
+*.ob41.aoscufe.com CNAME .
 ob42.aoscufe.com CNAME .
 *.ob42.aoscufe.com CNAME .
-ob43.aoscufe.com CNAME .
-*.ob43.aoscufe.com CNAME .
 ob44.aoscufe.com CNAME .
 *.ob44.aoscufe.com CNAME .
 ob45.aoscufe.com CNAME .
@@ -15878,6 +15904,8 @@ ob60.aoscufe.com CNAME .
 *.ob60.aoscufe.com CNAME .
 ob61.aoscufe.com CNAME .
 *.ob61.aoscufe.com CNAME .
+ob62.aoscufe.com CNAME .
+*.ob62.aoscufe.com CNAME .
 ob63.aoscufe.com CNAME .
 *.ob63.aoscufe.com CNAME .
 ob64.aoscufe.com CNAME .
@@ -15916,20 +15944,26 @@ ob79.aoscufe.com CNAME .
 *.ob79.aoscufe.com CNAME .
 ob7.aoscufe.com CNAME .
 *.ob7.aoscufe.com CNAME .
-ob80.aoscufe.com CNAME .
-*.ob80.aoscufe.com CNAME .
 ob81.aoscufe.com CNAME .
 *.ob81.aoscufe.com CNAME .
 ob82.aoscufe.com CNAME .
 *.ob82.aoscufe.com CNAME .
+ob83.aoscufe.com CNAME .
+*.ob83.aoscufe.com CNAME .
 ob84.aoscufe.com CNAME .
 *.ob84.aoscufe.com CNAME .
 ob85.aoscufe.com CNAME .
 *.ob85.aoscufe.com CNAME .
 ob86.aoscufe.com CNAME .
 *.ob86.aoscufe.com CNAME .
+ob87.aoscufe.com CNAME .
+*.ob87.aoscufe.com CNAME .
 ob88.aoscufe.com CNAME .
 *.ob88.aoscufe.com CNAME .
+ob89.aoscufe.com CNAME .
+*.ob89.aoscufe.com CNAME .
+ob8.aoscufe.com CNAME .
+*.ob8.aoscufe.com CNAME .
 ob90.aoscufe.com CNAME .
 *.ob90.aoscufe.com CNAME .
 ob91.aoscufe.com CNAME .
@@ -15944,16 +15978,18 @@ ob95.aoscufe.com CNAME .
 *.ob95.aoscufe.com CNAME .
 ob96.aoscufe.com CNAME .
 *.ob96.aoscufe.com CNAME .
+ob97.aoscufe.com CNAME .
+*.ob97.aoscufe.com CNAME .
 ob98.aoscufe.com CNAME .
 *.ob98.aoscufe.com CNAME .
 ob99.aoscufe.com CNAME .
 *.ob99.aoscufe.com CNAME .
 ob9.aoscufe.com CNAME .
 *.ob9.aoscufe.com CNAME .
-obi-all.webtrekk.net CNAME .
-*.obi-all.webtrekk.net CNAME .
 obi-all.wt-eu02.net CNAME .
 *.obi-all.wt-eu02.net CNAME .
+obi-at01.webtrekk.net CNAME .
+*.obi-at01.webtrekk.net CNAME .
 obi-com01.webtrekk.net CNAME .
 *.obi-com01.webtrekk.net CNAME .
 obi-de01.webtrekk.net CNAME .
@@ -15972,8 +16008,8 @@ obm104.aoscufe.com CNAME .
 *.obm104.aoscufe.com CNAME .
 obm105.aoscufe.com CNAME .
 *.obm105.aoscufe.com CNAME .
-obm106.aoscufe.com CNAME .
-*.obm106.aoscufe.com CNAME .
+obm107.aoscufe.com CNAME .
+*.obm107.aoscufe.com CNAME .
 obm108.aoscufe.com CNAME .
 *.obm108.aoscufe.com CNAME .
 obm109.aoscufe.com CNAME .
@@ -16034,6 +16070,8 @@ obm130.aoscufe.com CNAME .
 *.obm130.aoscufe.com CNAME .
 obm131.aoscufe.com CNAME .
 *.obm131.aoscufe.com CNAME .
+obm132.aoscufe.com CNAME .
+*.obm132.aoscufe.com CNAME .
 obm133.aoscufe.com CNAME .
 *.obm133.aoscufe.com CNAME .
 obm134.aoscufe.com CNAME .
@@ -16042,10 +16080,10 @@ obm135.aoscufe.com CNAME .
 *.obm135.aoscufe.com CNAME .
 obm136.aoscufe.com CNAME .
 *.obm136.aoscufe.com CNAME .
-obm137.aoscufe.com CNAME .
-*.obm137.aoscufe.com CNAME .
 obm138.aoscufe.com CNAME .
 *.obm138.aoscufe.com CNAME .
+obm139.aoscufe.com CNAME .
+*.obm139.aoscufe.com CNAME .
 obm13.aosag.net CNAME .
 *.obm13.aosag.net CNAME .
 obm13.aoscufe.com CNAME .
@@ -16082,8 +16120,6 @@ obm152.aoscufe.com CNAME .
 *.obm152.aoscufe.com CNAME .
 obm153.aoscufe.com CNAME .
 *.obm153.aoscufe.com CNAME .
-obm154.aoscufe.com CNAME .
-*.obm154.aoscufe.com CNAME .
 obm155.aoscufe.com CNAME .
 *.obm155.aoscufe.com CNAME .
 obm156.aoscufe.com CNAME .
@@ -16096,6 +16132,8 @@ obm159.aoscufe.com CNAME .
 *.obm159.aoscufe.com CNAME .
 obm15.aosag.net CNAME .
 *.obm15.aosag.net CNAME .
+obm15.aoscufe.com CNAME .
+*.obm15.aoscufe.com CNAME .
 obm160.aoscufe.com CNAME .
 *.obm160.aoscufe.com CNAME .
 obm161.aoscufe.com CNAME .
@@ -16118,8 +16156,8 @@ obm169.aoscufe.com CNAME .
 *.obm169.aoscufe.com CNAME .
 obm16.aoscufe.com CNAME .
 *.obm16.aoscufe.com CNAME .
-obm170.aoscufe.com CNAME .
-*.obm170.aoscufe.com CNAME .
+obm171.aoscufe.com CNAME .
+*.obm171.aoscufe.com CNAME .
 obm172.aoscufe.com CNAME .
 *.obm172.aoscufe.com CNAME .
 obm173.aoscufe.com CNAME .
@@ -16128,6 +16166,8 @@ obm174.aoscufe.com CNAME .
 *.obm174.aoscufe.com CNAME .
 obm175.aoscufe.com CNAME .
 *.obm175.aoscufe.com CNAME .
+obm176.aoscufe.com CNAME .
+*.obm176.aoscufe.com CNAME .
 obm177.aoscufe.com CNAME .
 *.obm177.aoscufe.com CNAME .
 obm178.aoscufe.com CNAME .
@@ -16166,8 +16206,6 @@ obm191.aoscmt.com CNAME .
 *.obm191.aoscmt.com CNAME .
 obm191.aoscufe.com CNAME .
 *.obm191.aoscufe.com CNAME .
-obm192.aoscmt.com CNAME .
-*.obm192.aoscmt.com CNAME .
 obm192.aoscufe.com CNAME .
 *.obm192.aoscufe.com CNAME .
 obm193.aoscmt.com CNAME .
@@ -16272,8 +16310,6 @@ obm215.aoscufe.com CNAME .
 *.obm215.aoscufe.com CNAME .
 obm216.aoscmt.com CNAME .
 *.obm216.aoscmt.com CNAME .
-obm216.aoscufe.com CNAME .
-*.obm216.aoscufe.com CNAME .
 obm217.aoscmt.com CNAME .
 *.obm217.aoscmt.com CNAME .
 obm217.aoscufe.com CNAME .
@@ -16312,10 +16348,14 @@ obm224.aoscufe.com CNAME .
 *.obm224.aoscufe.com CNAME .
 obm225.aoscmt.com CNAME .
 *.obm225.aoscmt.com CNAME .
+obm225.aoscufe.com CNAME .
+*.obm225.aoscufe.com CNAME .
 obm226.aoscmt.com CNAME .
 *.obm226.aoscmt.com CNAME .
 obm226.aoscufe.com CNAME .
 *.obm226.aoscufe.com CNAME .
+obm227.aoscmt.com CNAME .
+*.obm227.aoscmt.com CNAME .
 obm227.aoscufe.com CNAME .
 *.obm227.aoscufe.com CNAME .
 obm228.aoscmt.com CNAME .
@@ -16354,12 +16394,8 @@ obm239.aoscufe.com CNAME .
 *.obm239.aoscufe.com CNAME .
 obm23.aoscufe.com CNAME .
 *.obm23.aoscufe.com CNAME .
-obm240.aoscufe.com CNAME .
-*.obm240.aoscufe.com CNAME .
 obm241.aoscufe.com CNAME .
 *.obm241.aoscufe.com CNAME .
-obm242.aoscufe.com CNAME .
-*.obm242.aoscufe.com CNAME .
 obm243.aoscufe.com CNAME .
 *.obm243.aoscufe.com CNAME .
 obm244.aoscufe.com CNAME .
@@ -16420,10 +16456,14 @@ obm2.aoscufe.com CNAME .
 *.obm2.aoscufe.com CNAME .
 obm2.bridgetowermedia.press CNAME .
 *.obm2.bridgetowermedia.press CNAME .
+obm30.aoscufe.com CNAME .
+*.obm30.aoscufe.com CNAME .
 obm31.aoscufe.com CNAME .
 *.obm31.aoscufe.com CNAME .
 obm32.aoscufe.com CNAME .
 *.obm32.aoscufe.com CNAME .
+obm33.aoscufe.com CNAME .
+*.obm33.aoscufe.com CNAME .
 obm34.aoscufe.com CNAME .
 *.obm34.aoscufe.com CNAME .
 obm35.aoscufe.com CNAME .
@@ -16484,16 +16524,22 @@ obm54.aoscufe.com CNAME .
 *.obm54.aoscufe.com CNAME .
 obm55.aoscufe.com CNAME .
 *.obm55.aoscufe.com CNAME .
+obm56.aoscufe.com CNAME .
+*.obm56.aoscufe.com CNAME .
 obm57.aoscufe.com CNAME .
 *.obm57.aoscufe.com CNAME .
 obm58.aoscufe.com CNAME .
 *.obm58.aoscufe.com CNAME .
+obm59.aoscufe.com CNAME .
+*.obm59.aoscufe.com CNAME .
 obm5.aosag.net CNAME .
 *.obm5.aosag.net CNAME .
 obm5.aoscufe.com CNAME .
 *.obm5.aoscufe.com CNAME .
 obm60.aoscufe.com CNAME .
 *.obm60.aoscufe.com CNAME .
+obm61.aoscufe.com CNAME .
+*.obm61.aoscufe.com CNAME .
 obm62.aoscufe.com CNAME .
 *.obm62.aoscufe.com CNAME .
 obm63.aoscufe.com CNAME .
@@ -16542,8 +16588,6 @@ obm80.aoscufe.com CNAME .
 *.obm80.aoscufe.com CNAME .
 obm81.aoscufe.com CNAME .
 *.obm81.aoscufe.com CNAME .
-obm82.aoscufe.com CNAME .
-*.obm82.aoscufe.com CNAME .
 obm83.aoscufe.com CNAME .
 *.obm83.aoscufe.com CNAME .
 obm84.aoscufe.com CNAME .
@@ -16572,6 +16616,8 @@ obm93.aoscufe.com CNAME .
 *.obm93.aoscufe.com CNAME .
 obm94.aoscufe.com CNAME .
 *.obm94.aoscufe.com CNAME .
+obm95.aoscufe.com CNAME .
+*.obm95.aoscufe.com CNAME .
 obm96.aoscufe.com CNAME .
 *.obm96.aoscufe.com CNAME .
 obm97.aoscufe.com CNAME .
@@ -16588,12 +16634,16 @@ obm.bridgetowermedia.press CNAME .
 *.obm.bridgetowermedia.press CNAME .
 obm.emails.luxurylink.com CNAME .
 *.obm.emails.luxurylink.com CNAME .
+obmmx0.aoscufe.com CNAME .
+*.obmmx0.aoscufe.com CNAME .
 obmmx100.aoscufe.com CNAME .
 *.obmmx100.aoscufe.com CNAME .
 obmmx101.aoscufe.com CNAME .
 *.obmmx101.aoscufe.com CNAME .
 obmmx102.aoscufe.com CNAME .
 *.obmmx102.aoscufe.com CNAME .
+obmmx103.aoscufe.com CNAME .
+*.obmmx103.aoscufe.com CNAME .
 obmmx104.aoscufe.com CNAME .
 *.obmmx104.aoscufe.com CNAME .
 obmmx105.aoscufe.com CNAME .
@@ -16612,16 +16662,12 @@ obmmx110.aoscufe.com CNAME .
 *.obmmx110.aoscufe.com CNAME .
 obmmx111.aoscufe.com CNAME .
 *.obmmx111.aoscufe.com CNAME .
-obmmx112.aoscufe.com CNAME .
-*.obmmx112.aoscufe.com CNAME .
 obmmx113.aoscufe.com CNAME .
 *.obmmx113.aoscufe.com CNAME .
 obmmx114.aoscufe.com CNAME .
 *.obmmx114.aoscufe.com CNAME .
 obmmx115.aoscufe.com CNAME .
 *.obmmx115.aoscufe.com CNAME .
-obmmx116.aoscufe.com CNAME .
-*.obmmx116.aoscufe.com CNAME .
 obmmx117.aoscufe.com CNAME .
 *.obmmx117.aoscufe.com CNAME .
 obmmx118.aoscufe.com CNAME .
@@ -16630,6 +16676,8 @@ obmmx119.aoscufe.com CNAME .
 *.obmmx119.aoscufe.com CNAME .
 obmmx11.aoscufe.com CNAME .
 *.obmmx11.aoscufe.com CNAME .
+obmmx120.aoscufe.com CNAME .
+*.obmmx120.aoscufe.com CNAME .
 obmmx121.aoscufe.com CNAME .
 *.obmmx121.aoscufe.com CNAME .
 obmmx122.aoscufe.com CNAME .
@@ -16682,14 +16730,12 @@ obmmx143.aoscufe.com CNAME .
 *.obmmx143.aoscufe.com CNAME .
 obmmx144.aoscufe.com CNAME .
 *.obmmx144.aoscufe.com CNAME .
-obmmx145.aoscufe.com CNAME .
-*.obmmx145.aoscufe.com CNAME .
 obmmx146.aoscufe.com CNAME .
 *.obmmx146.aoscufe.com CNAME .
 obmmx147.aoscufe.com CNAME .
 *.obmmx147.aoscufe.com CNAME .
-obmmx148.aoscufe.com CNAME .
-*.obmmx148.aoscufe.com CNAME .
+obmmx149.aoscufe.com CNAME .
+*.obmmx149.aoscufe.com CNAME .
 obmmx14.aoscufe.com CNAME .
 *.obmmx14.aoscufe.com CNAME .
 obmmx150.aoscufe.com CNAME .
@@ -16756,12 +16802,12 @@ obmmx178.aoscufe.com CNAME .
 *.obmmx178.aoscufe.com CNAME .
 obmmx179.aoscufe.com CNAME .
 *.obmmx179.aoscufe.com CNAME .
-obmmx17.aoscufe.com CNAME .
-*.obmmx17.aoscufe.com CNAME .
 obmmx180.aoscufe.com CNAME .
 *.obmmx180.aoscufe.com CNAME .
 obmmx181.aoscufe.com CNAME .
 *.obmmx181.aoscufe.com CNAME .
+obmmx182.aoscufe.com CNAME .
+*.obmmx182.aoscufe.com CNAME .
 obmmx183.aoscufe.com CNAME .
 *.obmmx183.aoscufe.com CNAME .
 obmmx184.aoscufe.com CNAME .
@@ -16814,6 +16860,8 @@ obmmx204.aoscufe.com CNAME .
 *.obmmx204.aoscufe.com CNAME .
 obmmx205.aoscufe.com CNAME .
 *.obmmx205.aoscufe.com CNAME .
+obmmx206.aoscufe.com CNAME .
+*.obmmx206.aoscufe.com CNAME .
 obmmx207.aoscufe.com CNAME .
 *.obmmx207.aoscufe.com CNAME .
 obmmx208.aoscufe.com CNAME .
@@ -16856,8 +16904,6 @@ obmmx224.aoscufe.com CNAME .
 *.obmmx224.aoscufe.com CNAME .
 obmmx225.aoscufe.com CNAME .
 *.obmmx225.aoscufe.com CNAME .
-obmmx226.aoscufe.com CNAME .
-*.obmmx226.aoscufe.com CNAME .
 obmmx227.aoscufe.com CNAME .
 *.obmmx227.aoscufe.com CNAME .
 obmmx228.aoscufe.com CNAME .
@@ -16878,6 +16924,8 @@ obmmx234.aoscufe.com CNAME .
 *.obmmx234.aoscufe.com CNAME .
 obmmx235.aoscufe.com CNAME .
 *.obmmx235.aoscufe.com CNAME .
+obmmx236.aoscufe.com CNAME .
+*.obmmx236.aoscufe.com CNAME .
 obmmx237.aoscufe.com CNAME .
 *.obmmx237.aoscufe.com CNAME .
 obmmx238.aoscufe.com CNAME .
@@ -16890,14 +16938,10 @@ obmmx240.aoscufe.com CNAME .
 *.obmmx240.aoscufe.com CNAME .
 obmmx241.aoscufe.com CNAME .
 *.obmmx241.aoscufe.com CNAME .
-obmmx242.aoscufe.com CNAME .
-*.obmmx242.aoscufe.com CNAME .
 obmmx243.aoscufe.com CNAME .
 *.obmmx243.aoscufe.com CNAME .
 obmmx244.aoscufe.com CNAME .
 *.obmmx244.aoscufe.com CNAME .
-obmmx245.aoscufe.com CNAME .
-*.obmmx245.aoscufe.com CNAME .
 obmmx246.aoscufe.com CNAME .
 *.obmmx246.aoscufe.com CNAME .
 obmmx247.aoscufe.com CNAME .
@@ -16908,6 +16952,8 @@ obmmx249.aoscufe.com CNAME .
 *.obmmx249.aoscufe.com CNAME .
 obmmx24.aoscufe.com CNAME .
 *.obmmx24.aoscufe.com CNAME .
+obmmx250.aoscufe.com CNAME .
+*.obmmx250.aoscufe.com CNAME .
 obmmx251.aoscufe.com CNAME .
 *.obmmx251.aoscufe.com CNAME .
 obmmx252.aoscufe.com CNAME .
@@ -16922,6 +16968,8 @@ obmmx25.aoscufe.com CNAME .
 *.obmmx25.aoscufe.com CNAME .
 obmmx26.aoscufe.com CNAME .
 *.obmmx26.aoscufe.com CNAME .
+obmmx27.aoscufe.com CNAME .
+*.obmmx27.aoscufe.com CNAME .
 obmmx28.aoscufe.com CNAME .
 *.obmmx28.aoscufe.com CNAME .
 obmmx29.aoscufe.com CNAME .
@@ -16934,6 +16982,8 @@ obmmx31.aoscufe.com CNAME .
 *.obmmx31.aoscufe.com CNAME .
 obmmx32.aoscufe.com CNAME .
 *.obmmx32.aoscufe.com CNAME .
+obmmx33.aoscufe.com CNAME .
+*.obmmx33.aoscufe.com CNAME .
 obmmx34.aoscufe.com CNAME .
 *.obmmx34.aoscufe.com CNAME .
 obmmx35.aoscufe.com CNAME .
@@ -16942,8 +16992,6 @@ obmmx36.aoscufe.com CNAME .
 *.obmmx36.aoscufe.com CNAME .
 obmmx37.aoscufe.com CNAME .
 *.obmmx37.aoscufe.com CNAME .
-obmmx38.aoscufe.com CNAME .
-*.obmmx38.aoscufe.com CNAME .
 obmmx39.aoscufe.com CNAME .
 *.obmmx39.aoscufe.com CNAME .
 obmmx3.aoscufe.com CNAME .
@@ -16952,10 +17000,10 @@ obmmx40.aoscufe.com CNAME .
 *.obmmx40.aoscufe.com CNAME .
 obmmx41.aoscufe.com CNAME .
 *.obmmx41.aoscufe.com CNAME .
-obmmx42.aoscufe.com CNAME .
-*.obmmx42.aoscufe.com CNAME .
 obmmx43.aoscufe.com CNAME .
 *.obmmx43.aoscufe.com CNAME .
+obmmx44.aoscufe.com CNAME .
+*.obmmx44.aoscufe.com CNAME .
 obmmx45.aoscufe.com CNAME .
 *.obmmx45.aoscufe.com CNAME .
 obmmx46.aoscufe.com CNAME .
@@ -16970,6 +17018,8 @@ obmmx4.aoscufe.com CNAME .
 *.obmmx4.aoscufe.com CNAME .
 obmmx50.aoscufe.com CNAME .
 *.obmmx50.aoscufe.com CNAME .
+obmmx51.aoscufe.com CNAME .
+*.obmmx51.aoscufe.com CNAME .
 obmmx52.aoscufe.com CNAME .
 *.obmmx52.aoscufe.com CNAME .
 obmmx53.aoscufe.com CNAME .
@@ -16986,8 +17036,6 @@ obmmx58.aoscufe.com CNAME .
 *.obmmx58.aoscufe.com CNAME .
 obmmx59.aoscufe.com CNAME .
 *.obmmx59.aoscufe.com CNAME .
-obmmx5.aoscufe.com CNAME .
-*.obmmx5.aoscufe.com CNAME .
 obmmx60.aoscufe.com CNAME .
 *.obmmx60.aoscufe.com CNAME .
 obmmx61.aoscufe.com CNAME .
@@ -16996,14 +17044,14 @@ obmmx62.aoscufe.com CNAME .
 *.obmmx62.aoscufe.com CNAME .
 obmmx63.aoscufe.com CNAME .
 *.obmmx63.aoscufe.com CNAME .
-obmmx64.aoscufe.com CNAME .
-*.obmmx64.aoscufe.com CNAME .
 obmmx65.aoscufe.com CNAME .
 *.obmmx65.aoscufe.com CNAME .
 obmmx66.aoscufe.com CNAME .
 *.obmmx66.aoscufe.com CNAME .
 obmmx67.aoscufe.com CNAME .
 *.obmmx67.aoscufe.com CNAME .
+obmmx68.aoscufe.com CNAME .
+*.obmmx68.aoscufe.com CNAME .
 obmmx69.aoscufe.com CNAME .
 *.obmmx69.aoscufe.com CNAME .
 obmmx6.aoscufe.com CNAME .
@@ -17030,14 +17078,16 @@ obmmx79.aoscufe.com CNAME .
 *.obmmx79.aoscufe.com CNAME .
 obmmx7.aoscufe.com CNAME .
 *.obmmx7.aoscufe.com CNAME .
-obmmx80.aoscufe.com CNAME .
-*.obmmx80.aoscufe.com CNAME .
+obmmx81.aoscufe.com CNAME .
+*.obmmx81.aoscufe.com CNAME .
+obmmx82.aoscufe.com CNAME .
+*.obmmx82.aoscufe.com CNAME .
 obmmx83.aoscufe.com CNAME .
 *.obmmx83.aoscufe.com CNAME .
-obmmx84.aoscufe.com CNAME .
-*.obmmx84.aoscufe.com CNAME .
 obmmx85.aoscufe.com CNAME .
 *.obmmx85.aoscufe.com CNAME .
+obmmx86.aoscufe.com CNAME .
+*.obmmx86.aoscufe.com CNAME .
 obmmx87.aoscufe.com CNAME .
 *.obmmx87.aoscufe.com CNAME .
 obmmx88.aoscufe.com CNAME .
@@ -17054,8 +17104,6 @@ odalys-vacances.eulerian.net CNAME .
 *.odalys-vacances.eulerian.net CNAME .
 odalys-vacation-rental.eulerian.net CNAME .
 *.odalys-vacation-rental.eulerian.net CNAME .
-odfl.tt.omtrdc.net CNAME .
-*.odfl.tt.omtrdc.net CNAME .
 o.dnsdelegation.io CNAME .
 *.o.dnsdelegation.io CNAME .
 o.fandango.com CNAME .
@@ -17106,8 +17154,6 @@ omniture-ssl.walmart.ca CNAME .
 *.omniture-ssl.walmart.ca CNAME .
 omniture-ssl.walmart.com CNAME .
 *.omniture-ssl.walmart.com CNAME .
-omns.americanexpress.com CNAME .
-*.omns.americanexpress.com CNAME .
 omns.murdoch.edu.au CNAME .
 *.omns.murdoch.edu.au CNAME .
 oms1.sportsnet.ca CNAME .
@@ -17196,8 +17242,6 @@ onfiei-fini.wcohus.teradatadmc.com CNAME .
 *.onfiei-fini.wcohus.teradatadmc.com CNAME .
 onfiei-fion.uscluster.net CNAME .
 *.onfiei-fion.uscluster.net CNAME .
-onfiei-fion.wcohus.teradatadmc.com CNAME .
-*.onfiei-fion.wcohus.teradatadmc.com CNAME .
 onfiei-fise.uscluster.net CNAME .
 *.onfiei-fise.uscluster.net CNAME .
 onfiei-fise.wcohus.teradatadmc.com CNAME .
@@ -17250,6 +17294,8 @@ onfiei-foth.uscluster.net CNAME .
 *.onfiei-foth.uscluster.net CNAME .
 onfiei-foth.wcohus.teradatadmc.com CNAME .
 *.onfiei-foth.wcohus.teradatadmc.com CNAME .
+onfiei-fotw.uscluster.net CNAME .
+*.onfiei-fotw.uscluster.net CNAME .
 onfiei-fotw.wcohus.teradatadmc.com CNAME .
 *.onfiei-fotw.wcohus.teradatadmc.com CNAME .
 onfiei-foze.uscluster.net CNAME .
@@ -17262,8 +17308,6 @@ onfiei-niei.wcohus.teradatadmc.com CNAME .
 *.onfiei-niei.wcohus.teradatadmc.com CNAME .
 onfiei-nifi.uscluster.net CNAME .
 *.onfiei-nifi.uscluster.net CNAME .
-onfiei-nifi.wcohus.teradatadmc.com CNAME .
-*.onfiei-nifi.wcohus.teradatadmc.com CNAME .
 onfiei-nifo.uscluster.net CNAME .
 *.onfiei-nifo.uscluster.net CNAME .
 onfiei-nifo.wcohus.teradatadmc.com CNAME .
@@ -17302,16 +17346,14 @@ onfiei-oneiei.wcohus.teradatadmc.com CNAME .
 *.onfiei-oneiei.wcohus.teradatadmc.com CNAME .
 onfiei-oneifi.uscluster.net CNAME .
 *.onfiei-oneifi.uscluster.net CNAME .
-onfiei-oneifi.wcohus.teradatadmc.com CNAME .
-*.onfiei-oneifi.wcohus.teradatadmc.com CNAME .
 onfiei-oneifo.uscluster.net CNAME .
 *.onfiei-oneifo.uscluster.net CNAME .
 onfiei-oneifo.wcohus.teradatadmc.com CNAME .
 *.onfiei-oneifo.wcohus.teradatadmc.com CNAME .
 onfiei-oneini.uscluster.net CNAME .
 *.onfiei-oneini.uscluster.net CNAME .
-onfiei-oneini.wcohus.teradatadmc.com CNAME .
-*.onfiei-oneini.wcohus.teradatadmc.com CNAME .
+onfiei-oneion.uscluster.net CNAME .
+*.onfiei-oneion.uscluster.net CNAME .
 onfiei-oneion.wcohus.teradatadmc.com CNAME .
 *.onfiei-oneion.wcohus.teradatadmc.com CNAME .
 onfiei-oneise.uscluster.net CNAME .
@@ -17424,8 +17466,6 @@ onfiei-onfo.wcohus.teradatadmc.com CNAME .
 *.onfiei-onfo.wcohus.teradatadmc.com CNAME .
 onfiei-onfoze.uscluster.net CNAME .
 *.onfiei-onfoze.uscluster.net CNAME .
-onfiei-onfoze.wcohus.teradatadmc.com CNAME .
-*.onfiei-onfoze.wcohus.teradatadmc.com CNAME .
 onfiei-onniei.uscluster.net CNAME .
 *.onfiei-onniei.uscluster.net CNAME .
 onfiei-onniei.wcohus.teradatadmc.com CNAME .
@@ -17516,8 +17556,6 @@ onfiei-ononze.wcohus.teradatadmc.com CNAME .
 *.onfiei-ononze.wcohus.teradatadmc.com CNAME .
 onfiei-onseei.uscluster.net CNAME .
 *.onfiei-onseei.uscluster.net CNAME .
-onfiei-onseei.wcohus.teradatadmc.com CNAME .
-*.onfiei-onseei.wcohus.teradatadmc.com CNAME .
 onfiei-onsefi.uscluster.net CNAME .
 *.onfiei-onsefi.uscluster.net CNAME .
 onfiei-onsefi.wcohus.teradatadmc.com CNAME .
@@ -17528,6 +17566,8 @@ onfiei-onsefo.wcohus.teradatadmc.com CNAME .
 *.onfiei-onsefo.wcohus.teradatadmc.com CNAME .
 onfiei-onseni.uscluster.net CNAME .
 *.onfiei-onseni.uscluster.net CNAME .
+onfiei-onseni.wcohus.teradatadmc.com CNAME .
+*.onfiei-onseni.wcohus.teradatadmc.com CNAME .
 onfiei-onseon.uscluster.net CNAME .
 *.onfiei-onseon.uscluster.net CNAME .
 onfiei-onseon.wcohus.teradatadmc.com CNAME .
@@ -17802,8 +17842,6 @@ onfiei-sisi.wcohus.teradatadmc.com CNAME .
 *.onfiei-sisi.wcohus.teradatadmc.com CNAME .
 onfiei-sith.uscluster.net CNAME .
 *.onfiei-sith.uscluster.net CNAME .
-onfiei-sith.wcohus.teradatadmc.com CNAME .
-*.onfiei-sith.wcohus.teradatadmc.com CNAME .
 onfiei-sitw.uscluster.net CNAME .
 *.onfiei-sitw.uscluster.net CNAME .
 onfiei-sitw.wcohus.teradatadmc.com CNAME .
@@ -17988,6 +18026,8 @@ onfiei-twthfi.uscluster.net CNAME .
 *.onfiei-twthfi.uscluster.net CNAME .
 onfiei-twthfi.wcohus.teradatadmc.com CNAME .
 *.onfiei-twthfi.wcohus.teradatadmc.com CNAME .
+onfiei-twthfo.uscluster.net CNAME .
+*.onfiei-twthfo.uscluster.net CNAME .
 onfiei-twthfo.wcohus.teradatadmc.com CNAME .
 *.onfiei-twthfo.wcohus.teradatadmc.com CNAME .
 onfiei-twthni.uscluster.net CNAME .
@@ -18038,6 +18078,8 @@ onfiei-twtwni.uscluster.net CNAME .
 *.onfiei-twtwni.uscluster.net CNAME .
 onfiei-twtwni.wcohus.teradatadmc.com CNAME .
 *.onfiei-twtwni.wcohus.teradatadmc.com CNAME .
+onfiei-twtwon.uscluster.net CNAME .
+*.onfiei-twtwon.uscluster.net CNAME .
 onfiei-twtwon.wcohus.teradatadmc.com CNAME .
 *.onfiei-twtwon.wcohus.teradatadmc.com CNAME .
 onfiei-twtwse.uscluster.net CNAME .
@@ -18214,12 +18256,12 @@ onfize-fose.uscluster.com CNAME .
 *.onfize-fose.uscluster.com CNAME .
 onfize-fosi.cainus.teradatadmc.com CNAME .
 *.onfize-fosi.cainus.teradatadmc.com CNAME .
+onfize-fosi.uscluster.com CNAME .
+*.onfize-fosi.uscluster.com CNAME .
 onfize-foth.cainus.teradatadmc.com CNAME .
 *.onfize-foth.cainus.teradatadmc.com CNAME .
 onfize-foth.uscluster.com CNAME .
 *.onfize-foth.uscluster.com CNAME .
-onfize-fotw.cainus.teradatadmc.com CNAME .
-*.onfize-fotw.cainus.teradatadmc.com CNAME .
 onfize-fotw.uscluster.com CNAME .
 *.onfize-fotw.uscluster.com CNAME .
 onfize-foze.cainus.teradatadmc.com CNAME .
@@ -18396,8 +18438,6 @@ onfize-onfo.uscluster.com CNAME .
 *.onfize-onfo.uscluster.com CNAME .
 onfize-onfoze.cainus.teradatadmc.com CNAME .
 *.onfize-onfoze.cainus.teradatadmc.com CNAME .
-onfize-onfoze.uscluster.com CNAME .
-*.onfize-onfoze.uscluster.com CNAME .
 onfize-onni.cainus.teradatadmc.com CNAME .
 *.onfize-onni.cainus.teradatadmc.com CNAME .
 onfize-onniei.cainus.teradatadmc.com CNAME .
@@ -18452,8 +18492,8 @@ onfize-ononfi.cainus.teradatadmc.com CNAME .
 *.onfize-ononfi.cainus.teradatadmc.com CNAME .
 onfize-ononfi.uscluster.com CNAME .
 *.onfize-ononfi.uscluster.com CNAME .
-onfize-ononfo.uscluster.com CNAME .
-*.onfize-ononfo.uscluster.com CNAME .
+onfize-ononfo.cainus.teradatadmc.com CNAME .
+*.onfize-ononfo.cainus.teradatadmc.com CNAME .
 onfize-ononni.cainus.teradatadmc.com CNAME .
 *.onfize-ononni.cainus.teradatadmc.com CNAME .
 onfize-ononni.uscluster.com CNAME .
@@ -18506,10 +18546,10 @@ onfize-onseon.cainus.teradatadmc.com CNAME .
 *.onfize-onseon.cainus.teradatadmc.com CNAME .
 onfize-onseon.uscluster.com CNAME .
 *.onfize-onseon.uscluster.com CNAME .
+onfize-onsese.cainus.teradatadmc.com CNAME .
+*.onfize-onsese.cainus.teradatadmc.com CNAME .
 onfize-onsese.uscluster.com CNAME .
 *.onfize-onsese.uscluster.com CNAME .
-onfize-onsesi.cainus.teradatadmc.com CNAME .
-*.onfize-onsesi.cainus.teradatadmc.com CNAME .
 onfize-onsesi.uscluster.com CNAME .
 *.onfize-onsesi.uscluster.com CNAME .
 onfize-onseth.cainus.teradatadmc.com CNAME .
@@ -18828,6 +18868,8 @@ onfize-twei.uscluster.com CNAME .
 *.onfize-twei.uscluster.com CNAME .
 onfize-twfi.cainus.teradatadmc.com CNAME .
 *.onfize-twfi.cainus.teradatadmc.com CNAME .
+onfize-twfifo.cainus.teradatadmc.com CNAME .
+*.onfize-twfifo.cainus.teradatadmc.com CNAME .
 onfize-twfifo.uscluster.com CNAME .
 *.onfize-twfifo.uscluster.com CNAME .
 onfize-twfion.cainus.teradatadmc.com CNAME .
@@ -19078,8 +19120,6 @@ onfize-twze.uscluster.com CNAME .
 *.onfize-twze.uscluster.com CNAME .
 onfize-twzeze.cainus.teradatadmc.com CNAME .
 *.onfize-twzeze.cainus.teradatadmc.com CNAME .
-onfize-twzeze.uscluster.com CNAME .
-*.onfize-twzeze.uscluster.com CNAME .
 onfose-eiei.m.teradatadmc.com CNAME .
 *.onfose-eiei.m.teradatadmc.com CNAME .
 onfose-eiei.rucluster.net CNAME .
@@ -19284,6 +19324,8 @@ onfose-oneise.m.teradatadmc.com CNAME .
 *.onfose-oneise.m.teradatadmc.com CNAME .
 onfose-oneise.rucluster.net CNAME .
 *.onfose-oneise.rucluster.net CNAME .
+onfose-oneisi.m.teradatadmc.com CNAME .
+*.onfose-oneisi.m.teradatadmc.com CNAME .
 onfose-oneisi.rucluster.net CNAME .
 *.onfose-oneisi.rucluster.net CNAME .
 onfose-oneith.m.teradatadmc.com CNAME .
@@ -19338,6 +19380,8 @@ onfose-onfitw.m.teradatadmc.com CNAME .
 *.onfose-onfitw.m.teradatadmc.com CNAME .
 onfose-onfitw.rucluster.net CNAME .
 *.onfose-onfitw.rucluster.net CNAME .
+onfose-onfize.m.teradatadmc.com CNAME .
+*.onfose-onfize.m.teradatadmc.com CNAME .
 onfose-onfize.rucluster.net CNAME .
 *.onfose-onfize.rucluster.net CNAME .
 onfose-onfoei.m.teradatadmc.com CNAME .
@@ -19352,14 +19396,14 @@ onfose-onfofo.m.teradatadmc.com CNAME .
 *.onfose-onfofo.m.teradatadmc.com CNAME .
 onfose-onfofo.rucluster.net CNAME .
 *.onfose-onfofo.rucluster.net CNAME .
-onfose-onfo.m.teradatadmc.com CNAME .
-*.onfose-onfo.m.teradatadmc.com CNAME .
 onfose-onfoni.m.teradatadmc.com CNAME .
 *.onfose-onfoni.m.teradatadmc.com CNAME .
 onfose-onfoni.rucluster.net CNAME .
 *.onfose-onfoni.rucluster.net CNAME .
 onfose-onfoon.m.teradatadmc.com CNAME .
 *.onfose-onfoon.m.teradatadmc.com CNAME .
+onfose-onfoon.rucluster.net CNAME .
+*.onfose-onfoon.rucluster.net CNAME .
 onfose-onfo.rucluster.net CNAME .
 *.onfose-onfo.rucluster.net CNAME .
 onfose-onfose.m.teradatadmc.com CNAME .
@@ -19416,8 +19460,6 @@ onfose-onnisi.m.teradatadmc.com CNAME .
 *.onfose-onnisi.m.teradatadmc.com CNAME .
 onfose-onnisi.rucluster.net CNAME .
 *.onfose-onnisi.rucluster.net CNAME .
-onfose-onnith.m.teradatadmc.com CNAME .
-*.onfose-onnith.m.teradatadmc.com CNAME .
 onfose-onnith.rucluster.net CNAME .
 *.onfose-onnith.rucluster.net CNAME .
 onfose-onnitw.m.teradatadmc.com CNAME .
@@ -19492,8 +19534,6 @@ onfose-onseni.m.teradatadmc.com CNAME .
 *.onfose-onseni.m.teradatadmc.com CNAME .
 onfose-onseni.rucluster.net CNAME .
 *.onfose-onseni.rucluster.net CNAME .
-onfose-onseon.m.teradatadmc.com CNAME .
-*.onfose-onseon.m.teradatadmc.com CNAME .
 onfose-onseon.rucluster.net CNAME .
 *.onfose-onseon.rucluster.net CNAME .
 onfose-onse.rucluster.net CNAME .
@@ -19582,6 +19622,8 @@ onfose-onthni.rucluster.net CNAME .
 *.onfose-onthni.rucluster.net CNAME .
 onfose-onthon.m.teradatadmc.com CNAME .
 *.onfose-onthon.m.teradatadmc.com CNAME .
+onfose-onthon.rucluster.net CNAME .
+*.onfose-onthon.rucluster.net CNAME .
 onfose-onth.rucluster.net CNAME .
 *.onfose-onth.rucluster.net CNAME .
 onfose-onthse.m.teradatadmc.com CNAME .
@@ -19598,14 +19640,12 @@ onfose-onthth.rucluster.net CNAME .
 *.onfose-onthth.rucluster.net CNAME .
 onfose-onthtw.m.teradatadmc.com CNAME .
 *.onfose-onthtw.m.teradatadmc.com CNAME .
-onfose-onthtw.rucluster.net CNAME .
-*.onfose-onthtw.rucluster.net CNAME .
-onfose-onthze.m.teradatadmc.com CNAME .
-*.onfose-onthze.m.teradatadmc.com CNAME .
 onfose-onthze.rucluster.net CNAME .
 *.onfose-onthze.rucluster.net CNAME .
 onfose-ontwei.m.teradatadmc.com CNAME .
 *.onfose-ontwei.m.teradatadmc.com CNAME .
+onfose-ontwei.rucluster.net CNAME .
+*.onfose-ontwei.rucluster.net CNAME .
 onfose-ontwfi.m.teradatadmc.com CNAME .
 *.onfose-ontwfi.m.teradatadmc.com CNAME .
 onfose-ontwfi.rucluster.net CNAME .
@@ -19758,8 +19798,6 @@ onfose-sion.rucluster.net CNAME .
 *.onfose-sion.rucluster.net CNAME .
 onfose-si.rucluster.net CNAME .
 *.onfose-si.rucluster.net CNAME .
-onfose-sise.m.teradatadmc.com CNAME .
-*.onfose-sise.m.teradatadmc.com CNAME .
 onfose-sise.rucluster.net CNAME .
 *.onfose-sise.rucluster.net CNAME .
 onfose-sisi.m.teradatadmc.com CNAME .
@@ -19780,6 +19818,8 @@ onfose-size.rucluster.net CNAME .
 *.onfose-size.rucluster.net CNAME .
 onfose-thei.m.teradatadmc.com CNAME .
 *.onfose-thei.m.teradatadmc.com CNAME .
+onfose-thei.rucluster.net CNAME .
+*.onfose-thei.rucluster.net CNAME .
 onfose-thfi.m.teradatadmc.com CNAME .
 *.onfose-thfi.m.teradatadmc.com CNAME .
 onfose-thfi.rucluster.net CNAME .
@@ -19890,6 +19930,8 @@ onfose-twfotw.rucluster.net CNAME .
 *.onfose-twfotw.rucluster.net CNAME .
 onfose-twfoze.m.teradatadmc.com CNAME .
 *.onfose-twfoze.m.teradatadmc.com CNAME .
+onfose-twfoze.rucluster.net CNAME .
+*.onfose-twfoze.rucluster.net CNAME .
 onfose-tw.m.teradatadmc.com CNAME .
 *.onfose-tw.m.teradatadmc.com CNAME .
 onfose-twni.m.teradatadmc.com CNAME .
@@ -19926,8 +19968,6 @@ onfose-twonse.rucluster.net CNAME .
 *.onfose-twonse.rucluster.net CNAME .
 onfose-twonsi.m.teradatadmc.com CNAME .
 *.onfose-twonsi.m.teradatadmc.com CNAME .
-onfose-twonsi.rucluster.net CNAME .
-*.onfose-twonsi.rucluster.net CNAME .
 onfose-twonth.m.teradatadmc.com CNAME .
 *.onfose-twonth.m.teradatadmc.com CNAME .
 onfose-twonth.rucluster.net CNAME .
@@ -19986,6 +20026,8 @@ onfose-twthth.m.teradatadmc.com CNAME .
 *.onfose-twthth.m.teradatadmc.com CNAME .
 onfose-twthth.rucluster.net CNAME .
 *.onfose-twthth.rucluster.net CNAME .
+onfose-twthtw.m.teradatadmc.com CNAME .
+*.onfose-twthtw.m.teradatadmc.com CNAME .
 onfose-twthtw.rucluster.net CNAME .
 *.onfose-twthtw.rucluster.net CNAME .
 onfose-twthze.m.teradatadmc.com CNAME .
@@ -20218,8 +20260,6 @@ onfosi-onnifo.n.teradatadmc.com CNAME .
 *.onfosi-onnifo.n.teradatadmc.com CNAME .
 onfosi-onnini.cncluster.net CNAME .
 *.onfosi-onnini.cncluster.net CNAME .
-onfosi-onnini.n.teradatadmc.com CNAME .
-*.onfosi-onnini.n.teradatadmc.com CNAME .
 onfosi-onnion.cncluster.net CNAME .
 *.onfosi-onnion.cncluster.net CNAME .
 onfosi-onnion.n.teradatadmc.com CNAME .
@@ -20270,10 +20310,6 @@ onfosi-ononse.n.teradatadmc.com CNAME .
 *.onfosi-ononse.n.teradatadmc.com CNAME .
 onfosi-ononsi.cncluster.net CNAME .
 *.onfosi-ononsi.cncluster.net CNAME .
-onfosi-ononsi.n.teradatadmc.com CNAME .
-*.onfosi-ononsi.n.teradatadmc.com CNAME .
-onfosi-ononth.cncluster.net CNAME .
-*.onfosi-ononth.cncluster.net CNAME .
 onfosi-ononth.n.teradatadmc.com CNAME .
 *.onfosi-ononth.n.teradatadmc.com CNAME .
 onfosi-onontw.cncluster.net CNAME .
@@ -20328,6 +20364,8 @@ onfosi-onsiei.cncluster.net CNAME .
 *.onfosi-onsiei.cncluster.net CNAME .
 onfosi-onsiei.n.teradatadmc.com CNAME .
 *.onfosi-onsiei.n.teradatadmc.com CNAME .
+onfosi-onsifi.cncluster.net CNAME .
+*.onfosi-onsifi.cncluster.net CNAME .
 onfosi-onsifi.n.teradatadmc.com CNAME .
 *.onfosi-onsifi.n.teradatadmc.com CNAME .
 onfosi-onsifo.cncluster.net CNAME .
@@ -20366,8 +20404,6 @@ onfosi-onthei.cncluster.net CNAME .
 *.onfosi-onthei.cncluster.net CNAME .
 onfosi-onthei.n.teradatadmc.com CNAME .
 *.onfosi-onthei.n.teradatadmc.com CNAME .
-onfosi-onthfi.cncluster.net CNAME .
-*.onfosi-onthfi.cncluster.net CNAME .
 onfosi-onthfi.n.teradatadmc.com CNAME .
 *.onfosi-onthfi.n.teradatadmc.com CNAME .
 onfosi-onthfo.cncluster.net CNAME .
@@ -20508,6 +20544,8 @@ onfosi-twfoei.n.teradatadmc.com CNAME .
 *.onfosi-twfoei.n.teradatadmc.com CNAME .
 onfosi-twfofi.cncluster.net CNAME .
 *.onfosi-twfofi.cncluster.net CNAME .
+onfosi-twfofi.n.teradatadmc.com CNAME .
+*.onfosi-twfofi.n.teradatadmc.com CNAME .
 onfosi-twfofo.cncluster.net CNAME .
 *.onfosi-twfofo.cncluster.net CNAME .
 onfosi-twfofo.n.teradatadmc.com CNAME .
@@ -20520,8 +20558,12 @@ onfosi-twfoon.cncluster.net CNAME .
 *.onfosi-twfoon.cncluster.net CNAME .
 onfosi-twfoon.n.teradatadmc.com CNAME .
 *.onfosi-twfoon.n.teradatadmc.com CNAME .
+onfosi-twfose.cncluster.net CNAME .
+*.onfosi-twfose.cncluster.net CNAME .
 onfosi-twfose.n.teradatadmc.com CNAME .
 *.onfosi-twfose.n.teradatadmc.com CNAME .
+onfosi-twfosi.cncluster.net CNAME .
+*.onfosi-twfosi.cncluster.net CNAME .
 onfosi-twfosi.n.teradatadmc.com CNAME .
 *.onfosi-twfosi.n.teradatadmc.com CNAME .
 onfosi-twfoth.cncluster.net CNAME .
@@ -20594,10 +20636,14 @@ onfosi-twthni.n.teradatadmc.com CNAME .
 *.onfosi-twthni.n.teradatadmc.com CNAME .
 onfosi-twthon.cncluster.net CNAME .
 *.onfosi-twthon.cncluster.net CNAME .
+onfosi-twthon.n.teradatadmc.com CNAME .
+*.onfosi-twthon.n.teradatadmc.com CNAME .
 onfosi-twthse.cncluster.net CNAME .
 *.onfosi-twthse.cncluster.net CNAME .
 onfosi-twthse.n.teradatadmc.com CNAME .
 *.onfosi-twthse.n.teradatadmc.com CNAME .
+onfosi-twthsi.cncluster.net CNAME .
+*.onfosi-twthsi.cncluster.net CNAME .
 onfosi-twthsi.n.teradatadmc.com CNAME .
 *.onfosi-twthsi.n.teradatadmc.com CNAME .
 onfosi-twthth.cncluster.net CNAME .
@@ -20642,6 +20688,10 @@ onfosi-twtwsi.n.teradatadmc.com CNAME .
 *.onfosi-twtwsi.n.teradatadmc.com CNAME .
 onfosi-twtwth.cncluster.net CNAME .
 *.onfosi-twtwth.cncluster.net CNAME .
+onfosi-twtwth.n.teradatadmc.com CNAME .
+*.onfosi-twtwth.n.teradatadmc.com CNAME .
+onfosi-twtwtw.cncluster.net CNAME .
+*.onfosi-twtwtw.cncluster.net CNAME .
 onfosi-twtwtw.n.teradatadmc.com CNAME .
 *.onfosi-twtwtw.n.teradatadmc.com CNAME .
 onfosi-twtwze.cncluster.net CNAME .
@@ -20716,8 +20766,6 @@ onfosi-zeeisi.cncluster.net CNAME .
 *.onfosi-zeeisi.cncluster.net CNAME .
 onfosi-zeeisi.n.teradatadmc.com CNAME .
 *.onfosi-zeeisi.n.teradatadmc.com CNAME .
-onfosi-zeeith.cncluster.net CNAME .
-*.onfosi-zeeith.cncluster.net CNAME .
 onfosi-zeeith.n.teradatadmc.com CNAME .
 *.onfosi-zeeith.n.teradatadmc.com CNAME .
 onfosi-zeeitw.cncluster.net CNAME .
@@ -20784,6 +20832,8 @@ onfosi-zefoni.cncluster.net CNAME .
 *.onfosi-zefoni.cncluster.net CNAME .
 onfosi-zefoni.n.teradatadmc.com CNAME .
 *.onfosi-zefoni.n.teradatadmc.com CNAME .
+onfosi-zefoon.cncluster.net CNAME .
+*.onfosi-zefoon.cncluster.net CNAME .
 onfosi-zefoon.n.teradatadmc.com CNAME .
 *.onfosi-zefoon.n.teradatadmc.com CNAME .
 onfosi-zefose.cncluster.net CNAME .
@@ -20944,6 +20994,8 @@ onfosi-zesini.n.teradatadmc.com CNAME .
 *.onfosi-zesini.n.teradatadmc.com CNAME .
 onfosi-zesion.cncluster.net CNAME .
 *.onfosi-zesion.cncluster.net CNAME .
+onfosi-zesion.n.teradatadmc.com CNAME .
+*.onfosi-zesion.n.teradatadmc.com CNAME .
 onfosi-zesise.cncluster.net CNAME .
 *.onfosi-zesise.cncluster.net CNAME .
 onfosi-zesise.n.teradatadmc.com CNAME .
@@ -21054,6 +21106,8 @@ opticien24.eulerian.net CNAME .
 *.opticien24.eulerian.net CNAME .
 optimisation.coop.co.uk CNAME .
 *.optimisation.coop.co.uk CNAME .
+optimisation.data.lloydsbankinggroup.com CNAME .
+*.optimisation.data.lloydsbankinggroup.com CNAME .
 optimum.tt.omtrdc.net CNAME .
 *.optimum.tt.omtrdc.net CNAME .
 optin.webtrekk.net CNAME .
@@ -21172,6 +21226,8 @@ pdmsmrt.cadillaccanada.ca CNAME .
 *.pdmsmrt.cadillaccanada.ca CNAME .
 pdmsmrt.cadillac.com CNAME .
 *.pdmsmrt.cadillac.com CNAME .
+pdmsmrt.chevrolet.ca CNAME .
+*.pdmsmrt.chevrolet.ca CNAME .
 pdmsmrt.chevrolet.com CNAME .
 *.pdmsmrt.chevrolet.com CNAME .
 pdmsmrt.gmccanada.ca CNAME .
@@ -21196,12 +21252,12 @@ pf03.eulerian.net CNAME .
 *.pf03.eulerian.net CNAME .
 pf04.eulerian.net CNAME .
 *.pf04.eulerian.net CNAME .
-pf05.eulerian.net CNAME .
-*.pf05.eulerian.net CNAME .
 pf06.eulerian.net CNAME .
 *.pf06.eulerian.net CNAME .
 pf.etr.im CNAME .
 *.pf.etr.im CNAME .
+pf.eulerian.com CNAME .
+*.pf.eulerian.com CNAME .
 pf.eulerian.eu CNAME .
 *.pf.eulerian.eu CNAME .
 pf.eulerian.fr CNAME .
@@ -21262,6 +21318,8 @@ pg.everydayme.com.ph CNAME .
 *.pg.everydayme.com.ph CNAME .
 pg.everydayme.hu CNAME .
 *.pg.everydayme.hu CNAME .
+pg.everydayme.pl CNAME .
+*.pg.everydayme.pl CNAME .
 pg.fi.pampers.com CNAME .
 *.pg.fi.pampers.com CNAME .
 pg.for-me-online.de CNAME .
@@ -21280,8 +21338,6 @@ pg.in.pampers.com CNAME .
 *.pg.in.pampers.com CNAME .
 pg.kizlararasinda.com CNAME .
 *.pg.kizlararasinda.com CNAME .
-pg.kz.everydayme.com CNAME .
-*.pg.kz.everydayme.com CNAME .
 pg.lekkerinhetleven.nl CNAME .
 *.pg.lekkerinhetleven.nl CNAME .
 pg.mydziewczyny.pl CNAME .
@@ -21348,8 +21404,6 @@ pg.se.pampers.com CNAME .
 *.pg.se.pampers.com CNAME .
 pg.supersavvyme.co.uk CNAME .
 *.pg.supersavvyme.co.uk CNAME .
-pgt1.voyage-prive.es CNAME .
-*.pgt1.voyage-prive.es CNAME .
 pg.uk.pampers.com CNAME .
 *.pg.uk.pampers.com CNAME .
 pg.us.braun.com CNAME .
@@ -21380,10 +21434,10 @@ piatra.nautal.com CNAME .
 *.piatra.nautal.com CNAME .
 piatra.scansail.com CNAME .
 *.piatra.scansail.com CNAME .
+pinnacle.plato.com.au CNAME .
+*.pinnacle.plato.com.au CNAME .
 pi.pardot.com CNAME .
 *.pi.pardot.com CNAME .
-pitneybowesinc.tt.omtrdc.net CNAME .
-*.pitneybowesinc.tt.omtrdc.net CNAME .
 pivotpointsecurity.actonservice.com CNAME .
 *.pivotpointsecurity.actonservice.com CNAME .
 pix.telekom.de CNAME .
@@ -21418,8 +21472,6 @@ pld.eulerian.net CNAME .
 *.pld.eulerian.net CNAME .
 plk8.hellokanariszigetek.com CNAME .
 *.plk8.hellokanariszigetek.com CNAME .
-pmi.tt.omtrdc.net CNAME .
-*.pmi.tt.omtrdc.net CNAME .
 pmu-rr.eulerian.net CNAME .
 *.pmu-rr.eulerian.net CNAME .
 pncnationalbank.tt.omtrdc.net CNAME .
@@ -21464,18 +21516,12 @@ pp-co01.fr3.eu.criteo.net CNAME .
 *.pp-co01.fr3.eu.criteo.net CNAME .
 pp-co01.jp2.as.criteo.net CNAME .
 *.pp-co01.jp2.as.criteo.net CNAME .
-pp-co01.nl3.eu.criteo.net CNAME .
-*.pp-co01.nl3.eu.criteo.net CNAME .
 pp-co01.sg1.as.criteo.net CNAME .
 *.pp-co01.sg1.as.criteo.net CNAME .
 pp-co01.us5.us.criteo.net CNAME .
 *.pp-co01.us5.us.criteo.net CNAME .
-pp-co02.da1.us.criteo.net CNAME .
-*.pp-co02.da1.us.criteo.net CNAME .
 pp-co02.fr3.eu.criteo.net CNAME .
 *.pp-co02.fr3.eu.criteo.net CNAME .
-pp-co02.jp2.as.criteo.net CNAME .
-*.pp-co02.jp2.as.criteo.net CNAME .
 pp-co02.nl3.eu.criteo.net CNAME .
 *.pp-co02.nl3.eu.criteo.net CNAME .
 pp-co02.sg1.as.criteo.net CNAME .
@@ -21488,16 +21534,12 @@ pp.promocionesfarma.com CNAME .
 *.pp.promocionesfarma.com CNAME .
 pp.promofarma.com CNAME .
 *.pp.promofarma.com CNAME .
-pp-re01.jp2.as.criteo.net CNAME .
-*.pp-re01.jp2.as.criteo.net CNAME .
 pp-re01.sg1.as.criteo.net CNAME .
 *.pp-re01.sg1.as.criteo.net CNAME .
 pp-re02.sg1.as.criteo.net CNAME .
 *.pp-re02.sg1.as.criteo.net CNAME .
 pp-ta01.jp2.as.criteo.net CNAME .
 *.pp-ta01.jp2.as.criteo.net CNAME .
-pp-ta01.sg1.as.criteo.net CNAME .
-*.pp-ta01.sg1.as.criteo.net CNAME .
 pp-ta02.jp2.as.criteo.net CNAME .
 *.pp-ta02.jp2.as.criteo.net CNAME .
 pp-ta02.sg1.as.criteo.net CNAME .
@@ -21554,6 +21596,8 @@ private.roche.com CNAME .
 *.private.roche.com CNAME .
 procore.tt.omtrdc.net CNAME .
 *.procore.tt.omtrdc.net CNAME .
+produban.tt.omtrdc.net CNAME .
+*.produban.tt.omtrdc.net CNAME .
 productpilot01.webtrekk.net CNAME .
 *.productpilot01.webtrekk.net CNAME .
 prod.www.eulerian.net CNAME .
@@ -21594,8 +21638,6 @@ ptr.zebra.com CNAME .
 *.ptr.zebra.com CNAME .
 ptz2.holaislascanarias.com CNAME .
 *.ptz2.holaislascanarias.com CNAME .
-publikompass01.wt-eu02.net CNAME .
-*.publikompass01.wt-eu02.net CNAME .
 pultegroup.tt.omtrdc.net CNAME .
 *.pultegroup.tt.omtrdc.net CNAME .
 puma01.webtrekk.net CNAME .
@@ -21626,6 +21668,8 @@ pypd.paypal-mktg.com CNAME .
 *.pypd.paypal-mktg.com CNAME .
 pzajdh.guicheweb.com.br CNAME .
 *.pzajdh.guicheweb.com.br CNAME .
+q3.webtrekk.net CNAME .
+*.q3.webtrekk.net CNAME .
 qal0.destinia.gr CNAME .
 *.qal0.destinia.gr CNAME .
 qatarairways.tt.omtrdc.net CNAME .
@@ -21660,6 +21704,8 @@ qua.etr.im CNAME .
 *.qua.etr.im CNAME .
 qua.eulerian.com CNAME .
 *.qua.eulerian.com CNAME .
+qua.eulerian.fr CNAME .
+*.qua.eulerian.fr CNAME .
 qua.eulerian.net CNAME .
 *.qua.eulerian.net CNAME .
 quickenloans.tt.omtrdc.net CNAME .
@@ -21694,8 +21740,6 @@ rate.tt.omtrdc.net CNAME .
 *.rate.tt.omtrdc.net CNAME .
 ravensburger01.webtrekk.net CNAME .
 *.ravensburger01.webtrekk.net CNAME .
-rbs.tt.omtrdc.net CNAME .
-*.rbs.tt.omtrdc.net CNAME .
 rcci.tt.omtrdc.net CNAME .
 *.rcci.tt.omtrdc.net CNAME .
 rdi.da1.us.criteo.com CNAME .
@@ -21804,6 +21848,8 @@ refer.taxact.com CNAME .
 *.refer.taxact.com CNAME .
 refer.thecompanystore.com CNAME .
 *.refer.thecompanystore.com CNAME .
+refer.wine.com CNAME .
+*.refer.wine.com CNAME .
 refer.yotoplay.com CNAME .
 *.refer.yotoplay.com CNAME .
 registercom.tt.omtrdc.net CNAME .
@@ -21832,8 +21878,6 @@ report06.webtrekk.com CNAME .
 *.report06.webtrekk.com CNAME .
 report07.webtrekk.com CNAME .
 *.report07.webtrekk.com CNAME .
-report08.webtrekk.com CNAME .
-*.report08.webtrekk.com CNAME .
 report09.webtrekk.com CNAME .
 *.report09.webtrekk.com CNAME .
 report10.webtrekk.com CNAME .
@@ -21852,6 +21896,8 @@ report17.webtrekk.com CNAME .
 *.report17.webtrekk.com CNAME .
 report18.webtrekk.com CNAME .
 *.report18.webtrekk.com CNAME .
+report19.webtrekk.com CNAME .
+*.report19.webtrekk.com CNAME .
 report20.webtrekk.com CNAME .
 *.report20.webtrekk.com CNAME .
 report21.webtrekk.com CNAME .
@@ -21984,6 +22030,8 @@ rotunda.ncsl.org CNAME .
 *.rotunda.ncsl.org CNAME .
 royalautomobileclubo.tt.omtrdc.net CNAME .
 *.royalautomobileclubo.tt.omtrdc.net CNAME .
+rpt.kidsfootlocker.com CNAME .
+*.rpt.kidsfootlocker.com CNAME .
 rqbdyk.evo.com CNAME .
 *.rqbdyk.evo.com CNAME .
 rqnn.funjet.com CNAME .
@@ -22128,8 +22176,6 @@ s2033604275.hs.eloqua.com CNAME .
 *.s2033604275.hs.eloqua.com CNAME .
 s2048.hs.eloqua.com CNAME .
 *.s2048.hs.eloqua.com CNAME .
-s2049007180.hs.eloqua.com CNAME .
-*.s2049007180.hs.eloqua.com CNAME .
 s2108654627.hs.eloqua.com CNAME .
 *.s2108654627.hs.eloqua.com CNAME .
 s220745253.hs.eloqua.com CNAME .
@@ -22154,8 +22200,6 @@ s337390453.hs.eloqua.com CNAME .
 *.s337390453.hs.eloqua.com CNAME .
 s34830204.hs.eloqua.com CNAME .
 *.s34830204.hs.eloqua.com CNAME .
-s362000045.hs.eloqua.com CNAME .
-*.s362000045.hs.eloqua.com CNAME .
 s373.hs.eloqua.com CNAME .
 *.s373.hs.eloqua.com CNAME .
 s3805888.hs.eloqua.com CNAME .
@@ -22172,6 +22216,8 @@ s489322457.hs.eloqua.com CNAME .
 *.s489322457.hs.eloqua.com CNAME .
 s4.centrumparkeren.nl CNAME .
 *.s4.centrumparkeren.nl CNAME .
+s4.parkeren-amsterdam.com CNAME .
+*.s4.parkeren-amsterdam.com CNAME .
 s4.parkerenarnhem.nl CNAME .
 *.s4.parkerenarnhem.nl CNAME .
 s4.parkeren-denbosch.nl CNAME .
@@ -22188,6 +22234,8 @@ s4.parkeren-utrecht.nl CNAME .
 *.s4.parkeren-utrecht.nl CNAME .
 s57532.hs.eloqua.com CNAME .
 *.s57532.hs.eloqua.com CNAME .
+s5797642.hs.eloqua.com CNAME .
+*.s5797642.hs.eloqua.com CNAME .
 s600830862.hs.eloqua.com CNAME .
 *.s600830862.hs.eloqua.com CNAME .
 s609785623.hs.eloqua.com CNAME .
@@ -22228,16 +22276,14 @@ s983166544.hs.eloqua.com CNAME .
 *.s983166544.hs.eloqua.com CNAME .
 s998125501.hs.eloqua.com CNAME .
 *.s998125501.hs.eloqua.com CNAME .
-saa.247sports.com CNAME .
-*.saa.247sports.com CNAME .
 saa.cbs.com CNAME .
 *.saa.cbs.com CNAME .
 saa.cbsi.com CNAME .
 *.saa.cbsi.com CNAME .
 saa.cbsnews.com CNAME .
 *.saa.cbsnews.com CNAME .
-saa.daveandbusters.com CNAME .
-*.saa.daveandbusters.com CNAME .
+saa.cbssports.com CNAME .
+*.saa.cbssports.com CNAME .
 saa.dyson.com CNAME .
 *.saa.dyson.com CNAME .
 saa.dyson.com.au CNAME .
@@ -22302,6 +22348,8 @@ sanalytics.disneyplus.com CNAME .
 *.sanalytics.disneyplus.com CNAME .
 sanalytics.express.de CNAME .
 *.sanalytics.express.de CNAME .
+sanalytics.hallmark.com CNAME .
+*.sanalytics.hallmark.com CNAME .
 sanalytics.hottopic.com CNAME .
 *.sanalytics.hottopic.com CNAME .
 sanalytics.metro.de CNAME .
@@ -22314,6 +22362,8 @@ sanalytics.sydney.edu.au CNAME .
 *.sanalytics.sydney.edu.au CNAME .
 sanalytics.tbs.com CNAME .
 *.sanalytics.tbs.com CNAME .
+sanalytics.tntdrama.com CNAME .
+*.sanalytics.tntdrama.com CNAME .
 sanalytics.tntsports.com.br CNAME .
 *.sanalytics.tntsports.com.br CNAME .
 sanalytics.verizon.com CNAME .
@@ -22348,6 +22398,8 @@ sanl.footlocker.ca CNAME .
 *.sanl.footlocker.ca CNAME .
 sanl.footlocker.com CNAME .
 *.sanl.footlocker.com CNAME .
+sanl.footlocker.com.au CNAME .
+*.sanl.footlocker.com.au CNAME .
 sanl.footlocker.co.uk CNAME .
 *.sanl.footlocker.co.uk CNAME .
 sanmarinophoto01.webtrekk.net CNAME .
@@ -22370,8 +22422,6 @@ saudicommissionforto.tt.omtrdc.net CNAME .
 *.saudicommissionforto.tt.omtrdc.net CNAME .
 sbisecuritiescoltd.tt.omtrdc.net CNAME .
 *.sbisecuritiescoltd.tt.omtrdc.net CNAME .
-s.blinds.com CNAME .
-*.s.blinds.com CNAME .
 sbm01.eulerian.net CNAME .
 *.sbm01.eulerian.net CNAME .
 sbm03.eulerian.net CNAME .
@@ -22394,6 +22444,8 @@ scholasticinc.tt.omtrdc.net CNAME .
 *.scholasticinc.tt.omtrdc.net CNAME .
 scholzandfriends01.webtrekk.net CNAME .
 *.scholzandfriends01.webtrekk.net CNAME .
+schueco01.webtrekk.net CNAME .
+*.schueco01.webtrekk.net CNAME .
 sci.intuit.com CNAME .
 *.sci.intuit.com CNAME .
 scinfo.mitsuifudosan.co.jp CNAME .
@@ -22472,10 +22524,6 @@ secure.data-insight365.com CNAME .
 *.secure.data-insight365.com CNAME .
 secure.details24group.com CNAME .
 *.secure.details24group.com CNAME .
-secure.detailsinventivegroup.com CNAME .
-*.secure.detailsinventivegroup.com CNAME .
-secure.diet3dart.com CNAME .
-*.secure.diet3dart.com CNAME .
 secure.enterprise7syndicate.com CNAME .
 *.secure.enterprise7syndicate.com CNAME .
 secure.enterprise-consortiumoperation.com CNAME .
@@ -22518,8 +22566,8 @@ secure.intelligentdatawisdom.com CNAME .
 *.secure.intelligentdatawisdom.com CNAME .
 secure.intuition-agile-7.com CNAME .
 *.secure.intuition-agile-7.com CNAME .
-secure.intuitive-intuition.com CNAME .
-*.secure.intuitive-intuition.com CNAME .
+secure.iron0walk.com CNAME .
+*.secure.iron0walk.com CNAME .
 secure.kilo6alga.com CNAME .
 *.secure.kilo6alga.com CNAME .
 secure.late6year.com CNAME .
@@ -22540,8 +22588,6 @@ secure.perk0mean.com CNAME .
 *.secure.perk0mean.com CNAME .
 secure.rock5rice.com CNAME .
 *.secure.rock5rice.com CNAME .
-secure.smart-business-365.com CNAME .
-*.secure.smart-business-365.com CNAME .
 secure.smart-business-foresight.com CNAME .
 *.secure.smart-business-foresight.com CNAME .
 secure.smart-business-intuition.com CNAME .
@@ -22586,8 +22632,6 @@ sedge.brooksbrothers.com CNAME .
 *.sedge.brooksbrothers.com CNAME .
 sedge.jcpenney.com CNAME .
 *.sedge.jcpenney.com CNAME .
-sedge.luckybrand.com CNAME .
-*.sedge.luckybrand.com CNAME .
 sedge.nfl.com CNAME .
 *.sedge.nfl.com CNAME .
 seevibes-com.eulerian.net CNAME .
@@ -22602,6 +22646,8 @@ send.mypureradiance.com CNAME .
 *.send.mypureradiance.com CNAME .
 sephora.tt.omtrdc.net CNAME .
 *.sephora.tt.omtrdc.net CNAME .
+serasaexperian.tt.omtrdc.net CNAME .
+*.serasaexperian.tt.omtrdc.net CNAME .
 seyfwl.interia.pl CNAME .
 *.seyfwl.interia.pl CNAME .
 sffirecu.actonservice.com CNAME .
@@ -22614,10 +22660,6 @@ sfr02.eulerian.net CNAME .
 *.sfr02.eulerian.net CNAME .
 sfr03.eulerian.net CNAME .
 *.sfr03.eulerian.net CNAME .
-sfr04.eulerian.net CNAME .
-*.sfr04.eulerian.net CNAME .
-sfr05.eulerian.net CNAME .
-*.sfr05.eulerian.net CNAME .
 sfr06.eulerian.net CNAME .
 *.sfr06.eulerian.net CNAME .
 sfr07.eulerian.net CNAME .
@@ -22632,12 +22674,12 @@ sfr11.eulerian.net CNAME .
 *.sfr11.eulerian.net CNAME .
 sfr12.eulerian.net CNAME .
 *.sfr12.eulerian.net CNAME .
-sfr13.eulerian.net CNAME .
-*.sfr13.eulerian.net CNAME .
 sfr14.eulerian.net CNAME .
 *.sfr14.eulerian.net CNAME .
 sfr15.eulerian.net CNAME .
 *.sfr15.eulerian.net CNAME .
+sfr16.eulerian.net CNAME .
+*.sfr16.eulerian.net CNAME .
 sfr17.eulerian.net CNAME .
 *.sfr17.eulerian.net CNAME .
 sfr18.eulerian.net CNAME .
@@ -22658,12 +22700,8 @@ sftp.actonservice.com CNAME .
 *.sftp.actonservice.com CNAME .
 sg01.eulerian.net CNAME .
 *.sg01.eulerian.net CNAME .
-sg02.eulerian.net CNAME .
-*.sg02.eulerian.net CNAME .
 sg03.eulerian.net CNAME .
 *.sg03.eulerian.net CNAME .
-sg04.eulerian.net CNAME .
-*.sg04.eulerian.net CNAME .
 sg.eulerian.com CNAME .
 *.sg.eulerian.com CNAME .
 sg.eulerian.eu CNAME .
@@ -22764,10 +22802,14 @@ skyitalia.hb.omtrdc.net CNAME .
 *.skyitalia.hb.omtrdc.net CNAME .
 s.lenovo.com CNAME .
 *.s.lenovo.com CNAME .
+smallable-com.eulerian.net CNAME .
+*.smallable-com.eulerian.net CNAME .
 smartbox.eulerian.net CNAME .
 *.smartbox.eulerian.net CNAME .
 smbhelp.altn.com CNAME .
 *.smbhelp.altn.com CNAME .
+smeasurement.nissan.ca CNAME .
+*.smeasurement.nissan.ca CNAME .
 sm.edweek.org CNAME .
 *.sm.edweek.org CNAME .
 smetric.4imprint.com CNAME .
@@ -22780,6 +22822,8 @@ smetric.olivegarden.com CNAME .
 *.smetric.olivegarden.com CNAME .
 smetrics.1800contacts.com CNAME .
 *.smetrics.1800contacts.com CNAME .
+smetrics1.experian.com CNAME .
+*.smetrics1.experian.com CNAME .
 smetrics.24hourfitness.com CNAME .
 *.smetrics.24hourfitness.com CNAME .
 smetrics2.kaiserpermanente.org CNAME .
@@ -22818,8 +22862,6 @@ smetrics.airmiles.ca CNAME .
 *.smetrics.airmiles.ca CNAME .
 smetrics.allianzlife.com CNAME .
 *.smetrics.allianzlife.com CNAME .
-smetrics.allstate.com CNAME .
-*.smetrics.allstate.com CNAME .
 smetrics.ally.com CNAME .
 *.smetrics.ally.com CNAME .
 smetrics.ambetterhealth.com CNAME .
@@ -22830,6 +22872,8 @@ smetrics.ancestry.com CNAME .
 *.smetrics.ancestry.com CNAME .
 smetrics.angi.com CNAME .
 *.smetrics.angi.com CNAME .
+smetrics.anntaylor.com CNAME .
+*.smetrics.anntaylor.com CNAME .
 smetrics.ansys.com CNAME .
 *.smetrics.ansys.com CNAME .
 smetrics.anthem.com CNAME .
@@ -22846,6 +22890,8 @@ smetrics.at.amtrak.com CNAME .
 *.smetrics.at.amtrak.com CNAME .
 smetrics.autodesk.com CNAME .
 *.smetrics.autodesk.com CNAME .
+smetrics.autonews.com CNAME .
+*.smetrics.autonews.com CNAME .
 smetrics.avalara.com CNAME .
 *.smetrics.avalara.com CNAME .
 smetrics.avianca.com CNAME .
@@ -22870,8 +22916,6 @@ smetrics.bbva.com.co CNAME .
 *.smetrics.bbva.com.co CNAME .
 smetrics.bbva.es CNAME .
 *.smetrics.bbva.es CNAME .
-smetrics.bbva.mx CNAME .
-*.smetrics.bbva.mx CNAME .
 smetrics.bbvanet.com.mx CNAME .
 *.smetrics.bbvanet.com.mx CNAME .
 smetrics.bbva.pe CNAME .
@@ -22930,8 +22974,6 @@ smetrics.carmax.com CNAME .
 *.smetrics.carmax.com CNAME .
 smetrics.carters.com CNAME .
 *.smetrics.carters.com CNAME .
-smetrics.casino.guru CNAME .
-*.smetrics.casino.guru CNAME .
 smetrics.casino.org CNAME .
 *.smetrics.casino.org CNAME .
 smetrics.casio.com CNAME .
@@ -22982,16 +23024,12 @@ smetrics.cnn.com CNAME .
 *.smetrics.cnn.com CNAME .
 smetrics.coca-cola.com CNAME .
 *.smetrics.coca-cola.com CNAME .
-smetrics.comenity.net CNAME .
-*.smetrics.comenity.net CNAME .
 smetrics.comms.westpac.co.nz CNAME .
 *.smetrics.comms.westpac.co.nz CNAME .
 smetrics.consumerreports.org CNAME .
 *.smetrics.consumerreports.org CNAME .
 smetrics.converse.com CNAME .
 *.smetrics.converse.com CNAME .
-smetrics.correos.es CNAME .
-*.smetrics.correos.es CNAME .
 smetrics.costco.com CNAME .
 *.smetrics.costco.com CNAME .
 smetrics.covers.com CNAME .
@@ -23042,8 +23080,6 @@ smetrics.ediblearrangements.com CNAME .
 *.smetrics.ediblearrangements.com CNAME .
 smetrics.editorialmanager.com CNAME .
 *.smetrics.editorialmanager.com CNAME .
-smetrics.elal.com CNAME .
-*.smetrics.elal.com CNAME .
 smetrics.element14.com CNAME .
 *.smetrics.element14.com CNAME .
 smetrics.elpais.com CNAME .
@@ -23096,8 +23132,6 @@ smetrics.ford.com CNAME .
 *.smetrics.ford.com CNAME .
 smetrics.foxbusiness.com CNAME .
 *.smetrics.foxbusiness.com CNAME .
-smetrics.foxnews.com CNAME .
-*.smetrics.foxnews.com CNAME .
 smetrics.fpl.com CNAME .
 *.smetrics.fpl.com CNAME .
 smetrics.frontier.com CNAME .
@@ -23134,6 +23168,8 @@ smetrics.harley-davidson.com CNAME .
 *.smetrics.harley-davidson.com CNAME .
 smetrics.hbr.org CNAME .
 *.smetrics.hbr.org CNAME .
+smetrics.hbsp.harvard.edu CNAME .
+*.smetrics.hbsp.harvard.edu CNAME .
 smetrics.hdfcbank.com CNAME .
 *.smetrics.hdfcbank.com CNAME .
 smetrics.h-dnet.com CNAME .
@@ -23190,8 +23226,8 @@ smetrics.jackson.com CNAME .
 *.smetrics.jackson.com CNAME .
 smetrics.jared.com CNAME .
 *.smetrics.jared.com CNAME .
-smetrics.jcb.co.jp CNAME .
-*.smetrics.jcb.co.jp CNAME .
+smetrics.jcpenney.com CNAME .
+*.smetrics.jcpenney.com CNAME .
 smetrics.jeep.com CNAME .
 *.smetrics.jeep.com CNAME .
 smetrics.jjill.com CNAME .
@@ -23266,8 +23302,6 @@ smetrics.maurices.com CNAME .
 *.smetrics.maurices.com CNAME .
 smetrics.maxicoffee.com CNAME .
 *.smetrics.maxicoffee.com CNAME .
-smetrics.maxicoffee.de CNAME .
-*.smetrics.maxicoffee.de CNAME .
 smetricsmaxoffer.carmax.com CNAME .
 *.smetricsmaxoffer.carmax.com CNAME .
 smetrics.mcafee.com CNAME .
@@ -23280,6 +23314,8 @@ smetrics.memberdeals.com CNAME .
 *.smetrics.memberdeals.com CNAME .
 smetrics.mercola.com CNAME .
 *.smetrics.mercola.com CNAME .
+smetrics.mercy.net CNAME .
+*.smetrics.mercy.net CNAME .
 smetrics.metrobyt-mobile.com CNAME .
 *.smetrics.metrobyt-mobile.com CNAME .
 smetrics.mgmresorts.com CNAME .
@@ -23310,8 +23346,6 @@ smetrics.myhealthtoolkit.com CNAME .
 *.smetrics.myhealthtoolkit.com CNAME .
 smetrics.myvue.com CNAME .
 *.smetrics.myvue.com CNAME .
-smetrics.nab.com.au CNAME .
-*.smetrics.nab.com.au CNAME .
 smetrics.napaonline.com CNAME .
 *.smetrics.napaonline.com CNAME .
 smetrics.napaprolink.com CNAME .
@@ -23368,6 +23402,8 @@ smetrics.pbteen.com CNAME .
 *.smetrics.pbteen.com CNAME .
 smetrics.penfed.org CNAME .
 *.smetrics.penfed.org CNAME .
+smetrics.petbarn.com.au CNAME .
+*.smetrics.petbarn.com.au CNAME .
 smetrics.petco.com CNAME .
 *.smetrics.petco.com CNAME .
 smetrics.plumbenefits.com CNAME .
@@ -23382,8 +23418,6 @@ smetrics.potterybarn.com CNAME .
 *.smetrics.potterybarn.com CNAME .
 smetrics.potterybarnkids.com CNAME .
 *.smetrics.potterybarnkids.com CNAME .
-smetrics.premierinn.com CNAME .
-*.smetrics.premierinn.com CNAME .
 smetrics.princess.com CNAME .
 *.smetrics.princess.com CNAME .
 smetrics.provincial.com CNAME .
@@ -23396,6 +23430,8 @@ smetrics.purchasingpower.com CNAME .
 *.smetrics.purchasingpower.com CNAME .
 smetrics.pwc.com CNAME .
 *.smetrics.pwc.com CNAME .
+smetrics.qatarairways.com CNAME .
+*.smetrics.qatarairways.com CNAME .
 smetrics.quill.com CNAME .
 *.smetrics.quill.com CNAME .
 smetrics.qvc.com CNAME .
@@ -23428,8 +23464,6 @@ smetrics.rate.com CNAME .
 *.smetrics.rate.com CNAME .
 smetrics.ray-ban.com CNAME .
 *.smetrics.ray-ban.com CNAME .
-smetrics.rcsmetrics.it CNAME .
-*.smetrics.rcsmetrics.it CNAME .
 smetrics.realcommercial.com.au CNAME .
 *.smetrics.realcommercial.com.au CNAME .
 smetrics.realestate.com.au CNAME .
@@ -23486,8 +23520,8 @@ smetrics.sharecare.com CNAME .
 *.smetrics.sharecare.com CNAME .
 smetrics.sierra.com CNAME .
 *.smetrics.sierra.com CNAME .
-smetrics.sisal.it CNAME .
-*.smetrics.sisal.it CNAME .
+smetrics.siriusxm.com CNAME .
+*.smetrics.siriusxm.com CNAME .
 smetrics.sky.com CNAME .
 *.smetrics.sky.com CNAME .
 smetrics.sky.it CNAME .
@@ -23512,6 +23546,8 @@ smetrics.stanfordchildrens.org CNAME .
 *.smetrics.stanfordchildrens.org CNAME .
 smetrics.stanfordhealthcare.org CNAME .
 *.smetrics.stanfordhealthcare.org CNAME .
+smetrics.staplesadvantage.com CNAME .
+*.smetrics.staplesadvantage.com CNAME .
 smetrics.staples.com CNAME .
 *.smetrics.staples.com CNAME .
 smetrics.statefarm.com CNAME .
@@ -23550,8 +23586,12 @@ smetrics.tarrantcounty.com CNAME .
 *.smetrics.tarrantcounty.com CNAME .
 smetrics.techcombank.com CNAME .
 *.smetrics.techcombank.com CNAME .
+smetrics.te.com CNAME .
+*.smetrics.te.com CNAME .
 smetrics.telegraph.co.uk CNAME .
 *.smetrics.telegraph.co.uk CNAME .
+smetrics.tesco.com CNAME .
+*.smetrics.tesco.com CNAME .
 smetrics.tfl.gov.uk CNAME .
 *.smetrics.tfl.gov.uk CNAME .
 smetrics.thewhitecompany.com CNAME .
@@ -23580,8 +23620,8 @@ smetrics.totalwine.com CNAME .
 *.smetrics.totalwine.com CNAME .
 smetrics.toyota.com CNAME .
 *.smetrics.toyota.com CNAME .
-smetrics.traderonline.com CNAME .
-*.smetrics.traderonline.com CNAME .
+smetrics.tractorsupply.com CNAME .
+*.smetrics.tractorsupply.com CNAME .
 smetrics.transitions.com CNAME .
 *.smetrics.transitions.com CNAME .
 smetrics.ttiinc.com CNAME .
@@ -23590,8 +23630,6 @@ smetrics.tudorwatch.com CNAME .
 *.smetrics.tudorwatch.com CNAME .
 smetricstur.www.svenskaspel.se CNAME .
 *.smetricstur.www.svenskaspel.se CNAME .
-smetrics.tv2.dk CNAME .
-*.smetrics.tv2.dk CNAME .
 smetrics.ubi.com CNAME .
 *.smetrics.ubi.com CNAME .
 smetrics.uhc.com CNAME .
@@ -23646,8 +23684,6 @@ smetrics.wixfilters.com CNAME .
 *.smetrics.wixfilters.com CNAME .
 smetrics.wmg.com CNAME .
 *.smetrics.wmg.com CNAME .
-smetrics.workingadvantage.com CNAME .
-*.smetrics.workingadvantage.com CNAME .
 smetrics.worldbank.org CNAME .
 *.smetrics.worldbank.org CNAME .
 smetrics.worldmarket.com CNAME .
@@ -23656,8 +23692,6 @@ smetrics.wyndhamhotels.com CNAME .
 *.smetrics.wyndhamhotels.com CNAME .
 smetrics.yola.com CNAME .
 *.smetrics.yola.com CNAME .
-smetrics.zales.com CNAME .
-*.smetrics.zales.com CNAME .
 smetric.trulia.com CNAME .
 *.smetric.trulia.com CNAME .
 s.metric.vodacom.co.za CNAME .
@@ -23674,6 +23708,8 @@ smodus.nike.com CNAME .
 *.smodus.nike.com CNAME .
 smon.congress.gov CNAME .
 *.smon.congress.gov CNAME .
+smon.loc.gov CNAME .
+*.smon.loc.gov CNAME .
 sm.stjude.org CNAME .
 *.sm.stjude.org CNAME .
 smtccv.loveholidays.com CNAME .
@@ -23738,8 +23774,6 @@ smtp.alexandria.bluehornet.com CNAME .
 *.smtp.alexandria.bluehornet.com CNAME .
 smtp.alexandroupolis.bluehornet.com CNAME .
 *.smtp.alexandroupolis.bluehornet.com CNAME .
-smtp.algona.bluehornet.com CNAME .
-*.smtp.algona.bluehornet.com CNAME .
 smtp.alhudaydah.bluehornet.com CNAME .
 *.smtp.alhudaydah.bluehornet.com CNAME .
 smtp.aliceville.bluehornet.com CNAME .
@@ -23842,6 +23876,8 @@ smtp.atoifi.bluehornet.com CNAME .
 *.smtp.atoifi.bluehornet.com CNAME .
 smtp.attawapiskat.bluehornet.com CNAME .
 *.smtp.attawapiskat.bluehornet.com CNAME .
+smtp.atwater.bluehornet.com CNAME .
+*.smtp.atwater.bluehornet.com CNAME .
 smtp.atyrau.bluehornet.com CNAME .
 *.smtp.atyrau.bluehornet.com CNAME .
 smtp.aurangabad.bluehornet.com CNAME .
@@ -23912,8 +23948,6 @@ smtp.bandung.bluehornet.com CNAME .
 *.smtp.bandung.bluehornet.com CNAME .
 smtp.bangalore.bluehornet.com CNAME .
 *.smtp.bangalore.bluehornet.com CNAME .
-smtp.bangassou.bluehornet.com CNAME .
-*.smtp.bangassou.bluehornet.com CNAME .
 smtp.bangda.bluehornet.com CNAME .
 *.smtp.bangda.bluehornet.com CNAME .
 smtp.bangor.bluehornet.com CNAME .
@@ -23952,8 +23986,6 @@ smtp.barinas.bluehornet.com CNAME .
 *.smtp.barinas.bluehornet.com CNAME .
 smtp.barisal.bluehornet.com CNAME .
 *.smtp.barisal.bluehornet.com CNAME .
-smtp.barnaul.bluehornet.com CNAME .
-*.smtp.barnaul.bluehornet.com CNAME .
 smtp.barnwell.bluehornet.com CNAME .
 *.smtp.barnwell.bluehornet.com CNAME .
 smtp.barquisimeto.bluehornet.com CNAME .
@@ -24126,6 +24158,8 @@ smtp.binghamton.bluehornet.com CNAME .
 *.smtp.binghamton.bluehornet.com CNAME .
 smtp.bintulu.bluehornet.com CNAME .
 *.smtp.bintulu.bluehornet.com CNAME .
+smtp.biraro.bluehornet.com CNAME .
+*.smtp.biraro.bluehornet.com CNAME .
 smtp.birchwood.bluehornet.com CNAME .
 *.smtp.birchwood.bluehornet.com CNAME .
 smtp.birdsville.bluehornet.com CNAME .
@@ -24208,8 +24242,6 @@ smtp.borregosprings.bluehornet.com CNAME .
 *.smtp.borregosprings.bluehornet.com CNAME .
 smtp.bossiercity.bluehornet.com CNAME .
 *.smtp.bossiercity.bluehornet.com CNAME .
-smtp.bost.bluehornet.com CNAME .
-*.smtp.bost.bluehornet.com CNAME .
 smtp.boundji.bluehornet.com CNAME .
 *.smtp.boundji.bluehornet.com CNAME .
 smtp.bountiful.bluehornet.com CNAME .
@@ -24410,6 +24442,8 @@ smtp.capegirardeau.bluehornet.com CNAME .
 *.smtp.capegirardeau.bluehornet.com CNAME .
 smtp.capelisburne.bluehornet.com CNAME .
 *.smtp.capelisburne.bluehornet.com CNAME .
+smtp.capenewenham.bluehornet.com CNAME .
+*.smtp.capenewenham.bluehornet.com CNAME .
 smtp.caperomanzof.bluehornet.com CNAME .
 *.smtp.caperomanzof.bluehornet.com CNAME .
 smtp.capskirring.bluehornet.com CNAME .
@@ -24488,8 +24522,6 @@ smtp.chandigarh.bluehornet.com CNAME .
 *.smtp.chandigarh.bluehornet.com CNAME .
 smtp.chandler.bluehornet.com CNAME .
 *.smtp.chandler.bluehornet.com CNAME .
-smtp.changchun.bluehornet.com CNAME .
-*.smtp.changchun.bluehornet.com CNAME .
 smtp.changi.bluehornet.com CNAME .
 *.smtp.changi.bluehornet.com CNAME .
 smtp.changsha.bluehornet.com CNAME .
@@ -24506,6 +24538,8 @@ smtp.chappell.bluehornet.com CNAME .
 *.smtp.chappell.bluehornet.com CNAME .
 smtp.chariton.bluehornet.com CNAME .
 *.smtp.chariton.bluehornet.com CNAME .
+smtp.charleroi.bluehornet.com CNAME .
+*.smtp.charleroi.bluehornet.com CNAME .
 smtp.charlescity.bluehornet.com CNAME .
 *.smtp.charlescity.bluehornet.com CNAME .
 smtp.charlevoix.bluehornet.com CNAME .
@@ -24534,6 +24568,8 @@ smtp.cherbourg.bluehornet.com CNAME .
 *.smtp.cherbourg.bluehornet.com CNAME .
 smtp.cherokee.bluehornet.com CNAME .
 *.smtp.cherokee.bluehornet.com CNAME .
+smtp.cherrypoint.bluehornet.com CNAME .
+*.smtp.cherrypoint.bluehornet.com CNAME .
 smtp.chesapeake.bluehornet.com CNAME .
 *.smtp.chesapeake.bluehornet.com CNAME .
 smtp.chester.bluehornet.com CNAME .
@@ -24554,8 +24590,6 @@ smtp.chicago.bluehornet.com CNAME .
 *.smtp.chicago.bluehornet.com CNAME .
 smtp.chichenitza.bluehornet.com CNAME .
 *.smtp.chichenitza.bluehornet.com CNAME .
-smtp.chickasha.bluehornet.com CNAME .
-*.smtp.chickasha.bluehornet.com CNAME .
 smtp.chiclayo.bluehornet.com CNAME .
 *.smtp.chiclayo.bluehornet.com CNAME .
 smtp.chico.bluehornet.com CNAME .
@@ -24628,6 +24662,8 @@ smtp.clinton.bluehornet.com CNAME .
 *.smtp.clinton.bluehornet.com CNAME .
 smtp.clintonville.bluehornet.com CNAME .
 *.smtp.clintonville.bluehornet.com CNAME .
+smtp.cloncurry.bluehornet.com CNAME .
+*.smtp.cloncurry.bluehornet.com CNAME .
 smtp.cloquet.bluehornet.com CNAME .
 *.smtp.cloquet.bluehornet.com CNAME .
 smtp.clovis.bluehornet.com CNAME .
@@ -24674,6 +24710,8 @@ smtp.contanza.bluehornet.com CNAME .
 *.smtp.contanza.bluehornet.com CNAME .
 smtp.conway.bluehornet.com CNAME .
 *.smtp.conway.bluehornet.com CNAME .
+smtp.cook.bluehornet.com CNAME .
+*.smtp.cook.bluehornet.com CNAME .
 smtp.cooktown.bluehornet.com CNAME .
 *.smtp.cooktown.bluehornet.com CNAME .
 smtp.coralharbour.bluehornet.com CNAME .
@@ -24936,6 +24974,8 @@ smtp.donmuang.bluehornet.com CNAME .
 *.smtp.donmuang.bluehornet.com CNAME .
 smtp.dortmund.bluehornet.com CNAME .
 *.smtp.dortmund.bluehornet.com CNAME .
+smtp.dorval.bluehornet.com CNAME .
+*.smtp.dorval.bluehornet.com CNAME .
 smtp.dothan.bluehornet.com CNAME .
 *.smtp.dothan.bluehornet.com CNAME .
 smtp.douala.bluehornet.com CNAME .
@@ -25058,6 +25098,8 @@ smtp.elbagre.bluehornet.com CNAME .
 *.smtp.elbagre.bluehornet.com CNAME .
 smtp.elborma.bluehornet.com CNAME .
 *.smtp.elborma.bluehornet.com CNAME .
+smtp.elcalafate.bluehornet.com CNAME .
+*.smtp.elcalafate.bluehornet.com CNAME .
 smtp.elcatey.bluehornet.com CNAME .
 *.smtp.elcatey.bluehornet.com CNAME .
 smtp.elcentro.bluehornet.com CNAME .
@@ -25122,8 +25164,6 @@ smtp.erigavo.bluehornet.com CNAME .
 *.smtp.erigavo.bluehornet.com CNAME .
 smtp.errol.bluehornet.com CNAME .
 *.smtp.errol.bluehornet.com CNAME .
-smtp.erwin.bluehornet.com CNAME .
-*.smtp.erwin.bluehornet.com CNAME .
 smtp.erzincan.bluehornet.com CNAME .
 *.smtp.erzincan.bluehornet.com CNAME .
 smtp.erzurum.bluehornet.com CNAME .
@@ -25134,6 +25174,8 @@ smtp.escanaba.bluehornet.com CNAME .
 *.smtp.escanaba.bluehornet.com CNAME .
 smtp.esperance.bluehornet.com CNAME .
 *.smtp.esperance.bluehornet.com CNAME .
+smtp.esquel.bluehornet.com CNAME .
+*.smtp.esquel.bluehornet.com CNAME .
 smtp.estherville.bluehornet.com CNAME .
 *.smtp.estherville.bluehornet.com CNAME .
 smtp.eufaula.bluehornet.com CNAME .
@@ -25200,6 +25242,8 @@ smtp.fayzabad.bluehornet.com CNAME .
 *.smtp.fayzabad.bluehornet.com CNAME .
 smtp.fentress.bluehornet.com CNAME .
 *.smtp.fentress.bluehornet.com CNAME .
+smtp.fergusfalls.bluehornet.com CNAME .
+*.smtp.fergusfalls.bluehornet.com CNAME .
 smtp.fernandodenoronha.bluehornet.com CNAME .
 *.smtp.fernandodenoronha.bluehornet.com CNAME .
 smtp.ferryreach.bluehornet.com CNAME .
@@ -25306,8 +25350,6 @@ smtp.fortsumner.bluehornet.com CNAME .
 *.smtp.fortsumner.bluehornet.com CNAME .
 smtp.fortuna.bluehornet.com CNAME .
 *.smtp.fortuna.bluehornet.com CNAME .
-smtp.fortwaltonbeach.bluehornet.com CNAME .
-*.smtp.fortwaltonbeach.bluehornet.com CNAME .
 smtp.fortwayne.bluehornet.com CNAME .
 *.smtp.fortwayne.bluehornet.com CNAME .
 smtp.fortworth.bluehornet.com CNAME .
@@ -25426,6 +25468,8 @@ smtp.giddings.bluehornet.com CNAME .
 *.smtp.giddings.bluehornet.com CNAME .
 smtp.gilabend.bluehornet.com CNAME .
 *.smtp.gilabend.bluehornet.com CNAME .
+smtp.gillam.bluehornet.com CNAME .
+*.smtp.gillam.bluehornet.com CNAME .
 smtp.gillette.bluehornet.com CNAME .
 *.smtp.gillette.bluehornet.com CNAME .
 smtp.gilmer.bluehornet.com CNAME .
@@ -25458,8 +25502,6 @@ smtp.goderich.bluehornet.com CNAME .
 *.smtp.goderich.bluehornet.com CNAME .
 smtp.goldsboro.bluehornet.com CNAME .
 *.smtp.goldsboro.bluehornet.com CNAME .
-smtp.golfito.bluehornet.com CNAME .
-*.smtp.golfito.bluehornet.com CNAME .
 smtp.gooding.bluehornet.com CNAME .
 *.smtp.gooding.bluehornet.com CNAME .
 smtp.goodland.bluehornet.com CNAME .
@@ -25516,6 +25558,8 @@ smtp.greatbarrington.bluehornet.com CNAME .
 *.smtp.greatbarrington.bluehornet.com CNAME .
 smtp.greatbend.bluehornet.com CNAME .
 *.smtp.greatbend.bluehornet.com CNAME .
+smtp.greatfalls.bluehornet.com CNAME .
+*.smtp.greatfalls.bluehornet.com CNAME .
 smtp.greeley.bluehornet.com CNAME .
 *.smtp.greeley.bluehornet.com CNAME .
 smtp.greenbay.bluehornet.com CNAME .
@@ -25544,8 +25588,6 @@ smtp.grove.bluehornet.com CNAME .
 *.smtp.grove.bluehornet.com CNAME .
 smtp.grovedale.bluehornet.com CNAME .
 *.smtp.grovedale.bluehornet.com CNAME .
-smtp.grundy.bluehornet.com CNAME .
-*.smtp.grundy.bluehornet.com CNAME .
 smtp.guadalajara.bluehornet.com CNAME .
 *.smtp.guadalajara.bluehornet.com CNAME .
 smtp.guadalcanalisland.bluehornet.com CNAME .
@@ -25696,8 +25738,6 @@ smtp.heraklion.bluehornet.com CNAME .
 *.smtp.heraklion.bluehornet.com CNAME .
 smtp.herat.bluehornet.com CNAME .
 *.smtp.herat.bluehornet.com CNAME .
-smtp.hereford.bluehornet.com CNAME .
-*.smtp.hereford.bluehornet.com CNAME .
 smtp.herington.bluehornet.com CNAME .
 *.smtp.herington.bluehornet.com CNAME .
 smtp.herlong.bluehornet.com CNAME .
@@ -25754,14 +25794,14 @@ smtp.homerville.bluehornet.com CNAME .
 *.smtp.homerville.bluehornet.com CNAME .
 smtp.homestead.bluehornet.com CNAME .
 *.smtp.homestead.bluehornet.com CNAME .
-smtp.hondo.bluehornet.com CNAME .
-*.smtp.hondo.bluehornet.com CNAME .
 smtp.honolulu.bluehornet.com CNAME .
 *.smtp.honolulu.bluehornet.com CNAME .
 smtp.hoonah.bluehornet.com CNAME .
 *.smtp.hoonah.bluehornet.com CNAME .
 smtp.hooperbay.bluehornet.com CNAME .
 *.smtp.hooperbay.bluehornet.com CNAME .
+smtp.hopkinsville.bluehornet.com CNAME .
+*.smtp.hopkinsville.bluehornet.com CNAME .
 smtp.hoquiam.bluehornet.com CNAME .
 *.smtp.hoquiam.bluehornet.com CNAME .
 smtp.hotsprings.bluehornet.com CNAME .
@@ -25786,8 +25826,6 @@ smtp.hugoton.bluehornet.com CNAME .
 *.smtp.hugoton.bluehornet.com CNAME .
 smtp.huntingburg.bluehornet.com CNAME .
 *.smtp.huntingburg.bluehornet.com CNAME .
-smtp.huntington.bluehornet.com CNAME .
-*.smtp.huntington.bluehornet.com CNAME .
 smtp.huntsville.bluehornet.com CNAME .
 *.smtp.huntsville.bluehornet.com CNAME .
 smtp.hurghada.bluehornet.com CNAME .
@@ -26102,8 +26140,6 @@ smtp.keshod.bluehornet.com CNAME .
 *.smtp.keshod.bluehornet.com CNAME .
 smtp.ketchikan.bluehornet.com CNAME .
 *.smtp.ketchikan.bluehornet.com CNAME .
-smtp.kewanee.bluehornet.com CNAME .
-*.smtp.kewanee.bluehornet.com CNAME .
 smtp.keywest.bluehornet.com CNAME .
 *.smtp.keywest.bluehornet.com CNAME .
 smtp.khabarovsk.bluehornet.com CNAME .
@@ -26188,8 +26224,6 @@ smtp.kotabharu.bluehornet.com CNAME .
 *.smtp.kotabharu.bluehornet.com CNAME .
 smtp.kotakinabalu.bluehornet.com CNAME .
 *.smtp.kotakinabalu.bluehornet.com CNAME .
-smtp.koyuk.bluehornet.com CNAME .
-*.smtp.koyuk.bluehornet.com CNAME .
 smtp.kozani.bluehornet.com CNAME .
 *.smtp.kozani.bluehornet.com CNAME .
 smtp.krasnodar.bluehornet.com CNAME .
@@ -26232,8 +26266,6 @@ smtp.kyzylorda.bluehornet.com CNAME .
 *.smtp.kyzylorda.bluehornet.com CNAME .
 smtp.laconia.bluehornet.com CNAME .
 *.smtp.laconia.bluehornet.com CNAME .
-smtp.lacrosse.bluehornet.com CNAME .
-*.smtp.lacrosse.bluehornet.com CNAME .
 smtp.ladysmith.bluehornet.com CNAME .
 *.smtp.ladysmith.bluehornet.com CNAME .
 smtp.lae.bluehornet.com CNAME .
@@ -26280,8 +26312,6 @@ smtp.lamoni.bluehornet.com CNAME .
 *.smtp.lamoni.bluehornet.com CNAME .
 smtp.lampasas.bluehornet.com CNAME .
 *.smtp.lampasas.bluehornet.com CNAME .
-smtp.lampedusa.bluehornet.com CNAME .
-*.smtp.lampedusa.bluehornet.com CNAME .
 smtp.lanaicity.bluehornet.com CNAME .
 *.smtp.lanaicity.bluehornet.com CNAME .
 smtp.lancaster.bluehornet.com CNAME .
@@ -26474,6 +26504,8 @@ smtp.lusk.bluehornet.com CNAME .
 *.smtp.lusk.bluehornet.com CNAME .
 smtp.luverne.bluehornet.com CNAME .
 *.smtp.luverne.bluehornet.com CNAME .
+smtp.luxor.bluehornet.com CNAME .
+*.smtp.luxor.bluehornet.com CNAME .
 smtp.luzonisland.bluehornet.com CNAME .
 *.smtp.luzonisland.bluehornet.com CNAME .
 smtp.lviv.bluehornet.com CNAME .
@@ -26484,8 +26516,6 @@ smtp.lyon.bluehornet.com CNAME .
 *.smtp.lyon.bluehornet.com CNAME .
 smtp.lyons.bluehornet.com CNAME .
 *.smtp.lyons.bluehornet.com CNAME .
-smtp.maastricht.bluehornet.com CNAME .
-*.smtp.maastricht.bluehornet.com CNAME .
 smtp.machias.bluehornet.com CNAME .
 *.smtp.machias.bluehornet.com CNAME .
 smtp.mackay.bluehornet.com CNAME .
@@ -26634,6 +26664,8 @@ smtp.matagami.bluehornet.com CNAME .
 *.smtp.matagami.bluehornet.com CNAME .
 smtp.matam.bluehornet.com CNAME .
 *.smtp.matam.bluehornet.com CNAME .
+smtp.matamoros.bluehornet.com CNAME .
+*.smtp.matamoros.bluehornet.com CNAME .
 smtp.matane.bluehornet.com CNAME .
 *.smtp.matane.bluehornet.com CNAME .
 smtp.maxchessis.bluehornet.com CNAME .
@@ -26900,8 +26932,6 @@ smtp.mulhouse.bluehornet.com CNAME .
 *.smtp.mulhouse.bluehornet.com CNAME .
 smtp.mullen.bluehornet.com CNAME .
 *.smtp.mullen.bluehornet.com CNAME .
-smtp.multan.bluehornet.com CNAME .
-*.smtp.multan.bluehornet.com CNAME .
 smtp.mumbai.bluehornet.com CNAME .
 *.smtp.mumbai.bluehornet.com CNAME .
 smtp.muncie.bluehornet.com CNAME .
@@ -27172,8 +27202,6 @@ smtp.parkfalls.bluehornet.com CNAME .
 *.smtp.parkfalls.bluehornet.com CNAME .
 smtp.parsons.bluehornet.com CNAME .
 *.smtp.parsons.bluehornet.com CNAME .
-smtp.pascagoula.bluehornet.com CNAME .
-*.smtp.pascagoula.bluehornet.com CNAME .
 smtp.pathankot.bluehornet.com CNAME .
 *.smtp.pathankot.bluehornet.com CNAME .
 smtp.patterson.bluehornet.com CNAME .
@@ -27244,6 +27272,8 @@ smtp.pocahontas.bluehornet.com CNAME .
 *.smtp.pocahontas.bluehornet.com CNAME .
 smtp.pocatello.bluehornet.com CNAME .
 *.smtp.pocatello.bluehornet.com CNAME .
+smtp.pointmugu.bluehornet.com CNAME .
+*.smtp.pointmugu.bluehornet.com CNAME .
 smtp.pontiac.bluehornet.com CNAME .
 *.smtp.pontiac.bluehornet.com CNAME .
 smtp.poplarbluff.bluehornet.com CNAME .
@@ -27268,6 +27298,8 @@ smtp.porthuron.bluehornet.com CNAME .
 *.smtp.porthuron.bluehornet.com CNAME .
 smtp.portisabel.bluehornet.com CNAME .
 *.smtp.portisabel.bluehornet.com CNAME .
+smtp.portlavaca.bluehornet.com CNAME .
+*.smtp.portlavaca.bluehornet.com CNAME .
 smtp.portoseguro.bluehornet.com CNAME .
 *.smtp.portoseguro.bluehornet.com CNAME .
 smtp.portovelho.bluehornet.com CNAME .
@@ -27330,6 +27362,8 @@ smtp.ranchomurieta.bluehornet.com CNAME .
 *.smtp.ranchomurieta.bluehornet.com CNAME .
 smtp.rasalkhaimah.bluehornet.com CNAME .
 *.smtp.rasalkhaimah.bluehornet.com CNAME .
+smtp.ratmalana.bluehornet.com CNAME .
+*.smtp.ratmalana.bluehornet.com CNAME .
 smtp.raton.bluehornet.com CNAME .
 *.smtp.raton.bluehornet.com CNAME .
 smtp.rawalpindi.bluehornet.com CNAME .
@@ -27562,6 +27596,8 @@ smtp.saultstemarie.bluehornet.com CNAME .
 *.smtp.saultstemarie.bluehornet.com CNAME .
 smtp.savanna.bluehornet.com CNAME .
 *.smtp.savanna.bluehornet.com CNAME .
+smtp.savannah.bluehornet.com CNAME .
+*.smtp.savannah.bluehornet.com CNAME .
 smtp.savoonga.bluehornet.com CNAME .
 *.smtp.savoonga.bluehornet.com CNAME .
 smtp.savoy.bluehornet.com CNAME .
@@ -27586,6 +27622,8 @@ smtp.seattle.bluehornet.com CNAME .
 *.smtp.seattle.bluehornet.com CNAME .
 smtp.sebring.bluehornet.com CNAME .
 *.smtp.sebring.bluehornet.com CNAME .
+smtp.sedalia.bluehornet.com CNAME .
+*.smtp.sedalia.bluehornet.com CNAME .
 smtp.sedona.bluehornet.com CNAME .
 *.smtp.sedona.bluehornet.com CNAME .
 smtp.seguin.bluehornet.com CNAME .
@@ -27750,6 +27788,8 @@ smtp.sparta.bluehornet.com CNAME .
 *.smtp.sparta.bluehornet.com CNAME .
 smtp.spartanburg.bluehornet.com CNAME .
 *.smtp.spartanburg.bluehornet.com CNAME .
+smtp.spearfish.bluehornet.com CNAME .
+*.smtp.spearfish.bluehornet.com CNAME .
 smtp.spencer.bluehornet.com CNAME .
 *.smtp.spencer.bluehornet.com CNAME .
 smtp.split.bluehornet.com CNAME .
@@ -27808,6 +27848,8 @@ smtp.sturgeonbay.bluehornet.com CNAME .
 *.smtp.sturgeonbay.bluehornet.com CNAME .
 smtp.sturgis.bluehornet.com CNAME .
 *.smtp.sturgis.bluehornet.com CNAME .
+smtp.stuttgart.bluehornet.com CNAME .
+*.smtp.stuttgart.bluehornet.com CNAME .
 smtp.suceava.bluehornet.com CNAME .
 *.smtp.suceava.bluehornet.com CNAME .
 smtp.sucre.bluehornet.com CNAME .
@@ -27878,8 +27920,6 @@ smtp.tahnetapasslodge.bluehornet.com CNAME .
 *.smtp.tahnetapasslodge.bluehornet.com CNAME .
 smtp.taipeicity.bluehornet.com CNAME .
 *.smtp.taipeicity.bluehornet.com CNAME .
-smtp.talladega.bluehornet.com CNAME .
-*.smtp.talladega.bluehornet.com CNAME .
 smtp.tallulah.bluehornet.com CNAME .
 *.smtp.tallulah.bluehornet.com CNAME .
 smtp.taloqan.bluehornet.com CNAME .
@@ -27898,6 +27938,8 @@ smtp.taos.bluehornet.com CNAME .
 *.smtp.taos.bluehornet.com CNAME .
 smtp.taoyuancounty.bluehornet.com CNAME .
 *.smtp.taoyuancounty.bluehornet.com CNAME .
+smtp.tapachula.bluehornet.com CNAME .
+*.smtp.tapachula.bluehornet.com CNAME .
 smtp.taraz.bluehornet.com CNAME .
 *.smtp.taraz.bluehornet.com CNAME .
 smtp.tarboro.bluehornet.com CNAME .
@@ -27914,8 +27956,6 @@ smtp.temuco.bluehornet.com CNAME .
 *.smtp.temuco.bluehornet.com CNAME .
 smtp.terrace.bluehornet.com CNAME .
 *.smtp.terrace.bluehornet.com CNAME .
-smtp.terrehaute.bluehornet.com CNAME .
-*.smtp.terrehaute.bluehornet.com CNAME .
 smtp.teslin.bluehornet.com CNAME .
 *.smtp.teslin.bluehornet.com CNAME .
 smtp.teterboro.bluehornet.com CNAME .
@@ -28016,8 +28056,6 @@ smtp.virginiabeach.bluehornet.com CNAME .
 *.smtp.virginiabeach.bluehornet.com CNAME .
 smtp.visalia.bluehornet.com CNAME .
 *.smtp.visalia.bluehornet.com CNAME .
-smtp.vojens.bluehornet.com CNAME .
-*.smtp.vojens.bluehornet.com CNAME .
 smtp.wabash.bluehornet.com CNAME .
 *.smtp.wabash.bluehornet.com CNAME .
 smtp.waggawagga.bluehornet.com CNAME .
@@ -28058,8 +28096,6 @@ smtp.wauseon.bluehornet.com CNAME .
 *.smtp.wauseon.bluehornet.com CNAME .
 smtp.waverly.bluehornet.com CNAME .
 *.smtp.waverly.bluehornet.com CNAME .
-smtp.waycross.bluehornet.com CNAME .
-*.smtp.waycross.bluehornet.com CNAME .
 smtp.wayne.bluehornet.com CNAME .
 *.smtp.wayne.bluehornet.com CNAME .
 smtp.waynesboro.bluehornet.com CNAME .
@@ -28072,8 +28108,6 @@ smtp.wells.bluehornet.com CNAME .
 *.smtp.wells.bluehornet.com CNAME .
 smtp.wellsville.bluehornet.com CNAME .
 *.smtp.wellsville.bluehornet.com CNAME .
-smtp.wenatchee.bluehornet.com CNAME .
-*.smtp.wenatchee.bluehornet.com CNAME .
 smtp.wendover.bluehornet.com CNAME .
 *.smtp.wendover.bluehornet.com CNAME .
 smtp.westbend.bluehornet.com CNAME .
@@ -28098,6 +28132,8 @@ smtp.westpoint.bluehornet.com CNAME .
 *.smtp.westpoint.bluehornet.com CNAME .
 smtp.westport.bluehornet.com CNAME .
 *.smtp.westport.bluehornet.com CNAME .
+smtp.westwyalong.bluehornet.com CNAME .
+*.smtp.westwyalong.bluehornet.com CNAME .
 smtp.westyorkshire.bluehornet.com CNAME .
 *.smtp.westyorkshire.bluehornet.com CNAME .
 smtp.wheatland.bluehornet.com CNAME .
@@ -28146,8 +28182,6 @@ smtp.wink.bluehornet.com CNAME .
 *.smtp.wink.bluehornet.com CNAME .
 smtp.winner.bluehornet.com CNAME .
 *.smtp.winner.bluehornet.com CNAME .
-smtp.winnsboro.bluehornet.com CNAME .
-*.smtp.winnsboro.bluehornet.com CNAME .
 smtp.winslow.bluehornet.com CNAME .
 *.smtp.winslow.bluehornet.com CNAME .
 smtp.winterhaven.bluehornet.com CNAME .
@@ -28192,14 +28226,14 @@ smtp.zaragoza.bluehornet.com CNAME .
 *.smtp.zaragoza.bluehornet.com CNAME .
 smtp.zhengzhou.bluehornet.com CNAME .
 *.smtp.zhengzhou.bluehornet.com CNAME .
+smtp.zhezkazgan.bluehornet.com CNAME .
+*.smtp.zhezkazgan.bluehornet.com CNAME .
 smtp.zielonagora.bluehornet.com CNAME .
 *.smtp.zielonagora.bluehornet.com CNAME .
 smtp.ziguinchor.bluehornet.com CNAME .
 *.smtp.ziguinchor.bluehornet.com CNAME .
 smtp.zinder.bluehornet.com CNAME .
 *.smtp.zinder.bluehornet.com CNAME .
-smtp.zunipueblo.bluehornet.com CNAME .
-*.smtp.zunipueblo.bluehornet.com CNAME .
 smtx.belfius.be CNAME .
 *.smtx.belfius.be CNAME .
 sncf.eulerian.net CNAME .
@@ -28348,6 +28382,8 @@ sportscheck01.wt-eu02.net CNAME .
 *.sportscheck01.wt-eu02.net CNAME .
 sportscheckde01.wt-eu02.net CNAME .
 *.sportscheckde01.wt-eu02.net CNAME .
+springergmbh01.webtrekk.net CNAME .
+*.springergmbh01.webtrekk.net CNAME .
 srepdata.wausaudailyherald.com CNAME .
 *.srepdata.wausaudailyherald.com CNAME .
 srgssr01.wt-eu02.net CNAME .
@@ -28358,8 +28394,8 @@ ssa.eurosport.com CNAME .
 *.ssa.eurosport.com CNAME .
 ssa.eurosport.de CNAME .
 *.ssa.eurosport.de CNAME .
-ssa.eurosport.fr CNAME .
-*.ssa.eurosport.fr CNAME .
+ssa.eurosport.it CNAME .
+*.ssa.eurosport.it CNAME .
 ssa.eurosport.pl CNAME .
 *.ssa.eurosport.pl CNAME .
 ssa.food.com CNAME .
@@ -28412,6 +28448,8 @@ sslstats.canadapost.ca CNAME .
 *.sslstats.canadapost.ca CNAME .
 ssltest.webtrekk.net CNAME .
 *.ssltest.webtrekk.net CNAME .
+ssltest.wt-eu02.net CNAME .
+*.ssltest.wt-eu02.net CNAME .
 sslwidget.criteo.com CNAME .
 *.sslwidget.criteo.com CNAME .
 ssp-ads.da1.us.criteo.com CNAME .
@@ -28420,6 +28458,8 @@ ssp-ads.fr3.eu.criteo.com CNAME .
 *.ssp-ads.fr3.eu.criteo.com CNAME .
 ssp-ads.jp2.as.criteo.com CNAME .
 *.ssp-ads.jp2.as.criteo.com CNAME .
+ssp-ads.nl3.eu.criteo.com CNAME .
+*.ssp-ads.nl3.eu.criteo.com CNAME .
 ssp-ads.sg1.as.criteo.com CNAME .
 *.ssp-ads.sg1.as.criteo.com CNAME .
 ssp-ads.us5.us.criteo.com CNAME .
@@ -28432,8 +28472,6 @@ sstat.ncl.com CNAME .
 *.sstat.ncl.com CNAME .
 sstats.aatbs.com CNAME .
 *.sstats.aatbs.com CNAME .
-sstats.adobe.com CNAME .
-*.sstats.adobe.com CNAME .
 sstats.americafirst.com CNAME .
 *.sstats.americafirst.com CNAME .
 sstats.bitdefender.com CNAME .
@@ -28484,6 +28522,8 @@ starget.huntington.com CNAME .
 *.starget.huntington.com CNAME .
 starget.mathworks.com CNAME .
 *.starget.mathworks.com CNAME .
+starget.morganstanley.com CNAME .
+*.starget.morganstanley.com CNAME .
 starget.optum.com CNAME .
 *.starget.optum.com CNAME .
 starget.panerabread.com CNAME .
@@ -28496,6 +28536,8 @@ starget.uhc.com CNAME .
 *.starget.uhc.com CNAME .
 starget.westjet.com CNAME .
 *.starget.westjet.com CNAME .
+starget.workingadvantage.com CNAME .
+*.starget.workingadvantage.com CNAME .
 start.ecornell.cornell.edu CNAME .
 *.start.ecornell.cornell.edu CNAME .
 startrekk.flaconi.de CNAME .
@@ -28514,6 +28556,8 @@ static.eu.criteo.net CNAME .
 *.static.eu.criteo.net CNAME .
 stats.4travel.jp CNAME .
 *.stats.4travel.jp CNAME .
+stats.adobe.com CNAME .
+*.stats.adobe.com CNAME .
 stats.agl.com.au CNAME .
 *.stats.agl.com.au CNAME .
 stats.americafirst.com CNAME .
@@ -28598,6 +28642,8 @@ success.vertigis.com CNAME .
 *.success.vertigis.com CNAME .
 sucmetrics.unicreditgroup.eu CNAME .
 *.sucmetrics.unicreditgroup.eu CNAME .
+sucmetrics.unicredit.it CNAME .
+*.sucmetrics.unicredit.it CNAME .
 suite.webtrekk.com CNAME .
 *.suite.webtrekk.com CNAME .
 sumitomomitsuicard.tt.omtrdc.net CNAME .
@@ -28646,12 +28692,12 @@ swa.tjmaxx.tjx.com CNAME .
 *.swa.tjmaxx.tjx.com CNAME .
 sw.broadcom.com CNAME .
 *.sw.broadcom.com CNAME .
+swebanalytics.acs.org CNAME .
+*.swebanalytics.acs.org CNAME .
 swebmetrics.ok.gov CNAME .
 *.swebmetrics.ok.gov CNAME .
 swebmetrics.oklahoma.gov CNAME .
 *.swebmetrics.oklahoma.gov CNAME .
-swebmetrics.zebra.com CNAME .
-*.swebmetrics.zebra.com CNAME .
 swebreports.nature.org CNAME .
 *.swebreports.nature.org CNAME .
 swebstats.americanbar.org CNAME .
@@ -28668,6 +28714,8 @@ sxjfhh.freep.com CNAME .
 *.sxjfhh.freep.com CNAME .
 sxjfhh.pnj.com CNAME .
 *.sxjfhh.pnj.com CNAME .
+sxjfhh.usatoday.com CNAME .
+*.sxjfhh.usatoday.com CNAME .
 sxmxpm.nectarsleep.com CNAME .
 *.sxmxpm.nectarsleep.com CNAME .
 sxps.groupeonet.com CNAME .
@@ -28736,6 +28784,8 @@ target.jeep.com CNAME .
 *.target.jeep.com CNAME .
 target.key.com CNAME .
 *.target.key.com CNAME .
+targetlr.adobe.com CNAME .
+*.targetlr.adobe.com CNAME .
 target.marlboro.com CNAME .
 *.target.marlboro.com CNAME .
 target.microchip.com CNAME .
@@ -28774,6 +28824,8 @@ targetsecure.kohler.com CNAME .
 *.targetsecure.kohler.com CNAME .
 target.swinburne.edu.au CNAME .
 *.target.swinburne.edu.au CNAME .
+target.totalwine.com CNAME .
+*.target.totalwine.com CNAME .
 target-us.samsung.com CNAME .
 *.target-us.samsung.com CNAME .
 target.veeam.com CNAME .
@@ -28800,12 +28852,8 @@ tdep.suncamp.be CNAME .
 *.tdep.suncamp.be CNAME .
 tdep.suncamp.ch CNAME .
 *.tdep.suncamp.ch CNAME .
-tdep.suncamp.co.uk CNAME .
-*.tdep.suncamp.co.uk CNAME .
 tdep.suncamp.de CNAME .
 *.tdep.suncamp.de CNAME .
-tdep.suncamp.fr CNAME .
-*.tdep.suncamp.fr CNAME .
 tdep.suncamp.it CNAME .
 *.tdep.suncamp.it CNAME .
 tdep.suncamp.nl CNAME .
@@ -28824,6 +28872,8 @@ teams.yovu.ca CNAME .
 *.teams.yovu.ca CNAME .
 techmarketingdemos.tt.omtrdc.net CNAME .
 *.techmarketingdemos.tt.omtrdc.net CNAME .
+telecolumbus01.webtrekk.net CNAME .
+*.telecolumbus01.webtrekk.net CNAME .
 telecomitaliamedia01.webtrekk.net CNAME .
 *.telecomitaliamedia01.webtrekk.net CNAME .
 telecomitalia.tt.omtrdc.net CNAME .
@@ -28832,8 +28882,8 @@ telekom01.webtrekk.net CNAME .
 *.telekom01.webtrekk.net CNAME .
 telekom02.webtrekk.net CNAME .
 *.telekom02.webtrekk.net CNAME .
-telemetry.commonspirit.org CNAME .
-*.telemetry.commonspirit.org CNAME .
+telemetry.navispherecarrier.com CNAME .
+*.telemetry.navispherecarrier.com CNAME .
 telemetry.novomedlink.com CNAME .
 *.telemetry.novomedlink.com CNAME .
 telemetry.sentara.com CNAME .
@@ -28868,6 +28918,8 @@ text.mitarbeiterangebote.de CNAME .
 *.text.mitarbeiterangebote.de CNAME .
 tfb1.usinestreet.fr CNAME .
 *.tfb1.usinestreet.fr CNAME .
+t.festo.com CNAME .
+*.t.festo.com CNAME .
 tgt.maep.ibm.com CNAME .
 *.tgt.maep.ibm.com CNAME .
 tgv-europe-com.eulerian.net CNAME .
@@ -28878,10 +28930,6 @@ tgv-europe-nl.eulerian.net CNAME .
 *.tgv-europe-nl.eulerian.net CNAME .
 thalasseo.eulerian.net CNAME .
 *.thalasseo.eulerian.net CNAME .
-thaliaat02.webtrekk.net CNAME .
-*.thaliaat02.webtrekk.net CNAME .
-thaliach02.webtrekk.net CNAME .
-*.thaliach02.webtrekk.net CNAME .
 thaliade02.webtrekk.net CNAME .
 *.thaliade02.webtrekk.net CNAME .
 theamericannationalr.tt.omtrdc.net CNAME .
@@ -28906,8 +28954,6 @@ tiffanyandcompany.tt.omtrdc.net CNAME .
 *.tiffanyandcompany.tt.omtrdc.net CNAME .
 tipp01.webtrekk.net CNAME .
 *.tipp01.webtrekk.net CNAME .
-tippcom01.webtrekk.net CNAME .
-*.tippcom01.webtrekk.net CNAME .
 tirerack.tt.omtrdc.net CNAME .
 *.tirerack.tt.omtrdc.net CNAME .
 tiscaliadv01.webtrekk.net CNAME .
@@ -28940,6 +28986,8 @@ t-locasun-co.uk.eulerian.net CNAME .
 *.t-locasun-co.uk.eulerian.net CNAME .
 t-locasun-de.eulerian.net CNAME .
 *.t-locasun-de.eulerian.net CNAME .
+t-locasun-es.eulerian.net CNAME .
+*.t-locasun-es.eulerian.net CNAME .
 t-locasun-fr.eulerian.net CNAME .
 *.t-locasun-fr.eulerian.net CNAME .
 t-locasun-it.eulerian.net CNAME .
@@ -28954,20 +29002,18 @@ tm.urssaf.fr CNAME .
 *.tm.urssaf.fr CNAME .
 tniujy.natura.com.br CNAME .
 *.tniujy.natura.com.br CNAME .
-tokyo.criteo.com CNAME .
-*.tokyo.criteo.com CNAME .
-tommybahamagroupinc.tt.omtrdc.net CNAME .
-*.tommybahamagroupinc.tt.omtrdc.net CNAME .
+tollabox01.webtrekk.net CNAME .
+*.tollabox01.webtrekk.net CNAME .
 toner-fr.eulerian.net CNAME .
 *.toner-fr.eulerian.net CNAME .
 tool-fitness.eulerian.net CNAME .
 *.tool-fitness.eulerian.net CNAME .
-torviajes-com.eulerian.net CNAME .
-*.torviajes-com.eulerian.net CNAME .
 to.spotify.com CNAME .
 *.to.spotify.com CNAME .
 tourismnz.tt.omtrdc.net CNAME .
 *.tourismnz.tt.omtrdc.net CNAME .
+tourism.visitorlando.com CNAME .
+*.tourism.visitorlando.com CNAME .
 toyotaeurope.tt.omtrdc.net CNAME .
 *.toyotaeurope.tt.omtrdc.net CNAME .
 toyotafinancialservi.tt.omtrdc.net CNAME .
@@ -28986,8 +29032,6 @@ tracking.adp.com CNAME .
 *.tracking.adp.com CNAME .
 tracking.care.muschealth.org CNAME .
 *.tracking.care.muschealth.org CNAME .
-tracking.clarivate.com CNAME .
-*.tracking.clarivate.com CNAME .
 tracking.connect.nicklaushealth.org CNAME .
 *.tracking.connect.nicklaushealth.org CNAME .
 tracking.go.onshape.com CNAME .
@@ -29016,8 +29060,6 @@ tracking-secure.csob.cz CNAME .
 *.tracking-secure.csob.cz CNAME .
 tracking.umbrella.com CNAME .
 *.tracking.umbrella.com CNAME .
-tracking.visma.no CNAME .
-*.tracking.visma.no CNAME .
 track.iol.it CNAME .
 *.track.iol.it CNAME .
 track.webtrekk.net CNAME .
@@ -29070,8 +29112,6 @@ tr.netsalesmedia.pl CNAME .
 *.tr.netsalesmedia.pl CNAME .
 tr.news.eureden.com CNAME .
 *.tr.news.eureden.com CNAME .
-tropo01.webtrekk.net CNAME .
-*.tropo01.webtrekk.net CNAME .
 troweprice.tt.omtrdc.net CNAME .
 *.troweprice.tt.omtrdc.net CNAME .
 tr.partenaire.groupe-vyv.fr CNAME .
@@ -29084,8 +29124,6 @@ t-systems01.webtrekk.net CNAME .
 *.t-systems01.webtrekk.net CNAME .
 ttmetrics.faz.net CNAME .
 *.ttmetrics.faz.net CNAME .
-ttmetrics.jcpenney.com CNAME .
-*.ttmetrics.jcpenney.com CNAME .
 tt.ubs.com CNAME .
 *.tt.ubs.com CNAME .
 tuevrheinland01.wt-eu02.net CNAME .
@@ -29196,6 +29234,8 @@ us-qas-as19750.anchors.atlas.ripe.net CNAME .
 *.us-qas-as19750.anchors.atlas.ripe.net CNAME .
 ussco-dev.actonservice.com CNAME .
 *.ussco-dev.actonservice.com CNAME .
+ut.actonsoftware.com CNAME .
+*.ut.actonsoftware.com CNAME .
 uue2.destinia.ir CNAME .
 *.uue2.destinia.ir CNAME .
 uvzrtq.livingspaces.com CNAME .
@@ -29216,10 +29256,6 @@ vbv01.wt-eu02.net CNAME .
 *.vbv01.wt-eu02.net CNAME .
 vch.eulerian.net CNAME .
 *.vch.eulerian.net CNAME .
-vch.voyage-prive.ch CNAME .
-*.vch.voyage-prive.ch CNAME .
-vde1.voyage-prive.de CNAME .
-*.vde1.voyage-prive.de CNAME .
 vdkjfd.hottopic.com CNAME .
 *.vdkjfd.hottopic.com CNAME .
 v.dnsdelegation.io CNAME .
@@ -29234,8 +29270,6 @@ vegaoo-it.eulerian.net CNAME .
 *.vegaoo-it.eulerian.net CNAME .
 vegaoo-nl.eulerian.net CNAME .
 *.vegaoo-nl.eulerian.net CNAME .
-vegaooparty.eulerian.net CNAME .
-*.vegaooparty.eulerian.net CNAME .
 vegaoopro.eulerian.net CNAME .
 *.vegaoopro.eulerian.net CNAME .
 vegaoo-pt.eulerian.net CNAME .
@@ -29258,10 +29292,6 @@ verizonwireless.tt.omtrdc.net CNAME .
 *.verizonwireless.tt.omtrdc.net CNAME .
 versacespa.tt.omtrdc.net CNAME .
 *.versacespa.tt.omtrdc.net CNAME .
-versionone.com.102.122.2o7.net CNAME .
-*.versionone.com.102.122.2o7.net CNAME .
-vfo.voyage-prive.co.uk CNAME .
-*.vfo.voyage-prive.co.uk CNAME .
 vgo.vegaoopro.com CNAME .
 *.vgo.vegaoopro.com CNAME .
 vhb-01.wt-eu02.net CNAME .
@@ -29304,8 +29334,6 @@ vmlnavy.tt.omtrdc.net CNAME .
 *.vmlnavy.tt.omtrdc.net CNAME .
 vmsxzx.buienradar.nl CNAME .
 *.vmsxzx.buienradar.nl CNAME .
-vnl1.voyage-prive.nl CNAME .
-*.vnl1.voyage-prive.nl CNAME .
 vnumedia01.webtrekk.net CNAME .
 *.vnumedia01.webtrekk.net CNAME .
 vodacom.eum-appdynamics.com CNAME .
@@ -29346,8 +29374,6 @@ voyages-sncf.eulerian.net CNAME .
 *.voyages-sncf.eulerian.net CNAME .
 vp01.eulerian.net CNAME .
 *.vp01.eulerian.net CNAME .
-vp02.eulerian.net CNAME .
-*.vp02.eulerian.net CNAME .
 vp03.eulerian.net CNAME .
 *.vp03.eulerian.net CNAME .
 vp04.eulerian.net CNAME .
@@ -29356,8 +29382,6 @@ vp05.eulerian.net CNAME .
 *.vp05.eulerian.net CNAME .
 vp06.eulerian.net CNAME .
 *.vp06.eulerian.net CNAME .
-vp07.eulerian.net CNAME .
-*.vp07.eulerian.net CNAME .
 vp08.eulerian.net CNAME .
 *.vp08.eulerian.net CNAME .
 vp09.eulerian.net CNAME .
@@ -29482,6 +29506,8 @@ wdcflashco.tt.omtrdc.net CNAME .
 *.wdcflashco.tt.omtrdc.net CNAME .
 w.dnsdelegation.io CNAME .
 *.w.dnsdelegation.io CNAME .
+wdr01.wt-eu02.net CNAME .
+*.wdr01.wt-eu02.net CNAME .
 wdukge.midwayusa.com CNAME .
 *.wdukge.midwayusa.com CNAME .
 weareknitters.eulerian.net CNAME .
@@ -29512,16 +29538,12 @@ webranking01.wt-eu02.net CNAME .
 *.webranking01.wt-eu02.net CNAME .
 web.redazione.milanofinanza.it CNAME .
 *.web.redazione.milanofinanza.it CNAME .
-websdkmetrics.blackrock.com CNAME .
-*.websdkmetrics.blackrock.com CNAME .
 webstats.americanbar.org CNAME .
 *.webstats.americanbar.org CNAME .
 webstats.channel4.com CNAME .
 *.webstats.channel4.com CNAME .
 webstats.garanti.com.tr CNAME .
 *.webstats.garanti.com.tr CNAME .
-web.ullifeandhealth.com CNAME .
-*.web.ullifeandhealth.com CNAME .
 web.wcohus.teradatadmc.com CNAME .
 *.web.wcohus.teradatadmc.com CNAME .
 weekendesk.eulerian.net CNAME .
@@ -29530,8 +29552,6 @@ wellnessresort01.wt-eu02.net CNAME .
 *.wellnessresort01.wt-eu02.net CNAME .
 wellpoint.tt.omtrdc.net CNAME .
 *.wellpoint.tt.omtrdc.net CNAME .
-weltbild01.webtrekk.net CNAME .
-*.weltbild01.webtrekk.net CNAME .
 weltbild02-de.webtrekk.net CNAME .
 *.weltbild02-de.webtrekk.net CNAME .
 weltonline01.webtrekk.net CNAME .
@@ -29544,8 +29564,6 @@ weserkurier01.webtrekk.net CNAME .
 *.weserkurier01.webtrekk.net CNAME .
 westservicesfindlaw.tt.omtrdc.net CNAME .
 *.westservicesfindlaw.tt.omtrdc.net CNAME .
-westservicesinc.tt.omtrdc.net CNAME .
-*.westservicesinc.tt.omtrdc.net CNAME .
 wext.eulerian.com CNAME .
 *.wext.eulerian.com CNAME .
 wext.eulerian.eu CNAME .
@@ -29698,6 +29716,8 @@ acuteinspiration-inventive.com CNAME .
 *.acuteinspiration-inventive.com CNAME .
 agencycloud-52.com CNAME .
 *.agencycloud-52.com CNAME .
+arg.pg-multimarca-ar.com CNAME .
+*.arg.pg-multimarca-ar.com CNAME .
 astute-7-visionary.com CNAME .
 *.astute-7-visionary.com CNAME .
 astuteinnovative-operation.com CNAME .
@@ -29728,6 +29748,8 @@ hlserve.com CNAME .
 *.hlserve.com CNAME .
 ingenuityinsightful-52.com CNAME .
 *.ingenuityinsightful-52.com CNAME .
+innovation-24-details.com CNAME .
+*.innovation-24-details.com CNAME .
 innovation-7insightful.com CNAME .
 *.innovation-7insightful.com CNAME .
 insightful-7-corporation.com CNAME .
@@ -29750,8 +29772,8 @@ pardot.securian.com CNAME .
 *.pardot.securian.com CNAME .
 perception-sharp52.com CNAME .
 *.perception-sharp52.com CNAME .
-pg.everydayme.pl CNAME .
-*.pg.everydayme.pl CNAME .
+pg.kz.everydayme.com CNAME .
+*.pg.kz.everydayme.com CNAME .
 re.masoinmobiliaria.com CNAME .
 *.re.masoinmobiliaria.com CNAME .
 smart-7-innovative.com CNAME .
@@ -29766,8 +29788,6 @@ wyndham.tt.omtrdc.net CNAME .
 *.wyndham.tt.omtrdc.net CNAME .
 wzyjup.patch.com CNAME .
 *.wzyjup.patch.com CNAME .
-xcom01.wt-eu02.net CNAME .
-*.xcom01.wt-eu02.net CNAME .
 xdbchs.bradfordexchange.com CNAME .
 *.xdbchs.bradfordexchange.com CNAME .
 x-eq.eulerian.net CNAME .
@@ -29816,6 +29836,8 @@ ybswii.swarovski.com CNAME .
 *.ybswii.swarovski.com CNAME .
 ybzcmz.momoshop.com.tw CNAME .
 *.ybzcmz.momoshop.com.tw CNAME .
+ycembr.net-a-porter.com CNAME .
+*.ycembr.net-a-porter.com CNAME .
 ydesign.tt.omtrdc.net CNAME .
 *.ydesign.tt.omtrdc.net CNAME .
 yello01.webtrekk.net CNAME .
@@ -29832,10 +29854,6 @@ ykhqhe.domain.com.au CNAME .
 *.ykhqhe.domain.com.au CNAME .
 ymvikp.estadao.com.br CNAME .
 *.ymvikp.estadao.com.br CNAME .
-yoc.younited-coach.com CNAME .
-*.yoc.younited-coach.com CNAME .
-yoc.younited-credit.com CNAME .
-*.yoc.younited-credit.com CNAME .
 yola.com.102.122.2o7.net CNAME .
 *.yola.com.102.122.2o7.net CNAME .
 younited-credit.eulerian.net CNAME .
@@ -29882,6 +29900,8 @@ zb06.eulerian.net CNAME .
 *.zb06.eulerian.net CNAME .
 zb07.eulerian.net CNAME .
 *.zb07.eulerian.net CNAME .
+zb08.eulerian.net CNAME .
+*.zb08.eulerian.net CNAME .
 zb09.eulerian.net CNAME .
 *.zb09.eulerian.net CNAME .
 zb.eulerian.com CNAME .
@@ -29898,6 +29918,8 @@ zdi0.destinia.cr CNAME .
 *.zdi0.destinia.cr CNAME .
 zeh4.holaislascanarias.com CNAME .
 *.zeh4.holaislascanarias.com CNAME .
+zeit01.webtrekk.net CNAME .
+*.zeit01.webtrekk.net CNAME .
 zevenet.webtrekk.com CNAME .
 *.zevenet.webtrekk.com CNAME .
 zew01.webtrekk.net CNAME .
