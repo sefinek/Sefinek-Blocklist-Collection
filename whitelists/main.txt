@@ -45,6 +45,8 @@ whatismyip.akamai.com ads/blocklistproject/hosts.fork.txt
 # AlbaHost (web hosting provider)
 albahost.net abuse/blocklistproject/hosts.fork.txt
 albahost.net malicious/blocklistproject/malware.fork.txt
+www.albahost.net abuse/blocklistproject/hosts.fork.txt
+www.albahost.net malicious/blocklistproject/malware.fork.txt
 
 # AliExpress (Chinese e-commerce platform)
 s.click.aliexpress.com malicious/bigdargon/hostsVN.fork.txt
@@ -163,6 +165,9 @@ driftt.com tracking-and-telemetry/quidsup/trackers-hosts.fork.txt
 # Duda (website builder CDN)
 irp.cdn-website.com malicious/RPiList/Malware.fork.txt
 
+# Elecrow (Chinese electronics and PCB manufacturing platform)
+elecrow.com spam/RPiList/spam-mails.fork.txt
+
 # EvenInsight (website safety checker)
 eveninsight.com gambling/TrustPositif/gambling-indonesia.fork.txt
 
@@ -196,6 +201,8 @@ android-safebrowsing.google.com paranoid/ShadowWhisperer/tracking.fork.txt
 developers.google.com tracking-and-telemetry/neodevpro/host.fork.txt
 feedback-pa.clients6.google.com
 lh7-rt.googleusercontent.com spam/RPiList/spam-mails.fork.txt
+ohttp-relay-safebrowsing-android.google.fastly-edge.com paranoid/ShadowWhisperer/tracking.fork.txt
+ohttp-relay-safebrowsing-chrome.google.fastly-edge.com paranoid/ShadowWhisperer/tracking.fork.txt
 ogads-pa.clients6.google.com
 safebrowsing.googleapis.com paranoid/ShadowWhisperer/tracking.fork.txt
 scholar.google.com ads/jerryn70/GoodbyeAds.fork.txt
@@ -214,6 +221,9 @@ huggingface.co malicious/RPiList/Malware.fork.txt
 
 # Icons8 (icon and illustration resources)
 img.icons8.com spam/RPiList/spam-mails.fork.txt
+
+# ident.me (public IP address API)
+ident.me ads/blocklistproject/hosts.fork.txt
 
 # ImgBB (image hosting service)
 i.ibb.co gambling/TrustPositif/gambling-indonesia.fork.txt
@@ -278,8 +288,14 @@ maxmind.com paranoid/ShadowWhisperer/tracking.fork.txt
 # Microsoft (technology company)
 arc.msn.com ads/blocklistproject/hosts.fork.txt
 arc.msn.com ads/ShadowWhisperer/Ads.fork.txt
+consentdeliveryfd.azurefd.net ads/blocklistproject/hosts.fork.txt
+consentdeliveryfd.azurefd.net ads/ShadowWhisperer/Ads.fork.txt
 microsoft.design phishing/RPiList/Phishing-Angriffe.fork.txt
 wcpstatic.microsoft.com ads/ShadowWhisperer/Ads.fork.txt
+
+# Mozilla Firefox (web push notifications)
+push.services.mozilla.com ads/blocklistproject/hosts.fork.txt
+push.services.mozilla.com ads/ShadowWhisperer/Ads.fork.txt
 
 # Mozilla Thunderbird (email client)
 notifications.thunderbird.net ads/blocklistproject/hosts.fork.txt
@@ -323,6 +339,9 @@ outbyte.com malicious/RPiList/Malware.fork.txt
 
 # OVH (hosting and email provider)
 ovh.net malicious/DNSBunker/cti.fork.txt
+
+# Paddle (payment processing and subscription management)
+paddle.com spam/RPiList/spam-mails.fork.txt
 
 # Patreon (membership platform for creators)
 c6.patreon.com ads/ShadowWhisperer/Ads.fork.txt
@@ -369,6 +388,8 @@ www.semrush.com ads/blocklistproject/hosts.fork.txt
 # ShipSpotting (ship photography community)
 shipspotting.com abuse/blocklistproject/hosts.fork.txt
 shipspotting.com malicious/blocklistproject/malware.fork.txt
+www.shipspotting.com abuse/blocklistproject/hosts.fork.txt
+www.shipspotting.com malicious/blocklistproject/malware.fork.txt
 
 # Sirus (World of Warcraft private server)
 sirus.su abuse/blocklistproject/hosts.fork.txt
@@ -429,6 +450,9 @@ userlike-cdn-widgets.s3-eu-west-1.amazonaws.com ads/ShadowWhisperer/Ads.fork.txt
 userlike-cdn-widgets.s3-eu-west-1.amazonaws.com extensions/hagezi/pro.fork.txt
 userlike-cdn-widgets.s3-eu-west-1.amazonaws.com paranoid/hagezi/ultimate.fork.txt
 
+# UserWay (website accessibility tools)
+userway.org spam/RPiList/spam-mails.fork.txt
+
 # uTorrent (BitTorrent client)
 download-new.utorrent.com abuse/blocklistproject/hosts.fork.txt
 download-new.utorrent.com malicious/blocklistproject/malware.fork.txt
@@ -459,6 +483,9 @@ ton.twimg.com ads/ShadowWhisperer/Ads.fork.txt
 
 # Xiaomi MIUI (Android-based mobile operating system)
 api.sec.intl.miui.com ads/blocklistproject/hosts.fork.txt
+
+# YourLabs (open source software and Arch Linux mirror)
+yourlabs.org spam/stopforumspam/toxic-domains-whole.fork.txt
 
 # Zapier (automation platform)
 email.mail.zapier.com ads/jerryn70/GoodbyeAds.fork.txt
