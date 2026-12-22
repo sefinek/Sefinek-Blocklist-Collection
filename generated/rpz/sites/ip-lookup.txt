@@ -1,0 +1,205 @@
+$TTL 300
+@ SOA localhost. root.localhost. 2026122205 43200 3600 259200 300
+  NS  localhost.
+;       _____   ______   ______   _____   _   _   ______   _  __        ____    _         ____     _____   _  __  _        _____    _____   _______
+;      / ____| |  ____| |  ____| |_   _| | \ | | |  ____| | |/ /       |  _ \  | |       / __ \   / ____| | |/ / | |      |_   _|  / ____| |__   __|
+;     | (___   | |__    | |__      | |   |  \| | | |__    | ' /        | |_) | | |      | |  | | | |      | ' /  | |        | |   | (___      | |
+;      \___ \  |  __|   |  __|     | |   | . ` | |  __|   |  <         |  _ <  | |      | |  | | | |      |  <   | |        | |    \___ \     | |
+;      ____) | | |____  | |       _| |_  | |\  | | |____  | . \        | |_) | | |____  | |__| | | |____  | . \  | |____   _| |_   ____) |    | |
+;     |_____/  |______| |_|      |_____| |_| \_| |______| |_|\_\       |____/  |______|  \____/   \_____| |_|\_\ |______| |_____| |_____/     |_|
+;
+; Title: Block IP lookup websites
+; Description: Blocks websites that show visitors their public IP address, location or DNS leaks. It does not hide your IP address from other websites.
+; Entries: 181 domains
+; Author: Sefinek <contact@sefinek.net> (https://sefinek.net)
+; License: CC BY-NC-ND 4.0
+; Format: RPZ
+; Expires: 1 day
+; Last updated: December 22, 2026 at 5:50 AM UTC | 2026-12-22T05:50:50.514Z
+;
+; This file is part of the Sefinek Blocklist Collection, maintained by Sefinek.
+; Homepage: https://blocklist.sefinek.net
+; Report false positives: https://blocklist.sefinek.net/false-positives
+; -------------------------------------------------------------------------------------------------------------------------------------------------------
+2ip.io CNAME .
+*.2ip.io CNAME .
+2ip.me CNAME .
+*.2ip.me CNAME .
+2ip.ru CNAME .
+*.2ip.ru CNAME .
+2ip.ua CNAME .
+*.2ip.ua CNAME .
+browserleaks.com CNAME .
+*.browserleaks.com CNAME .
+browserleaks.net CNAME .
+*.browserleaks.net CNAME .
+browserleaks.org CNAME .
+*.browserleaks.org CNAME .
+checkip.com CNAME .
+*.checkip.com CNAME .
+checkip.com.vn CNAME .
+*.checkip.com.vn CNAME .
+checkip.org CNAME .
+*.checkip.org CNAME .
+checkmyip.com CNAME .
+*.checkmyip.com CNAME .
+cual-es-mi-ip.net CNAME .
+*.cual-es-mi-ip.net CNAME .
+cualesmiip.com CNAME .
+*.cualesmiip.com CNAME .
+deviceinfo.me CNAME .
+*.deviceinfo.me CNAME .
+dnsleak.com CNAME .
+*.dnsleak.com CNAME .
+dnsleak.dev CNAME .
+*.dnsleak.dev CNAME .
+dnsleak.net CNAME .
+*.dnsleak.net CNAME .
+dnsleaktest.com CNAME .
+*.dnsleaktest.com CNAME .
+dnsleaktest.org CNAME .
+*.dnsleaktest.org CNAME .
+geodatatool.com CNAME .
+*.geodatatool.com CNAME .
+geoiptool.com CNAME .
+*.geoiptool.com CNAME .
+geoipview.com CNAME .
+*.geoipview.com CNAME .
+ip-check.info CNAME .
+*.ip-check.info CNAME .
+ip-check.net CNAME .
+*.ip-check.net CNAME .
+ip-checker.pro CNAME .
+*.ip-checker.pro CNAME .
+ip-lookup.net CNAME .
+*.ip-lookup.net CNAME .
+ip-lookup.org CNAME .
+*.ip-lookup.org CNAME .
+ip.cn CNAME .
+*.ip.cn CNAME .
+ip.me CNAME .
+*.ip.me CNAME .
+ip138.com CNAME .
+*.ip138.com CNAME .
+ip4.me CNAME .
+*.ip4.me CNAME .
+ip6.me CNAME .
+*.ip6.me CNAME .
+ipaddress.com CNAME .
+*.ipaddress.com CNAME .
+ipaddress.com.pk CNAME .
+*.ipaddress.com.pk CNAME .
+ipaddress.is CNAME .
+*.ipaddress.is CNAME .
+ipaddress.my CNAME .
+*.ipaddress.my CNAME .
+ipaddress.to CNAME .
+*.ipaddress.to CNAME .
+ipaddressguide.com CNAME .
+*.ipaddressguide.com CNAME .
+ipaddresslocation.org CNAME .
+*.ipaddresslocation.org CNAME .
+ipcheck.ing CNAME .
+*.ipcheck.ing CNAME .
+ipcheck.tools CNAME .
+*.ipcheck.tools CNAME .
+ipchicken.com CNAME .
+*.ipchicken.com CNAME .
+ipgeo.ru CNAME .
+*.ipgeo.ru CNAME .
+ipinfo.app CNAME .
+*.ipinfo.app CNAME .
+ipinfo.be CNAME .
+*.ipinfo.be CNAME .
+ipinfo.im CNAME .
+*.ipinfo.im CNAME .
+ipleak.net CNAME .
+*.ipleak.net CNAME .
+iplocation.com CNAME .
+*.iplocation.com CNAME .
+iplocation.io CNAME .
+*.iplocation.io CNAME .
+iplocation.net CNAME .
+*.iplocation.net CNAME .
+ipx.ac CNAME .
+*.ipx.ac CNAME .
+mon-ip-adresse.fr CNAME .
+*.mon-ip-adresse.fr CNAME .
+mon-ip.com CNAME .
+*.mon-ip.com CNAME .
+monip.org CNAME .
+*.monip.org CNAME .
+my-ip-address-is.com CNAME .
+*.my-ip-address-is.com CNAME .
+my-ip.club CNAME .
+*.my-ip.club CNAME .
+myip-address.com CNAME .
+*.myip-address.com CNAME .
+myip.com CNAME .
+*.myip.com CNAME .
+myip.dk CNAME .
+*.myip.dk CNAME .
+myip.id CNAME .
+*.myip.id CNAME .
+myip.link CNAME .
+*.myip.link CNAME .
+myip.ms CNAME .
+*.myip.ms CNAME .
+myip.ru CNAME .
+*.myip.ru CNAME .
+myip.wtf CNAME .
+*.myip.wtf CNAME .
+myipaddress.com CNAME .
+*.myipaddress.com CNAME .
+myipcheck.net CNAME .
+*.myipcheck.net CNAME .
+myipinfo.net CNAME .
+*.myipinfo.net CNAME .
+myipnumber.com CNAME .
+*.myipnumber.com CNAME .
+myiponline.org CNAME .
+*.myiponline.org CNAME .
+seeip.live CNAME .
+*.seeip.live CNAME .
+showmyip.com CNAME .
+*.showmyip.com CNAME .
+showmyip.com.ar CNAME .
+*.showmyip.com.ar CNAME .
+showmyipaddress.eu CNAME .
+*.showmyipaddress.eu CNAME .
+utrace.de CNAME .
+*.utrace.de CNAME .
+whatismyip.com CNAME .
+*.whatismyip.com CNAME .
+whatismyip.com.tw CNAME .
+*.whatismyip.com.tw CNAME .
+whatismyip.help CNAME .
+*.whatismyip.help CNAME .
+whatismyip.host CNAME .
+*.whatismyip.host CNAME .
+whatismyip.li CNAME .
+*.whatismyip.li CNAME .
+whatismyip.net CNAME .
+*.whatismyip.net CNAME .
+whatismyip.network CNAME .
+*.whatismyip.network CNAME .
+whatismyip.org CNAME .
+*.whatismyip.org CNAME .
+whatismyipaddress.com CNAME .
+*.whatismyipaddress.com CNAME .
+whatmyip.site CNAME .
+*.whatmyip.site CNAME .
+whatsmyip.com CNAME .
+*.whatsmyip.com CNAME .
+whatsmyip.dk CNAME .
+*.whatsmyip.dk CNAME .
+whatsmyip.net CNAME .
+*.whatsmyip.net CNAME .
+whatsmyip.org CNAME .
+*.whatsmyip.org CNAME .
+whoer.com CNAME .
+*.whoer.com CNAME .
+whoer.net CNAME .
+*.whoer.net CNAME .
+wieistmeineip.de CNAME .
+*.wieistmeineip.de CNAME .

@@ -1,0 +1,155 @@
+#       _____   ______   ______   _____   _   _   ______   _  __        ____    _         ____     _____   _  __  _        _____    _____   _______
+#      / ____| |  ____| |  ____| |_   _| | \ | | |  ____| | |/ /       |  _ \  | |       / __ \   / ____| | |/ / | |      |_   _|  / ____| |__   __|
+#     | (___   | |__    | |__      | |   |  \| | | |__    | ' /        | |_) | | |      | |  | | | |      | ' /  | |        | |   | (___      | |
+#      \___ \  |  __|   |  __|     | |   | . ` | |  __|   |  <         |  _ <  | |      | |  | | | |      |  <   | |        | |    \___ \     | |
+#      ____) | | |____  | |       _| |_  | |\  | | |____  | . \        | |_) | | |____  | |__| | | |____  | . \  | |____   _| |_   ____) |    | |
+#     |_____/  |______| |_|      |_____| |_| \_| |______| |_|\_\       |____/  |______|  \____/   \_____| |_|\_\ |______| |_____| |_____/     |_|
+#
+# Title: Paranoid IP lookup APIs (may break apps, dynamic DNS and scripts)
+# Description: Services that apps, scripts and malware query for the public IP address or location of a device. Blocking them can break dynamic DNS clients, VPN apps, self-hosted software and region detection. It does not hide your IP address from other websites.
+# Entries: 135 domains
+# Author: Sefinek <contact@sefinek.net> (https://sefinek.net)
+# License: GNU General Public License v3.0
+# Format: Dnsmasq
+# Expires: 1 day
+# Last updated: December 22, 2026 at 5:50 AM UTC | 2026-12-22T05:50:50.514Z
+#
+# This file is part of the Sefinek Blocklist Collection, maintained by Sefinek.
+# Homepage: https://blocklist.sefinek.net
+# Report false positives: https://blocklist.sefinek.net/false-positives
+# -------------------------------------------------------------------------------------------------------------------------------------------------------
+server=/api.bigdatacloud.net/
+server=/checkip.amazonaws.com/
+server=/checkip.dyndns.com/
+server=/checkip.dyndns.org/
+server=/cip.cc/
+server=/www.cip.cc/
+server=/curlmyip.net/
+server=/www.curlmyip.net/
+server=/db-ip.com/
+server=/api.db-ip.com/
+server=/www.db-ip.com/
+server=/eth0.me/
+server=/www.eth0.me/
+server=/extreme-ip-lookup.com/
+server=/www.extreme-ip-lookup.com/
+server=/freegeoip.app/
+server=/www.freegeoip.app/
+server=/freeipapi.com/
+server=/www.freeipapi.com/
+server=/geoip-js.com/
+server=/geoiplookup.io/
+server=/www.geoiplookup.io/
+server=/geojs.io/
+server=/get.geojs.io/
+server=/www.geojs.io/
+server=/geolocation-db.com/
+server=/www.geolocation-db.com/
+server=/geoplugin.net/
+server=/ssl.geoplugin.net/
+server=/www.geoplugin.net/
+server=/get-my-ipv6.com/
+server=/icanhazip.com/
+server=/ipv4.icanhazip.com/
+server=/www.icanhazip.com/
+server=/ident.me/
+server=/ipv4.ident.me/
+server=/v4.ident.me/
+server=/www.ident.me/
+server=/ifconfig.co/
+server=/ifconfig.es/
+server=/www.ifconfig.es/
+server=/ifconfig.io/
+server=/www.ifconfig.io/
+server=/ifconfig.me/
+server=/www.ifconfig.me/
+server=/ifconfig.net/
+server=/www.ifconfig.net/
+server=/ip-api.com/
+server=/pro.ip-api.com/
+server=/www.ip-api.com/
+server=/ip-api.dev/
+server=/www.ip-api.dev/
+server=/ip-api.io/
+server=/www.ip-api.io/
+server=/ip-info.com/
+server=/ip-who.com/
+server=/ip.sb/
+server=/api.ip.sb/
+server=/www.ip.sb/
+server=/ip.tyk.nu/
+server=/ip2location.io/
+server=/api.ip2location.io/
+server=/www.ip2location.io/
+server=/ipaddress.sh/
+server=/www.ipaddress.sh/
+server=/ipapi.co/
+server=/www.ipapi.co/
+server=/ipapi.com/
+server=/www.ipapi.com/
+server=/ipapi.is/
+server=/api.ipapi.is/
+server=/www.ipapi.is/
+server=/ipcheckerapi.com/
+server=/ipdata.co/
+server=/api.ipdata.co/
+server=/eu-api.ipdata.co/
+server=/www.ipdata.co/
+server=/ipdata.info/
+server=/www.ipdata.info/
+server=/ipecho.net/
+server=/www.ipecho.net/
+server=/ipgeolocation.io/
+server=/api.ipgeolocation.io/
+server=/www.ipgeolocation.io/
+server=/ipify.org/
+server=/api.ipify.org/
+server=/api64.ipify.org/
+server=/geo.ipify.org/
+server=/www.ipify.org/
+server=/ipinfo.in/
+server=/www.ipinfo.in/
+server=/ipinfo.io/
+server=/www.ipinfo.io/
+server=/ipinfodb.com/
+server=/www.ipinfodb.com/
+server=/ipregistry.co/
+server=/api.ipregistry.co/
+server=/www.ipregistry.co/
+server=/ipstack.com/
+server=/api.ipstack.com/
+server=/www.ipstack.com/
+server=/ipwho.is/
+server=/ipwhois.app/
+server=/ipwhois.io/
+server=/www.ipwhois.io/
+server=/ipwhois.pro/
+server=/jsonip.com/
+server=/l2.io/
+server=/www.l2.io/
+server=/my-ip.io/
+server=/api.my-ip.io/
+server=/www.my-ip.io/
+server=/myexternalip.com/
+server=/ipv4.myexternalip.com/
+server=/www.myexternalip.com/
+server=/myip.expert/
+server=/www.myip.expert/
+server=/myip.ipip.net/
+server=/myip.la/
+server=/www.myip.la/
+server=/reallyfreegeoip.org/
+server=/www.reallyfreegeoip.org/
+server=/seeip.org/
+server=/api.seeip.org/
+server=/ipv4.seeip.org/
+server=/www.seeip.org/
+server=/tnedi.me/
+server=/www.tnedi.me/
+server=/trackip.net/
+server=/www.trackip.net/
+server=/wgetip.com/
+server=/whatismyip.akamai.com/
+server=/wtfismyip.com/
+server=/ipv4.wtfismyip.com/
+server=/www.wtfismyip.com/
