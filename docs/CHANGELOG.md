@@ -18,6 +18,7 @@ The project follows semantic versioning. Thank you for using Sefinek Blocklists!
 8. Fixed overly broad rules in some RPZ lists. If you use RPZ, please update your lists.
 9. Improved the reliability of list updates.
 10. Website fixes and stability improvements.
+11. Added the official list of fraud domains suspended in Taiwan, published by the police behind the 165 anti-fraud hotline. It has about 106,000 domains, and almost none of them were in the collection before.
 
 
 ## Version 0.25.0 from 05.12.2026

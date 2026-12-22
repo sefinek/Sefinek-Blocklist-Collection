@@ -3,6 +3,7 @@ const assert = require('node:assert/strict');
 const { normalizeList } = require('../pipeline/normalizeList.js');
 const { applyWhitelist, parseWhitelist } = require('../pipeline/whitelistList.js');
 const dedupeList = require('../pipeline/dedupeList.js');
+const { getCsvUrl, parseCsv } = require('../pipeline/taiwan165.js');
 const { splitLines, renderList } = require('../generate/renderList.js');
 const FORMATS = require('../generate/formats.js');
 
@@ -40,6 +41,26 @@ test('normalizeList never turns a cosmetic or conditional adblock rule into a do
 test('normalizeList turns fork comments into directives', () => {
 	const { content } = normalizeList('# Some list\n# Homepage: https://example.com\na.example.com', { isFork: true });
 	assert.equal(content, '# @title: Some list\n# @homepage: https://example.com\na.example.com');
+});
+
+test('taiwan165 reads the current CSV URL and rejects anything outside the government domain', () => {
+	const metadata = (resourceDownloadUrl, resourceFormat = 'CSV') => ({ result: { distribution: [{ resourceFormat, resourceDownloadUrl }] } });
+
+	assert.equal(getCsvUrl(metadata('https://opdadm.moi.gov.tw/download')), 'https://opdadm.moi.gov.tw/download');
+	for (const broken of [
+		{}, metadata(undefined), metadata('https://opdadm.moi.gov.tw/download', 'JSON'),
+		metadata('http://opdadm.moi.gov.tw/download'), metadata('https://moi.gov.tw.example.com/download'),
+	]) assert.throws(() => getCsvUrl(broken), /no valid CSV URL/);
+});
+
+test('taiwan165 takes only whole domains from the domain column', () => {
+	const csv = [
+		'\uFEFF民國年月,網域,網站性質', '11511,Scam.example.com,a.example.com', '11511,scam.example.com,x',
+		'11511,shared.example.com/page,x', '11511,?broken.example.com,x', '11511', '11511,other.example.com,x', '',
+	].join('\r\n');
+
+	assert.deepEqual(parseCsv(csv), ['scam.example.com', 'other.example.com']);
+	assert.throws(() => parseCsv('民國年月,網站性質\n11511,scam.example.com'), /no "網域" column/);
 });
 
 test('dedupeList keeps the first occurrence', () => {

@@ -77,6 +77,7 @@ readonly urls=(
   # Scam
   "https://raw.githubusercontent.com/durablenapkin/scamblocklist/master/hosts.txt scam/durablenapkin/scamblocklist.fork.txt"
   "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/fake-onlydomains.txt scam/hagezi/fake.fork.txt"
+  "https://data.gov.tw/api/v2/rest/dataset/176455 scam/taiwan-165/suspended-domains.fork.txt"
 
   # Social
   "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/social-onlydomains.txt social/hagezi/social.fork.txt"
@@ -112,6 +113,8 @@ readonly REQUIRED_COMMANDS=("curl" "node")
 readonly BASE_OUTPUT_DIR="blocklists/templates"
 readonly MAX_JOBS=4
 readonly CURL_TIMEOUT=32
+readonly TAIWAN_165_CSV_TIMEOUT=120
+readonly TAIWAN_165_PARSER="scripts/pipeline/taiwan165.js"
 readonly CURL_RETRY=2
 readonly CURL_RETRY_DELAY=3
 readonly MIN_SUCCESS_PERCENT=75
@@ -150,6 +153,44 @@ count_entries() {
   fi
 }
 
+fetch_url() {
+  local -r url="$1"
+  local -r output_path="$2"
+  local -r timeout="${3:-$CURL_TIMEOUT}"
+
+  curl \
+    --fail \
+    --silent \
+    --show-error \
+    --location \
+    --user-agent "$user_agent" \
+    --retry "$CURL_RETRY" \
+    --retry-delay "$CURL_RETRY_DELAY" \
+    --max-time "$timeout" \
+    --output "$output_path" \
+    "$url"
+}
+
+# The CSV URL changes with each release and old ones keep serving stale data, so it is read from the API every time
+fetch_taiwan_165() {
+  local -r metadata_url="$1"
+  local -r output_path="$2"
+  local -r metadata_path="${output_path}.json"
+  local -r csv_path="${output_path}.csv"
+  local csv_url
+  local status=0
+
+  {
+    fetch_url "$metadata_url" "$metadata_path" &&
+      csv_url=$(node "$TAIWAN_165_PARSER" url "$metadata_path") &&
+      fetch_url "$csv_url" "$csv_path" "$TAIWAN_165_CSV_TIMEOUT" &&
+      node "$TAIWAN_165_PARSER" domains "$csv_path" > "$output_path"
+  } || status=$?
+
+  rm -f "$metadata_path" "$csv_path"
+  return "$status"
+}
+
 download_file() {
   local -r entry="$1"
   local -r download_url="${entry%% *}"
@@ -159,21 +200,13 @@ download_file() {
   local old_entries
   local new_entries
   local error_msg=""
+  local fetcher="fetch_url"
 
+  [[ "$full_path" == */scam/taiwan-165/* ]] && fetcher="fetch_taiwan_165"
   mkdir -p "${full_path%/*}"
 
   # Download next to the target, so a failed or broken response keeps the previous copy
-  if ! error_msg=$(curl \
-    --fail \
-    --silent \
-    --show-error \
-    --location \
-    --user-agent "$user_agent" \
-    --retry "$CURL_RETRY" \
-    --retry-delay "$CURL_RETRY_DELAY" \
-    --max-time "$CURL_TIMEOUT" \
-    --output "$temp_path" \
-    "$download_url" 2>&1); then
+  if ! error_msg=$("$fetcher" "$download_url" "$temp_path" 2>&1); then
     error_msg="${error_msg##*$'\n'}"
   elif grep -m 1 -E '[^[:space:]]' "$temp_path" | grep -qE '^[[:space:]]*<'; then
     error_msg="Received an HTML page instead of a list"
