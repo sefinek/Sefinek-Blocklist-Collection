@@ -7,7 +7,8 @@ DNS blocklist aggregation and distribution platform. Curates domains across cate
 ```bash
 # Validation
 node scripts/lint.js [dir]          # Validate domains, lists/ by default
-npm run test:unit                   # Unit tests of the list pipeline
+npm run lint                        # ESLint
+npm run test:unit                   # Unit tests
 
 # URL testing
 npm test                            # scripts/test-urls.js
@@ -16,7 +17,7 @@ npm test                            # scripts/test-urls.js
 npm run m                           # ncu -u && npm i && npm update && npm audit fix
 
 # Branch sync
-npm run pull                        # Hard reset main branch from origin
+npm run pull                        # Pull the main branch from origin
 npm run pull:blocklists             # Sync blocklists worktree branch
 ```
 
@@ -37,6 +38,8 @@ Pitfalls:
 - CI checks out only `templates/` and `cache/` of the `blocklists` branch, because downloading `generated/` takes about 5 minutes. Scripts must not assume that a generated file is on disk, use `scripts/utils/outputs.js`.
 - `cache/<format>/<list>.sha512` decides whether a list is regenerated. It is written after the output, and a deprecated list has no hash. Changing `formats.js`, `parseTemplate.js` or `renderList.js` regenerates every list.
 - GitHub rejects files over 100 MB, so bigger lists are split into `<list>_2`, `<list>_3`. Parts may only be cut at line ends.
+- `bash/download.sh` keeps the previous copy when a list loses more than half of its entries. A legitimate cut has to be accepted by running `download-blocklists.yml` manually with `accept_shrunk`.
+- The Redis client has no offline queue, so commands fail at once while it is disconnected. Standalone scripts must call `scripts/utils/waitForRedis.js` first.
 
 ### Web server (`www/`)
 - **`server.js`** - Express app; in production runs as PM2 cluster (workers per CPU)
@@ -76,7 +79,7 @@ REDIS_PASSWD=...
 
 | Workflow | Trigger | Purpose |
 |---|---|---|
-| `lint.yml` | Pull request changing `lists/` or `scripts/` | Validate domains, run unit tests |
+| `lint.yml` | Push to main or pull request changing code or lists | ESLint, shellcheck, validate domains, unit tests |
 | `apply-whitelist.yml` | Push to `whitelists/` on main | Apply the whitelist, regenerate affected lists |
 | `download-blocklists.yml` | Cron `0 */3 * * *` | Download external lists, regenerate all formats |
 | `update-blocklists.yml` | Push to `lists/` on main | Process manual list changes, push to blocklists branch |
