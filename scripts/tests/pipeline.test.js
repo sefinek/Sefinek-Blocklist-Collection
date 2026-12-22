@@ -27,6 +27,16 @@ test('normalizeList drops and counts invalid lines', () => {
 	assert.deepEqual(normalizeList('ok.example.com\n-bad-.com\nlocalhost\n1.2.3.4'), { content: 'ok.example.com', rejected: 3 });
 });
 
+test('normalizeList never turns a cosmetic or conditional adblock rule into a domain block', () => {
+	const rules = [
+		'a.example.com##.ad', 'a.example.com#@#.ad', 'a.example.com#?#.ad', 'a.example.com#$#body', 'a.example.com#%#js',
+		'a.example.com#@?#.ad', '@@||a.example.com^', '||a.example.com^$script',
+	];
+
+	assert.deepEqual(normalizeList(rules.join('\n')), { content: '', rejected: rules.length });
+	assert.equal(normalizeList('0.0.0.0 a.example.com ## note\nb.example.com#note').content, 'a.example.com\nb.example.com');
+});
+
 test('normalizeList turns fork comments into directives', () => {
 	const { content } = normalizeList('# Some list\n# Homepage: https://example.com\na.example.com', { isFork: true });
 	assert.equal(content, '# @title: Some list\n# @homepage: https://example.com\na.example.com');

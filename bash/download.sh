@@ -9,6 +9,7 @@ readonly urls=(
   "https://v.firebog.net/hosts/Admiral.txt ads/firebog/Admiral.fork.txt"
   "https://v.firebog.net/hosts/Easylist.txt ads/firebog/Easylist.fork.txt"
   "https://v.firebog.net/hosts/Prigent-Ads.txt ads/firebog/Prigent-Ads.fork.txt"
+  "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/popupads-onlydomains.txt ads/hagezi/popupads.fork.txt"
   "https://raw.githubusercontent.com/MajkiIT/polish-ads-filter/master/polish-pihole-filters/SmartTV_ads.txt ads/MajkiIT/SmartTV-ads.fork.txt"
   "https://raw.githubusercontent.com/r-a-y/mobile-hosts/master/AdguardMobileAds.txt ads/r-a-y/AdguardMobileAds.fork.txt"
   "https://raw.githubusercontent.com/ShadowWhisperer/BlockLists/master/Lists/Ads ads/ShadowWhisperer/Ads.fork.txt"
@@ -22,6 +23,10 @@ readonly urls=(
 
   # Dating services
   "https://raw.githubusercontent.com/ShadowWhisperer/BlockLists/master/Lists/Dating dating-services/ShadowWhisperer/dating.fork.txt"
+
+  # DNS bypass
+  "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/doh-onlydomains.txt dns-bypass/hagezi/doh.fork.txt"
+  "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/doh-vpn-proxy-bypass-onlydomains.txt dns-bypass/hagezi/doh-vpn-proxy-bypass.fork.txt"
 
   # Extensions
   "https://raw.githubusercontent.com/hagezi/dns-blocklists-legacy/main/hosts/pro.txt extensions/hagezi/pro.fork.txt"
@@ -39,6 +44,7 @@ readonly urls=(
   "https://raw.githubusercontent.com/AssoEchap/stalkerware-indicators/master/generated/hosts malicious/AssoEchap/stalkerware-indicators.fork.txt"
   "https://raw.githubusercontent.com/DandelionSprout/adfilt/master/Alternate%20versions%20Anti-Malware%20List/AntiMalwareHosts.txt malicious/DandelionSprout-AntiMalwareHosts.fork.txt"
   "https://raw.githubusercontent.com/DNSBunker/CTI/main/domains.txt malicious/DNSBunker/cti.fork.txt"
+  "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/tif-onlydomains.txt malicious/hagezi/tif.fork.txt"
   "https://malware-filter.gitlab.io/malware-filter/urlhaus-filter-hosts-online.txt malicious/malware-filter/urlhaus-filter-hosts-online.fork.txt"
   "https://raw.githubusercontent.com/RPiList/specials/master/Blocklisten/malware malicious/RPiList/Malware.fork.txt"
   "https://raw.githubusercontent.com/ShadowWhisperer/BlockLists/master/Lists/Malware malicious/ShadowWhisperer/malware.fork.txt"
@@ -50,6 +56,9 @@ readonly urls=(
   "https://raw.githubusercontent.com/phishdestroy/destroylist/main/dns/content_active.txt phishing/PhishDestroy/content-active.fork.txt"
   "https://phishing.army/download/phishing_army_blocklist_extended.txt phishing/phishing.army/blocklist-extended.fork.txt"
   "https://raw.githubusercontent.com/RPiList/specials/master/Blocklisten/Phishing-Angriffe phishing/RPiList/Phishing-Angriffe.fork.txt"
+
+  # Piracy
+  "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/anti.piracy-onlydomains.txt piracy/hagezi/anti-piracy.fork.txt"
 
   # Polish filters
   "https://hole.cert.pl/domains/v2/domains.txt other/polish-blocklists/cert.pl/domains-hosts.fork.txt"
@@ -67,7 +76,11 @@ readonly urls=(
 
   # Scam
   "https://raw.githubusercontent.com/durablenapkin/scamblocklist/master/hosts.txt scam/durablenapkin/scamblocklist.fork.txt"
+  "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/fake-onlydomains.txt scam/hagezi/fake.fork.txt"
   "https://raw.githubusercontent.com/ShadowWhisperer/BlockLists/master/Lists/Scam scam/ShadowWhisperer/scam.fork.txt"
+
+  # Social
+  "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/social-onlydomains.txt social/hagezi/social.fork.txt"
 
   # Suspicious
   "https://v.firebog.net/hosts/static/w3kbl.txt suspicious/firebog/w3kbl.fork.txt"
@@ -75,6 +88,16 @@ readonly urls=(
   # Tracking and telemetry
   "https://raw.githubusercontent.com/0Zinc/easylists-for-pihole/master/easyprivacy.txt tracking-and-telemetry/0Zinc/easyprivacy.fork.txt"
   "https://hostfiles.frogeye.fr/firstparty-trackers-hosts.txt tracking-and-telemetry/frogeye/firstparty-trackers-hosts.txt"
+  "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/native.apple-onlydomains.txt tracking-and-telemetry/native/hagezi/apple.fork.txt"
+  "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/native.huawei-onlydomains.txt tracking-and-telemetry/native/hagezi/huawei.fork.txt"
+  "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/native.lgwebos-onlydomains.txt tracking-and-telemetry/native/hagezi/lgwebos.fork.txt"
+  "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/native.oppo-realme-onlydomains.txt tracking-and-telemetry/native/hagezi/oppo-realme.fork.txt"
+  "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/native.roku-onlydomains.txt tracking-and-telemetry/native/hagezi/roku.fork.txt"
+  "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/native.samsung-onlydomains.txt tracking-and-telemetry/native/hagezi/samsung.fork.txt"
+  "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/native.tiktok-onlydomains.txt tracking-and-telemetry/native/hagezi/tiktok.fork.txt"
+  "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/native.vivo-onlydomains.txt tracking-and-telemetry/native/hagezi/vivo.fork.txt"
+  "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/native.winoffice-onlydomains.txt tracking-and-telemetry/native/hagezi/winoffice.fork.txt"
+  "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/native.xiaomi-onlydomains.txt tracking-and-telemetry/native/hagezi/xiaomi.fork.txt"
   "https://raw.githubusercontent.com/neodevpro/neodevhost/master/host tracking-and-telemetry/neodevpro/host.fork.txt"
   "https://gitlab.com/quidsup/notrack-blocklists/-/raw/master/trackers.hosts tracking-and-telemetry/quidsup/trackers-hosts.fork.txt"
 

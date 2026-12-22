@@ -3,6 +3,8 @@ const isValidDomain = require('../utils/isValidDomain.js');
 const DIRECTIVE_RE = /^#\s*@\w+:/;
 const IP_PREFIX_RE = /^(?:127\.0\.0\.1|0\.0\.0\.0|195\.187\.6\.3[3-5])\s+/;
 const GLUED_IP_RE = /^(?:127\.0\.0\.1|0\.0\.0\.0)([a-z0-9.-]+\.[a-z]{2,})$/i;
+// "example.com##.ad" hides an element on a page, reading it as a hosts comment would block the whole domain
+const COSMETIC_RULE_RE = /^[^\s#]+#[@?$%]*#/;
 const FORK_META_KEYS = ['title', 'description', 'license', 'homepage'];
 
 // Reads "# Key: value", or takes a plain comment as the title when the list has none yet
@@ -17,6 +19,8 @@ const parseForkComment = (line, hasTitle) => {
 };
 
 const extractDomains = rawLine => {
+	if (COSMETIC_RULE_RE.test(rawLine)) return [];
+
 	let line = rawLine.split('#')[0].trim().replace(IP_PREFIX_RE, '');
 	if (line.startsWith('||') && line.endsWith('^')) line = line.slice(2, -1);
 	if (line.endsWith('/')) line = line.slice(0, -1);
