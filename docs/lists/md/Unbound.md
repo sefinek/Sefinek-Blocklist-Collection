@@ -68,7 +68,6 @@ https://blocklist.sefinek.net/generated/v1/unbound/porn/StevenBlack/porn.fork.co
 https://blocklist.sefinek.net/generated/v1/unbound/scam/durablenapkin/scamblocklist.fork.conf
 https://blocklist.sefinek.net/generated/v1/unbound/scam/hagezi/fake.fork.conf
 https://blocklist.sefinek.net/generated/v1/unbound/scam/sefinek.hosts.conf
-https://blocklist.sefinek.net/generated/v1/unbound/scam/ShadowWhisperer/scam.fork.conf
 https://blocklist.sefinek.net/generated/v1/unbound/sites/gamebanana.conf
 https://blocklist.sefinek.net/generated/v1/unbound/sites/lgbtqplus.conf
 https://blocklist.sefinek.net/generated/v1/unbound/sites/ometv.conf
