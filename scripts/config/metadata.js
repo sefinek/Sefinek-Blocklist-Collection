@@ -106,6 +106,13 @@ module.exports = {
 	'scam/ShadowWhisperer/scam.fork.txt': { title: 'ShadowWhisperer Scam Blocklist' },
 	'scam/blocklistproject/scam.fork.txt': { title: 'Scam Blocklist' },
 	'scam/durablenapkin/scamblocklist.fork.txt': { title: 'Durablenapkin Scam Blocklist' },
+	// The license is void without this attribution: provider, year, dataset name, license statement and URL
+	'scam/taiwan-165/suspended-domains.fork.txt': {
+		title: 'Taiwan 165 Anti-Fraud Suspended Domains',
+		description: 'Blocks fraud domains that Taiwanese internet providers stopped resolving at the request of the police. Converted from the official CSV, not endorsed by the data provider.',
+		homepage: 'https://data.gov.tw/dataset/176455',
+		license: 'National Police Agency, Ministry of the Interior, Taiwan (2026), 165反詐騙諮詢專線_遭停止解析涉詐網站. The open data is made available to the public under the Open Government Data License, and the user may use it on condition of complying with its terms - https://data.gov.tw/license',
+	},
 
 	// ── Spam ─────────────────────────────────────────────────────────────────
 	'spam/RPiList/spam-mails.fork.txt': { title: 'RPiList Spam Mails Blocklist' },

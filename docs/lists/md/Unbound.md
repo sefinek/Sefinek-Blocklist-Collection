@@ -67,6 +67,7 @@ https://blocklist.sefinek.net/generated/v1/unbound/porn/ShadowWhisperer/adult.fo
 https://blocklist.sefinek.net/generated/v1/unbound/porn/StevenBlack/porn.fork.conf
 https://blocklist.sefinek.net/generated/v1/unbound/scam/durablenapkin/scamblocklist.fork.conf
 https://blocklist.sefinek.net/generated/v1/unbound/scam/hagezi/fake.fork.conf
+https://blocklist.sefinek.net/generated/v1/unbound/scam/taiwan-165/suspended-domains.fork.conf
 https://blocklist.sefinek.net/generated/v1/unbound/scam/sefinek.hosts.conf
 https://blocklist.sefinek.net/generated/v1/unbound/sites/gamebanana.conf
 https://blocklist.sefinek.net/generated/v1/unbound/sites/lgbtqplus.conf
