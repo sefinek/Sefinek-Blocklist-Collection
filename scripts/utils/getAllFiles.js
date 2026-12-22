@@ -1,17 +1,9 @@
 const { readdir } = require('node:fs/promises');
-const { resolve, extname } = require('node:path');
+const { extname, resolve } = require('node:path');
 
-const getAllFilesRecursively = async (directoryPath, extensions = ['.txt']) => {
-	const directoryEntries = await readdir(directoryPath, { withFileTypes: true });
-
-	const results = await Promise.all(directoryEntries.map(async entry => {
-		const entryPath = resolve(directoryPath, entry.name);
-		if (entry.isDirectory()) return getAllFilesRecursively(entryPath, extensions);
-		if (extensions.includes(extname(entryPath))) return [entryPath];
-		return [];
-	}));
-
-	return results.flat();
+module.exports = async (dir, extensions = ['.txt']) => {
+	const entries = await readdir(dir, { recursive: true, withFileTypes: true });
+	return entries
+		.filter(entry => entry.isFile() && extensions.includes(extname(entry.name)))
+		.map(entry => resolve(entry.parentPath, entry.name));
 };
-
-module.exports = getAllFilesRecursively;

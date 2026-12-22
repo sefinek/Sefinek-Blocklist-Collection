@@ -1,54 +1,64 @@
-const { readdir, readFile, writeFile } = require('node:fs/promises');
-const { readFileSync } = require('node:fs');
-const { join } = require('node:path');
-const getAllFiles = require('../utils/getAllFiles.js');
+const { existsSync } = require('node:fs');
+const { readFile, rm, writeFile } = require('node:fs/promises');
+const { join, relative } = require('node:path');
+const { CACHE_DIR, GENERATED_DIR } = require('../utils/paths.js');
+const { listOutputs, restoreMissing } = require('../utils/outputs.js');
+const loadActiveLists = require('../utils/activeLists.js');
+const mapLimit = require('../utils/mapLimit.js');
+const FORMATS = require('../generate/formats.js');
 
-const ROOT = join(__dirname, '..', '..');
-const GENERATED_DIR = join(ROOT, 'blocklists', 'generated');
-const COMMENT_CHARS = { adguard: '!', rpz: ';' };
+const CONCURRENCY = 8;
 const MARKER = 'DEPRECATED: This list is no longer supported.';
-
-const buildNotice = comment => [
+const NOTICE = [
 	MARKER,
 	'It will no longer receive updates. Please remove it from your DNS filter.',
 	'Generate an up-to-date blocklist collection: https://sefinek.net/tools/blocklist-generator',
-].map(line => `${comment} ${line}`).join('\n') + '\n\n';
+];
 
-// A published file is deprecated when nothing feeds it anymore: neither download.sh nor lists/
-const loadActive = async () => {
-	const script = readFileSync(join(ROOT, 'bash', 'download.sh'), 'utf8');
-	const external = [...script.matchAll(/"https?:\/\/\S+\s+(\S+\.txt)"/g)].map(m => m[1]);
-	if (!external.length) throw new Error('No sources found in bash/download.sh');
+const main = async () => {
+	const active = await loadActiveLists();
+	const outputs = await listOutputs();
+	const retired = [];
 
-	const listsDir = join(ROOT, 'lists');
-	const own = (await getAllFiles(listsDir, ['.txt'])).map(file => file.slice(listsDir.length + 1).replace(/\\/g, '/'));
-	return new Set([...external, ...own]);
-};
+	for (const { name, ext, comment } of FORMATS) {
+		const formatDir = join(GENERATED_DIR, name);
+		const notice = `${NOTICE.map(line => `${comment} ${line}`).join('\n')}\n\n`;
 
-(async () => {
-	const active = await loadActive();
-	let marked = 0;
+		for (const file of outputs) {
+			const relPath = relative(formatDir, file).replaceAll('\\', '/');
+			if (relPath.startsWith('../') || !relPath.endsWith(ext)) continue;
 
-	for (const entry of await readdir(GENERATED_DIR, { withFileTypes: true })) {
-		if (!entry.isDirectory()) continue;
+			// Oversized lists are split into name_2, name_3, ...
+			const list = relPath.slice(0, -ext.length);
+			const baseList = list.replace(/_\d+$/, '');
+			if (active.has(`${list}.txt`) || active.has(`${baseList}.txt`)) continue;
 
-		const formatDir = join(GENERATED_DIR, entry.name);
-		for (const file of await getAllFiles(formatDir, ['.txt', '.conf'])) {
-			const relativePath = file.slice(formatDir.length + 1).replace(/\\/g, '/');
-			const source = relativePath.replace(/\.conf$/, '.txt');
-			// Oversized lists are split into name_2.txt, name_3.txt, ...
-			if (active.has(source) || active.has(source.replace(/_\d+\.txt$/, '.txt'))) continue;
-
-			const content = await readFile(file, 'utf8');
-			if (content.includes(MARKER)) continue;
-
-			await writeFile(file, buildNotice(COMMENT_CHARS[entry.name] || '#') + content);
-			marked++;
+			const cacheFiles = [...new Set([list, baseList])].map(id => join(CACHE_DIR, name, `${id}.sha512`));
+			retired.push({ file, notice, cacheFiles });
 		}
 	}
 
-	console.log(`Marked ${marked} files as deprecated`);
-})().catch(err => {
-	console.error('Fatal:', err.message);
+	// A cached hash means the list has not been marked yet, other sparse files need no download
+	const pending = retired.filter(({ file, cacheFiles }) => existsSync(file) || cacheFiles.some(existsSync));
+	restoreMissing(pending.map(({ file }) => file));
+
+	let marked = 0;
+	await mapLimit(pending, CONCURRENCY, async ({ file, notice }) => {
+		const content = await readFile(file, 'utf8');
+		if (content.includes(MARKER)) return;
+
+		await writeFile(file, notice + content);
+		marked++;
+	});
+
+	// Without the hash a list that becomes active again is regenerated, which drops the notice
+	const staleHashes = new Set(pending.flatMap(({ cacheFiles }) => cacheFiles));
+	await mapLimit([...staleHashes], CONCURRENCY, file => rm(file, { force: true }));
+
+	console.log(`Marked ${marked} file(s) as deprecated`);
+};
+
+main().catch(err => {
+	console.error('Marking deprecated lists failed:', err);
 	process.exitCode = 1;
 });

@@ -5,6 +5,7 @@ on:
     types: [opened, synchronize]
     paths:
       - 'lists/**'
+      - 'scripts/**'
 
   workflow_dispatch:
 
@@ -12,31 +13,30 @@ concurrency:
   group: lint-${{ github.ref }}
   cancel-in-progress: true
 
+permissions:
+  contents: read
+
 jobs:
   lint:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
+
     steps:
       - uses: actions/checkout@v7
         with:
           fetch-depth: 1
 
-      - uses: actions/checkout@v7
-        with:
-          fetch-depth: 1
-          ref: blocklists
-          path: blocklists
-
       - name: Use Node.js
         uses: actions/setup-node@v7
         with:
-          node-version: 24.x
+          node-version: 26.x
           cache: 'npm'
 
       - name: Install dependencies
         run: npm ci
 
-      - name: Prepare templates
-        run: node scripts/pipeline/prepare.js
-
       - name: Lint domains
         run: node scripts/lint.js
+
+      - name: Run unit tests
+        run: npm run test:unit

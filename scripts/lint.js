@@ -1,50 +1,43 @@
 const { readFile } = require('node:fs/promises');
-const { join } = require('node:path');
+const { relative, resolve } = require('node:path');
+const { LISTS_DIR } = require('./utils/paths.js');
 const getAllFiles = require('./utils/getAllFiles.js');
+const isValidDomain = require('./utils/isValidDomain.js');
+const mapLimit = require('./utils/mapLimit.js');
 
-const WHITESPACE_RE = /\s/u;
+const CONCURRENCY = 8;
 
-const lintFile = (file, fileContents) => {
-	let hasErr = false;
-	const lines = fileContents.split('\n');
+const findProblem = rawLine => {
+	const domain = rawLine.split('#')[0].trim();
+	if (!domain) return null;
+	if (domain.startsWith('Version')) return 'must not contain a version or date';
+	if ((/\s/u).test(domain)) return `"${domain}" contains whitespace`;
+	if (domain !== domain.toLowerCase()) return `"${domain}" must be all lowercase`;
+	if (!isValidDomain(domain)) return `"${domain}" is not a valid domain`;
+	return null;
+};
 
-	lines.forEach((line, index) => {
-		if (line.length > 0 && line.startsWith('Version')) {
-			console.error(`[Line ${index + 1}]: Must not contain a Version/Date - ${file}`);
-			hasErr = true;
-		}
+const main = async () => {
+	const dir = resolve(process.argv[2] || LISTS_DIR);
+	const files = await getAllFiles(dir, ['.txt']);
+	if (!files.length) throw new Error(`No .txt files found in ${dir}`);
 
-		const trimmed = line.trim();
-		if (trimmed && !trimmed.startsWith('#')) {
-			const domain = trimmed.split('#')[0].trim();
-			if (domain.toLowerCase() !== domain) {
-				console.error(`[Line ${index + 1}]: ${domain} must be all lowercase - ${file}`);
-				hasErr = true;
-			}
-
-			if (WHITESPACE_RE.test(domain)) {
-				console.error(`[Line ${index + 1}]: in ${file} domain ${domain} contains whitespace.`);
-				hasErr = true;
-			}
+	let problems = 0;
+	await mapLimit(files, CONCURRENCY, async file => {
+		const lines = (await readFile(file, 'utf8')).split('\n');
+		for (const [index, line] of lines.entries()) {
+			const problem = findProblem(line);
+			if (!problem) continue;
+			problems++;
+			console.error(`${relative(dir, file)}:${index + 1}: ${problem}`);
 		}
 	});
 
-	return hasErr;
+	console.log(problems ? `Linting failed: ${problems} problem(s)` : `Linting passed: ${files.length} file(s)`);
+	if (problems) process.exitCode = 1;
 };
 
-(async () => {
-	const blockListDir = join(__dirname, '..', 'blocklists', 'templates');
-	const files = await getAllFiles(blockListDir, ['.txt']);
-
-	let hasErr = false;
-	await Promise.all(
-		files.map(async file => {
-			const content = await readFile(file, 'utf8');
-			const fileHasErr = lintFile(file, content);
-			if (fileHasErr) hasErr = true;
-		})
-	);
-
-	console.log(hasErr ? '❌ Linting failed!' : '✔️ Linting passed');
-	process.exit(hasErr ? 1 : 0);
-})();
+main().catch(err => {
+	console.error('Linting failed:', err);
+	process.exitCode = 1;
+});

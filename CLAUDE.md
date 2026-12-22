@@ -5,9 +5,9 @@ DNS blocklist aggregation and distribution platform. Curates domains across cate
 ## Commands
 
 ```bash
-# Linting & validation (runs in CI on list changes)
-node scripts/prepare-templates.js   # Merge list categories into templates
-node scripts/lint.js                # Validate domain format (lowercase, no whitespace)
+# Validation
+node scripts/lint.js [dir]          # Validate domains, lists/ by default
+npm run test:unit                   # Unit tests of the list pipeline
 
 # URL testing
 npm test                            # scripts/test-urls.js
@@ -28,14 +28,19 @@ npm run pull:blocklists             # Sync blocklists worktree branch
 
 ### Data flow
 1. External blocklists downloaded by `bash/download.sh` (via GH Actions every 3h)
-2. `scripts/prepare-templates.js` merges `lists/` categories into `blocklists/templates/`
-3. Cleaning pipeline: deduplication, line-ending normalization, lowercase, whitelist applied (`whitelists/main.txt`)
-4. `scripts/generate/runner.js` dispatches to format-specific generators in `scripts/generate/formats/` producing 7 output formats (NoIP, 0.0.0.0, 127.0.0.1, AdGuard, DNSmasq, RPZ, Unbound)
-5. Generated files committed to `blocklists` branch
+2. `scripts/pipeline/`: `prepare.js` (merges `lists/` into `blocklists/templates/` and normalizes), `dedupe.js`, `whitelist.js`
+3. `scripts/generate/index.js` renders the 7 formats defined in `scripts/generate/formats.js`
+4. `scripts/pipeline/mark-deprecated.js` adds a notice to lists that lost their source
+5. `bash/push-blocklists.sh` commits the result to the `blocklists` branch
+
+Pitfalls:
+- CI checks out only `templates/` and `cache/` of the `blocklists` branch, because downloading `generated/` takes about 5 minutes. Scripts must not assume that a generated file is on disk, use `scripts/utils/outputs.js`.
+- `cache/<format>/<list>.sha512` decides whether a list is regenerated. It is written after the output, and a deprecated list has no hash. Changing `formats.js`, `parseTemplate.js` or `renderList.js` regenerates every list.
+- GitHub rejects files over 100 MB, so bigger lists are split into `<list>_2`, `<list>_3`. Parts may only be cut at line ends.
 
 ### Web server (`www/`)
 - **`server.js`** - Express app; in production runs as PM2 cluster (workers per CPU)
-- **Primary process** handles MongoDB/Redis connections, stats aggregation (Redis → MongoDB every 5 min), and the cron jobs (`www/cron/index.js`, `node-cron` - only registered here, never in per-CPU workers, to avoid running each job N times)
+- **Primary process** handles MongoDB/Redis connections, stats aggregation (Redis → MongoDB every 5 min), and the cron jobs (`www/cron/index.js`, `cron` - only registered here, never in per-CPU workers, to avoid running each job N times)
 - **Worker processes** handle HTTP requests
 - **`websocket.js`** - Real-time metrics broadcast (max 80 clients per worker, 2s interval). Attached by `server.js` to every worker's HTTP server (`attach(server, { allowedOrigin })`, `noServer` mode, upgrade on `/ws` on the same port, origin checked against `DOMAIN`/`Host`), so there is no separate port; `close()` runs on shutdown
 - Routes: `/`, `/metrics`, `/update-schedule`, `/api/v1/blocklist/check`, `/api/v1/reports/false-positive`, `/api/v1/edge/hit` (internal, called by the Cloudflare Worker), `/docs/`
@@ -71,7 +76,8 @@ REDIS_PASSWD=...
 
 | Workflow | Trigger | Purpose |
 |---|---|---|
-| `lint.yml` | Push to `lists/` | Validate domain format |
+| `lint.yml` | Pull request changing `lists/` or `scripts/` | Validate domains, run unit tests |
+| `apply-whitelist.yml` | Push to `whitelists/` on main | Apply the whitelist, regenerate affected lists |
 | `download-blocklists.yml` | Cron `0 */3 * * *` | Download external lists, regenerate all formats |
 | `update-blocklists.yml` | Push to `lists/` on main | Process manual list changes, push to blocklists branch |
 
