@@ -68,3 +68,7 @@ test('renderList uses the syntax of the format', () => {
 	assert.match(render('adguard', ['a.com'])[0], /^! Title\n\|\|a\.com\^\n$/);
 	assert.match(render('rpz', ['www.a.com', 'a.com'])[0], /2026010203 [\s\S]*; Title\na\.com CNAME \.\n\*\.a\.com CNAME \.\n$/);
 });
+
+test('renderList never widens an RPZ rule to a parent domain', () => {
+	assert.match(render('rpz', ['www.com', 'www.co.uk'])[0], /; Title\nwww\.com CNAME \.\n\*\.www\.com CNAME \.\nwww\.co\.uk CNAME \.\n\*\.www\.co\.uk CNAME \.\n$/);
+});

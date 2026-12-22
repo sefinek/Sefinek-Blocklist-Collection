@@ -1,8 +1,11 @@
 const formatEach = toLine => domains => domains.map(toLine);
 
+// Never shorten "www.name" to "name" when only the former is listed, "www.com" would block the whole .com TLD
 const toRpzLines = domains => {
-	const names = new Set(domains.map(domain => domain.replace(/^www\./, '')));
-	return [...names].flatMap(name => [`${name} CNAME .`, `*.${name} CNAME .`]);
+	const names = new Set(domains);
+	return [...names]
+		.filter(name => !name.startsWith('www.') || !names.has(name.slice('www.'.length)))
+		.flatMap(name => [`${name} CNAME .`, `*.${name} CNAME .`]);
 };
 
 const toRpzPreamble = serial => `$TTL 300\n@ SOA localhost. root.localhost. ${serial} 43200 3600 259200 300\n  NS  localhost.\n`;
