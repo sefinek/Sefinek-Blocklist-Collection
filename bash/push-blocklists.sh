@@ -5,7 +5,13 @@ readonly title="$1"
 cd "$(dirname "${BASH_SOURCE[0]}")/../blocklists"
 
 git pull --ff-only origin blocklists
-git add --sparse templates/ generated/ cache/
+
+paths=(templates/ cache/)
+# CI does not check out generated/, so it is missing when no list was regenerated
+if [[ -d generated ]]; then
+  paths+=(generated/)
+fi
+git add --sparse "${paths[@]}"
 
 # Rename detection and the commit summary would download the old generated files from GitHub
 changed_files=$(git diff --cached --name-only --no-renames | grep -v '^cache/' || true)
