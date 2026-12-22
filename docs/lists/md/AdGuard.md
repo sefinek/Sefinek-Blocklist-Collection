@@ -41,7 +41,6 @@ https://blocklist.sefinek.net/generated/v1/adguard/gambling/MajkiIT/gambling-hos
 https://blocklist.sefinek.net/generated/v1/adguard/gambling/sefinek.hosts.txt
 https://blocklist.sefinek.net/generated/v1/adguard/gambling/sefinek.hosts2.txt
 https://blocklist.sefinek.net/generated/v1/adguard/gambling/StevenBlack/hosts.fork.txt
-https://blocklist.sefinek.net/generated/v1/adguard/gambling/TrustPositif/gambling-indonesia.fork.txt
 https://blocklist.sefinek.net/generated/v1/adguard/games/league-of-legends.txt
 https://blocklist.sefinek.net/generated/v1/adguard/games/valorant.txt
 https://blocklist.sefinek.net/generated/v1/adguard/malicious/AssoEchap/stalkerware-indicators.fork.txt
