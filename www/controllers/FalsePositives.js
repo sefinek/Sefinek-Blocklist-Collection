@@ -2,6 +2,7 @@ const { validationResult } = require('express-validator');
 const mailer = require('../services/mailer.js');
 const domainSearch = require('../services/domainSearch.js');
 const RedisClient = require('../services/redis.js');
+const renderReportedDomain = require('../utils/renderReportedDomain.js');
 
 const FP_TTL = 5 * 24 * 60 * 60; // 5 days in seconds
 const fpKey = domain => `fp:reported:${domain}`;
@@ -60,12 +61,8 @@ exports.submit = async (req, res) => {
 		const now = new Date();
 		const dateStr = `${now.toLocaleString('en-GB', { timeZone: 'Europe/Warsaw', dateStyle: 'full', timeStyle: 'medium' })} (${now.toLocaleString('pl-PL', { timeZone: 'Europe/Warsaw', dateStyle: 'full', timeStyle: 'medium' })})`;
 
-		const domainBlocksHtml = reportable.map(r => {
-			const defanged = r.domain.replace(/\./g, '[.]');
-			const matches = r.matches ?? [];
-			const matchListHtml = matches.map(m => `<li><a href="https://blocklist.sefinek.net${m.siteUrl}">https://blocklist.sefinek.net${m.siteUrl}</a></li>`).join('');
-			return `<b>Domain:</b> ${defanged}<br><b>Found in (${matches.length} ${matches.length !== 1 ? 'matches' : 'match'}):</b><ul>${matchListHtml}</ul><b>Reason:</b><br>${r.reason.replace(/\n/g, '<br>')}`;
-		}).join('<hr>');
+		// The confirmation goes to an unverified address, so it must not carry any text written by the sender
+		const confirmationBlocksHtml = reportable.map(({ domain, matches }) => renderReportedDomain({ domain, matches })).join('<hr>');
 
 		const confirmationMessageId = email
 			? `<fp-${Date.now()}-${Math.random().toString(36).slice(2)}@blocklist.sefinek.net>`
@@ -86,7 +83,7 @@ exports.submit = async (req, res) => {
 <b>Date:</b> ${dateStr}<br>
 <b>Reply required:</b> ${email ? 'Yes' : 'No'}<br>
 <br><br>
-${domainBlocksHtml}`,
+${reportable.map(renderReportedDomain).join('<hr>')}`,
 		});
 
 		Promise.all(reportable.map(r => RedisClient.set(fpKey(r.domain), '1', { EX: FP_TTL })))
@@ -108,7 +105,7 @@ ${domainBlocksHtml}`,
 </p>
 <p><small><b>P.S.</b> Your email address was used solely to send this confirmation. It will not be stored in any database, will not be processed by <a href="https://sefinek.net">sefinek.net</a> in any other way, and will not be used for any other purpose.</small></p>
 <hr>
-${domainBlocksHtml}`,
+${confirmationBlocksHtml}`,
 			}).catch(err => console.error('Failed to send FP confirmation email:', err.message));
 		}
 

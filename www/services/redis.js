@@ -9,6 +9,8 @@ const RedisClient = createClient({
 	},
 	database: 8,
 	password: process.env.REDIS_PASSWD,
+	// Queued commands would hang every request while Redis is down
+	disableOfflineQueue: true,
 });
 
 let isDown = false;

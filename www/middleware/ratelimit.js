@@ -10,6 +10,7 @@ const makeLimit = (windowMs, limit, prefix, options = {}) => rateLimit({
 	limit,
 	standardHeaders: 'draft-7',
 	legacyHeaders: false,
+	passOnStoreError: true,
 	store: new RedisStore({ sendCommand, prefix }),
 	...options,
 });

@@ -64,12 +64,16 @@ let broadcastInterval = null;
 let heartbeatInterval = null;
 
 wss.on('connection', (ws, req) => {
+	// Attached before anything else, an invalid frame without a listener crashes the worker
+	ws.on('error', err => console.error('WebSocket error:', err.message));
+
 	if (wss.clients.size > MAX_CLIENTS) {
 		ws.close(1008, 'Server at capacity');
 		return;
 	}
 
-	const ip = req.headers['x-forwarded-for']?.split(',')[0].trim() || req.socket.remoteAddress || 'unknown';
+	// Cloudflare overwrites CF-Connecting-IP, but keeps the client's own X-Forwarded-For entries at the front
+	const ip = req.headers['cf-connecting-ip'] || req.headers['x-forwarded-for']?.split(',').at(-1).trim() || req.socket.remoteAddress || 'unknown';
 
 	const existing = connectedIps.get(ip);
 	if (existing && existing.readyState === WebSocket.OPEN) {
@@ -96,12 +100,12 @@ wss.on('connection', (ws, req) => {
 		}
 		console.log(`WebSocket disconnected from ${ip}`);
 	});
-	ws.on('error', err => console.error('WebSocket error:', err));
 });
 
 const reject = (socket, status, text) => {
-	socket.write(`HTTP/1.1 ${status} ${text}\r\nConnection: close\r\n\r\n`);
-	socket.destroy();
+	socket.on('error', () => socket.destroy());
+	socket.once('finish', () => socket.destroy());
+	socket.end(`HTTP/1.1 ${status} ${text}\r\nConnection: close\r\n\r\n`);
 };
 
 const isAllowedOrigin = (req, allowedOrigin) => {
@@ -117,7 +121,7 @@ const isAllowedOrigin = (req, allowedOrigin) => {
 
 const attach = (server, { allowedOrigin }) => {
 	server.on('upgrade', (req, socket, head) => {
-		if (new URL(req.url, 'http://localhost').pathname !== WS_PATH) return reject(socket, 404, 'Not Found');
+		if (req.url.split('?')[0] !== WS_PATH) return reject(socket, 404, 'Not Found');
 		if (!isAllowedOrigin(req, allowedOrigin)) return reject(socket, 403, 'Forbidden');
 
 		wss.handleUpgrade(req, socket, head, ws => wss.emit('connection', ws, req));

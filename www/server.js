@@ -21,7 +21,7 @@ app.set('views', './www/views');
 app.use(helmet({
 	contentSecurityPolicy: {
 		directives: {
-			scriptSrc: ['\'self\'', 'https://cdn.jsdelivr.net'],
+			scriptSrc: ['\'self\'', 'https://cdn.jsdelivr.net/npm/chart.js@4.6.2/'],
 			imgSrc: ['\'self\'', 'https://sefinek.net', 'https://cdn.sefinek.net'],
 			connectSrc: ['\'self\'', 'https://blocklist.sefinek.net', 'ws:', 'wss:', 'https://cdn.jsdelivr.net'],
 		},
@@ -30,10 +30,10 @@ app.use(helmet({
 }));
 app.use(express.static('./www/public'));
 app.use(morgan);
+app.use(timeout({ ms: 10 * 1000, onTimeout }));
 if (isProd) app.use(limiter);
 app.use(express.json({ limit: '8kb' }));
 app.use(express.urlencoded({ extended: false, limit: '8kb' }));
-app.use(timeout({ ms: 10 * 1000, onTimeout }));
 
 // Routes
 const IndexRouter = require('./routes/Index.js');
