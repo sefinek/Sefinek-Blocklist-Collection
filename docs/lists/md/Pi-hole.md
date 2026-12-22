@@ -68,7 +68,6 @@ https://blocklist.sefinek.net/generated/v1/0.0.0.0/porn/StevenBlack/porn.fork.tx
 https://blocklist.sefinek.net/generated/v1/0.0.0.0/scam/durablenapkin/scamblocklist.fork.txt
 https://blocklist.sefinek.net/generated/v1/0.0.0.0/scam/hagezi/fake.fork.txt
 https://blocklist.sefinek.net/generated/v1/0.0.0.0/scam/sefinek.hosts.txt
-https://blocklist.sefinek.net/generated/v1/0.0.0.0/scam/ShadowWhisperer/scam.fork.txt
 https://blocklist.sefinek.net/generated/v1/0.0.0.0/sites/gamebanana.txt
 https://blocklist.sefinek.net/generated/v1/0.0.0.0/sites/lgbtqplus.txt
 https://blocklist.sefinek.net/generated/v1/0.0.0.0/sites/ometv.txt
