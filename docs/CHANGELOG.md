@@ -7,11 +7,17 @@ It is also the place where you can suggest new lists, report bugs or false posit
 The project follows semantic versioning. Thank you for using Sefinek Blocklists!
 
 
-## Version 0.25.1 from 22.12.2026
-1. Fixed overly broad rules in some RPZ lists. If you use RPZ, please update your lists.
-2. Retired the TrustPositif and Ente.dev lists, as their sources are no longer available.
-3. Improved the reliability of list updates.
-4. Website fixes and stability improvements.
+## Version 0.26.0 from 22.12.2026
+1. Added 13 HaGeZi lists to the default collection: Threat Intelligence Feeds, Fake, Pop-Up Ads, and 10 native tracker lists for Apple, Huawei, LG webOS, Microsoft, OPPO and Realme, Roku, Samsung, TikTok, Vivo, and Xiaomi devices and services.
+2. Added 5 optional HaGeZi lists: Anti-Piracy, Social Networks, URL Shortener, Encrypted DNS Bypass, and Encrypted DNS/VPN/Tor/Proxy Bypass. They block legitimate services on purpose, so they are not part of the default collection.
+3. Added two optional lists of our own: `sites/ip-lookup.txt` blocks websites that show your public IP address, and `paranoid/ip-lookup-api.txt` blocks the APIs that apps use to check it. The second one may break dynamic DNS clients and other software. Neither of them hides your IP address.
+4. Retired 12 lists that were outdated, duplicated other lists, or caused too many false positives, including RPiList Spam Mails, StopForumSpam, NoCoin, Prigent Crypto, and ShadowWhisperer Scam. The cryptojacking and spam categories no longer have any active lists.
+5. Retired the TrustPositif and Ente.dev lists, as their sources are no longer available.
+6. Fixed false positives for 29 domains, including HubSpot, Mailchimp, Brightcove, Azure Rights Management, and several cookie consent platforms.
+7. The Smart TV list is now downloaded directly from its original author, Perflyst.
+8. Fixed overly broad rules in some RPZ lists. If you use RPZ, please update your lists.
+9. Improved the reliability of list updates.
+10. Website fixes and stability improvements.
 
 
 ## Version 0.25.0 from 05.12.2026

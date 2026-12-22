@@ -65,12 +65,8 @@ Subsequently, usually within 1 day, the false positive entry will be automatical
 <details>
   <summary>Click here to view 👀</summary>
 
-  - **Abuse:** Blocks domains associated with harassment or online abuse.
   - **Ads:** Blocks domains serving advertisements.
-  - **AMP Hosts:** Blocks Accelerated Mobile Pages hosts, which often display ads and track users.
-  - **Cryptomining:** Blocks domains that exploit devices for cryptocurrency mining.
   - **Dating Services:** Blocks dating platforms and related scam domains.
-  - **Drugs:** Blocks domains promoting or selling drugs.
   - **Fake News:** Blocks domains known for publishing misleading or false information.
   - **Gambling:** Blocks online gambling websites.
   - **Hate Speech and Low-Quality Sites:** Blocks domains promoting hate speech, disinformation, or low-quality content.
@@ -78,10 +74,7 @@ Subsequently, usually within 1 day, the false positive entry will be automatical
   - **Phishing:** Blocks domains used for phishing attacks.
   - **Piracy:** Blocks domains distributing illegal content.
   - **Pornography:** Blocks adult content domains.
-  - **Ransomware:** Blocks domains associated with ransomware activity.
-  - **Redirects:** Blocks domains that redirect users to unwanted or deceptive pages.
   - **Scams:** Blocks domains involved in fraudulent or scam activities.
-  - **Spam:** Blocks domains associated with unsolicited communications.
   - **Spyware:** Blocks domains distributing spyware or adware.
   - **Telemetry and Tracking:** Blocks domains used for tracking and analytics.
   - **Useless Sites:** Blocks parked or low-value domains with no meaningful content.

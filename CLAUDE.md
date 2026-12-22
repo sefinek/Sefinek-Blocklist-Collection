@@ -90,6 +90,6 @@ User-submitted domains in `lists/` are organized by: `ads`, `crypto`, `dating`, 
 
 `lists/paranoid/` and `paranoid/` output hold opt-in paranoid lists that may break apps: `telemetry.txt` (telemetry domains that standard lists allow only because apps, games or websites need them) and external lists such as HaGeZi Ultimate. Global whitelist entries (domain without a path) do not apply to it.
 
-`docs/lists/md/` is the default collection. Lists that block legitimate services on purpose (`dns-bypass/`, `piracy/hagezi/`, `social/hagezi/`) are opt-in, so do not add them there.
+`docs/lists/md/` is the default collection. Lists that block legitimate services on purpose (`dns-bypass/`, `piracy/hagezi/`, `social/hagezi/`, `url-shorteners/`, `sites/ip-lookup.txt`) are opt-in, so do not add them there.
 
 False positives are added to `whitelists/main.txt`; file-specific exceptions are supported.
