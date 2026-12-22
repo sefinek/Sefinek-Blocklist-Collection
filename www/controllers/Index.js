@@ -1,5 +1,5 @@
 const Marked = require('marked');
-const { CronExpressionParser } = require('cron-parser');
+const { CronTime } = require('cron');
 const { getFullDate } = require('../utils/time.js');
 const { version } = require('../../package.json');
 const Stats = require('../database/models/request-stats.model');
@@ -16,6 +16,8 @@ const UPDATE_SCHEDULE = {
 	localTimes: ['01:00', '06:00'],
 	localCronNote: 'at minute 0, past hours 1 and 6',
 };
+
+const getNextRun = (cronTime, timeZone) => new CronTime(cronTime, timeZone).sendAt().toJSDate().toISOString();
 
 const normalizeOffsetLabel = value => {
 	if (!value) return value;
@@ -58,12 +60,12 @@ exports.index = async (req, res) => {
 };
 
 exports.updateSchedule = (req, res) => {
-	const tzOptions = { tz: UPDATE_SCHEDULE.timeZone, currentDate: Date.now() };
-	const github = CronExpressionParser.parse(UPDATE_SCHEDULE.githubCron, tzOptions);
-	const remote = CronExpressionParser.parse(UPDATE_SCHEDULE.localCron, tzOptions);
-
 	res.render('update-schedule.ejs', {
-		cron: { github: github.next().toISOString(), remote: remote.next().toISOString() },
+		cron: {
+			// GitHub Actions schedules always run in UTC
+			github: getNextRun(UPDATE_SCHEDULE.githubCron, 'UTC'),
+			remote: getNextRun(UPDATE_SCHEDULE.localCron, UPDATE_SCHEDULE.timeZone),
+		},
 		sync: {
 			cron: UPDATE_SCHEDULE.localCron,
 			cronNote: UPDATE_SCHEDULE.localCronNote,

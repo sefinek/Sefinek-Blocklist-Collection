@@ -19,6 +19,6 @@ exports.internalError = (err, req, res, next) => {
 	res.status(500).render('errors/500.ejs');
 };
 
-exports.onTimeout = (req, res) => {
+exports.onTimeout = res => {
 	res.status(503).render('errors/503.ejs');
 };
