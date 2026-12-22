@@ -7,6 +7,13 @@ It is also the place where you can suggest new lists, report bugs or false posit
 The project follows semantic versioning. Thank you for using Sefinek Blocklists!
 
 
+## Version 0.25.1 from 22.12.2026
+1. Fixed overly broad rules in some RPZ lists. If you use RPZ, please update your lists.
+2. Retired the TrustPositif and Ente.dev lists, as their sources are no longer available.
+3. Improved the reliability of list updates.
+4. Website fixes and stability improvements.
+
+
 ## Version 0.25.0 from 05.12.2026
 1. Removed `sites/youtube-extended.txt`. Its old URLs now redirect to `sites/youtube.txt`.
 2. Expanded `sites/youtube.txt` from 51 to 540 entries, including country-specific domains, YouTube Kids domains, and missing subdomains and API domains.
