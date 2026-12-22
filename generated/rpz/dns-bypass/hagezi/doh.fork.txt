@@ -1,5 +1,5 @@
 $TTL 300
-@ SOA localhost. root.localhost. 2026122205 43200 3600 259200 300
+@ SOA localhost. root.localhost. 2026122209 43200 3600 259200 300
   NS  localhost.
 ;       _____   ______   ______   _____   _   _   ______   _  __        ____    _         ____     _____   _  __  _        _____    _____   _______
 ;      / ____| |  ____| |  ____| |_   _| | \ | | |  ____| | |/ /       |  _ \  | |       / __ \   / ____| | |/ / | |      |_   _|  / ____| |__   __|
@@ -10,12 +10,12 @@ $TTL 300
 ;
 ; Title: HaGeZi's Encrypted DNS Bypass - stop people from sneaking around your DNS!
 ; Description: Prevent methods to bypass your DNS, blocks encrypted DNS only
-; Entries: 3,575 domains
+; Entries: 3,589 domains
 ; Source: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/doh-onlydomains.txt | https://github.com/hagezi/dns-blocklists
 ; License: https://github.com/hagezi/dns-blocklists/blob/main/LICENSE
 ; Format: RPZ
 ; Expires: 1 day
-; Last updated: December 22, 2026 at 5:56 AM UTC | 2026-12-22T05:56:12.430Z
+; Last updated: December 22, 2026 at 9:46 AM UTC | 2026-12-22T09:46:43.118Z
 ;
 ; This file is part of the Sefinek Blocklist Collection, maintained by Sefinek.
 ; Homepage: https://blocklist.sefinek.net
@@ -727,6 +727,8 @@ dns.bitup.de CNAME .
 *.dns.bitup.de CNAME .
 dns-tls.bitwiseshift.net CNAME .
 *.dns-tls.bitwiseshift.net CNAME .
+jp1.dns.biuwk.com CNAME .
+*.jp1.dns.biuwk.com CNAME .
 sgp1.dns.biuwk.com CNAME .
 *.sgp1.dns.biuwk.com CNAME .
 ytta.localhostaddr.biz.id CNAME .
@@ -1619,6 +1621,8 @@ dns.dns-over-https.com CNAME .
 *.dns.dns-over-https.com CNAME .
 dns.dns-vanhuynh.click CNAME .
 *.dns.dns-vanhuynh.click CNAME .
+dns.dns214412.com CNAME .
+*.dns.dns214412.com CNAME .
 pub.am.dns24.online CNAME .
 *.pub.am.dns24.online CNAME .
 doh.dns4all.eu CNAME .
@@ -2195,6 +2199,8 @@ sabeendns.duckdns.org CNAME .
 *.sabeendns.duckdns.org CNAME .
 salvadoserver.duckdns.org CNAME .
 *.salvadoserver.duckdns.org CNAME .
+sanopen.duckdns.org CNAME .
+*.sanopen.duckdns.org CNAME .
 secdnsencr.duckdns.org CNAME .
 *.secdnsencr.duckdns.org CNAME .
 site-2.duckdns.org CNAME .
@@ -2229,6 +2235,8 @@ vasya-dns.duckdns.org CNAME .
 *.vasya-dns.duckdns.org CNAME .
 vdskn.duckdns.org CNAME .
 *.vdskn.duckdns.org CNAME .
+voxda-dns2.duckdns.org CNAME .
+*.voxda-dns2.duckdns.org CNAME .
 wanttolearndns3.duckdns.org CNAME .
 *.wanttolearndns3.duckdns.org CNAME .
 wired-guardian.duckdns.org CNAME .
@@ -2987,6 +2995,8 @@ pi.homeanywhere.org CNAME .
 *.pi.homeanywhere.org CNAME .
 isolacje.homeip.net CNAME .
 *.isolacje.homeip.net CNAME .
+ts-dns.homeip.net CNAME .
+*.ts-dns.homeip.net CNAME .
 adguard01.homepeter.de CNAME .
 *.adguard01.homepeter.de CNAME .
 dns.hopsken.com CNAME .
@@ -3691,6 +3701,8 @@ doh.libredns.gr CNAME .
 *.doh.libredns.gr CNAME .
 dot.libredns.gr CNAME .
 *.dot.libredns.gr CNAME .
+nxs.likeoo.xyz CNAME .
+*.nxs.likeoo.xyz CNAME .
 dns.lildinosaur.com CNAME .
 *.dns.lildinosaur.com CNAME .
 dns.lilith.cloud CNAME .
@@ -3803,6 +3815,8 @@ dns.malhuda.com CNAME .
 *.dns.malhuda.com CNAME .
 dns.mandre.dev CNAME .
 *.dns.mandre.dev CNAME .
+adguardhome.mangowreath.fun CNAME .
+*.adguardhome.mangowreath.fun CNAME .
 adguard.manmademagic.com CNAME .
 *.adguard.manmademagic.com CNAME .
 dns.maolaohei.xyz CNAME .
@@ -4433,6 +4447,8 @@ dns.omee4.ru CNAME .
 *.dns.omee4.ru CNAME .
 one.one.one.one CNAME .
 *.one.one.one.one CNAME .
+brazil.one-telecom.ru CNAME .
+*.brazil.one-telecom.ru CNAME .
 doh.onedns.net CNAME .
 *.doh.onedns.net CNAME .
 doh-pure.onedns.net CNAME .
@@ -4567,6 +4583,8 @@ dns.paxavemedia.com CNAME .
 *.dns.paxavemedia.com CNAME .
 vps-ovh.pb2004.pl CNAME .
 *.vps-ovh.pb2004.pl CNAME .
+dns2.pc-assist.ru CNAME .
+*.dns2.pc-assist.ru CNAME .
 dns.pccoach.nl CNAME .
 *.dns.pccoach.nl CNAME .
 rpz-public-resolver1.rrdns.pch.net CNAME .
@@ -4655,6 +4673,8 @@ draco.plan9-ns2.com CNAME .
 *.draco.plan9-ns2.com CNAME .
 door.plasmadancer.ru CNAME .
 *.door.plasmadancer.ru CNAME .
+dns.plasx.win CNAME .
+*.dns.plasx.win CNAME .
 secure-dns.pleumkungz.com CNAME .
 *.secure-dns.pleumkungz.com CNAME .
 thanos.pleumkungz.com CNAME .
@@ -4917,6 +4937,8 @@ adguard.rdekuyper.nl CNAME .
 *.1.rdnls.ru CNAME .
 hk.reaticle.com CNAME .
 *.hk.reaticle.com CNAME .
+dns.redlinelabs.io CNAME .
+*.dns.redlinelabs.io CNAME .
 dns.redroot.cc CNAME .
 *.dns.redroot.cc CNAME .
 dns.redvau.lt CNAME .
@@ -5907,6 +5929,8 @@ dns-1.wil.cloud CNAME .
 *.dns-1.wil.cloud CNAME .
 dns-2.wil.cloud CNAME .
 *.dns-2.wil.cloud CNAME .
+adguard.wildvideozoo.com CNAME .
+*.adguard.wildvideozoo.com CNAME .
 adguard.willhotard.com CNAME .
 *.adguard.willhotard.com CNAME .
 dns.wincservices.com CNAME .
@@ -6065,10 +6089,10 @@ adguard.youler.com CNAME .
 *.adguard.youler.com CNAME .
 dns.youni.win CNAME .
 *.dns.youni.win CNAME .
+fei.youtop.top CNAME .
+*.fei.youtop.top CNAME .
 dus.ysbs.uk CNAME .
 *.dus.ysbs.uk CNAME .
-doh.yspv.ru CNAME .
-*.doh.yspv.ru CNAME .
 dns.ytpom.ru CNAME .
 *.dns.ytpom.ru CNAME .
 dns2.ytpom.ru CNAME .
@@ -6143,6 +6167,8 @@ xyz3.zmjflow.com CNAME .
 *.xyz3.zmjflow.com CNAME .
 dns.zmobiletech.com CNAME .
 *.dns.zmobiletech.com CNAME .
+dns2.zmobiletech.com CNAME .
+*.dns2.zmobiletech.com CNAME .
 dns.zombire.ru CNAME .
 *.dns.zombire.ru CNAME .
 online.zotio.ru CNAME .
@@ -7091,6 +7117,8 @@ veraris.online CNAME .
 *.veraris.online CNAME .
 vernikpro.ru CNAME .
 *.vernikpro.ru CNAME .
+vihoma.name CNAME .
+*.vihoma.name CNAME .
 vik.ro CNAME .
 *.vik.ro CNAME .
 villalazza.stream CNAME .

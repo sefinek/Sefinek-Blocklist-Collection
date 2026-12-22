@@ -7,12 +7,12 @@
 #
 # Title: HaGeZi's Encrypted DNS Bypass - stop people from sneaking around your DNS!
 # Description: Prevent methods to bypass your DNS, blocks encrypted DNS only
-# Entries: 3,575 domains
+# Entries: 3,589 domains
 # Source: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/doh-onlydomains.txt | https://github.com/hagezi/dns-blocklists
 # License: https://github.com/hagezi/dns-blocklists/blob/main/LICENSE
 # Format: Dnsmasq
 # Expires: 1 day
-# Last updated: December 22, 2026 at 5:56 AM UTC | 2026-12-22T05:56:12.430Z
+# Last updated: December 22, 2026 at 9:46 AM UTC | 2026-12-22T09:46:43.118Z
 #
 # This file is part of the Sefinek Blocklist Collection, maintained by Sefinek.
 # Homepage: https://blocklist.sefinek.net
@@ -371,6 +371,7 @@ server=/dns.bitservices.io/
 server=/adguard.bitteeinbyte.de/
 server=/dns.bitup.de/
 server=/dns-tls.bitwiseshift.net/
+server=/jp1.dns.biuwk.com/
 server=/sgp1.dns.biuwk.com/
 server=/ytta.localhostaddr.biz.id/
 server=/resolver.blackaeros.ru/
@@ -817,6 +818,7 @@ server=/proariel.dns-dynamic.net/
 server=/dns.dns-heimdall.com/
 server=/dns.dns-over-https.com/
 server=/dns.dns-vanhuynh.click/
+server=/dns.dns214412.com/
 server=/pub.am.dns24.online/
 server=/doh.dns4all.eu/
 server=/doh64.dns4all.eu/
@@ -1105,6 +1107,7 @@ server=/rexdns.duckdns.org/
 server=/rsanchez88.duckdns.org/
 server=/sabeendns.duckdns.org/
 server=/salvadoserver.duckdns.org/
+server=/sanopen.duckdns.org/
 server=/secdnsencr.duckdns.org/
 server=/site-2.duckdns.org/
 server=/site-3.duckdns.org/
@@ -1122,6 +1125,7 @@ server=/uhomelab.duckdns.org/
 server=/unixfox.duckdns.org/
 server=/vasya-dns.duckdns.org/
 server=/vdskn.duckdns.org/
+server=/voxda-dns2.duckdns.org/
 server=/wanttolearndns3.duckdns.org/
 server=/wired-guardian.duckdns.org/
 server=/workcavestl.duckdns.org/
@@ -1501,6 +1505,7 @@ server=/dns4.home-albrecht.com/
 server=/dns5.home-albrecht.com/
 server=/pi.homeanywhere.org/
 server=/isolacje.homeip.net/
+server=/ts-dns.homeip.net/
 server=/adguard01.homepeter.de/
 server=/dns.hopsken.com/
 server=/2wired.hopto.org/
@@ -1853,6 +1858,7 @@ server=/dns.libost.xyz/
 server=/us.libost.xyz/
 server=/doh.libredns.gr/
 server=/dot.libredns.gr/
+server=/nxs.likeoo.xyz/
 server=/dns.lildinosaur.com/
 server=/dns.lilith.cloud/
 server=/dns.limitlessas.no/
@@ -1909,6 +1915,7 @@ server=/dnsserver.mailchan.eu/
 server=/dns.maitrekuc.fr/
 server=/dns.malhuda.com/
 server=/dns.mandre.dev/
+server=/adguardhome.mangowreath.fun/
 server=/adguard.manmademagic.com/
 server=/dns.maolaohei.xyz/
 server=/dns.maomaovpn.com/
@@ -2224,6 +2231,7 @@ server=/dns.olpploiopkuyhiopsfrt.info/
 server=/dns.omada.cafe/
 server=/dns.omee4.ru/
 server=/one.one.one.one/
+server=/brazil.one-telecom.ru/
 server=/doh.onedns.net/
 server=/doh-pure.onedns.net/
 server=/adns.onlinetools.rocks/
@@ -2291,6 +2299,7 @@ server=/wg.pastorov.ru/
 server=/nas.patrick-antoine.fr/
 server=/dns.paxavemedia.com/
 server=/vps-ovh.pb2004.pl/
+server=/dns2.pc-assist.ru/
 server=/dns.pccoach.nl/
 server=/rpz-public-resolver1.rrdns.pch.net/
 server=/dns.draco.pe.kr/
@@ -2335,6 +2344,7 @@ server=/pluton.plan9-dns.com/
 server=/hydra.plan9-ns1.com/
 server=/draco.plan9-ns2.com/
 server=/door.plasmadancer.ru/
+server=/dns.plasx.win/
 server=/secure-dns.pleumkungz.com/
 server=/thanos.pleumkungz.com/
 server=/dns.pleymor.com/
@@ -2466,6 +2476,7 @@ server=/dns.rbn.gr/
 server=/adguard.rdekuyper.nl/
 server=/1.rdnls.ru/
 server=/hk.reaticle.com/
+server=/dns.redlinelabs.io/
 server=/dns.redroot.cc/
 server=/dns.redvau.lt/
 server=/cdn.refined.pro/
@@ -2961,6 +2972,7 @@ server=/dns1-secure.wifire.it/
 server=/adguard.wifri.space/
 server=/dns-1.wil.cloud/
 server=/dns-2.wil.cloud/
+server=/adguard.wildvideozoo.com/
 server=/adguard.willhotard.com/
 server=/dns.wincservices.com/
 server=/tls.windyvale.net/
@@ -3040,8 +3052,8 @@ server=/appart.yoannchappaz.best/
 server=/com.you-seen.fr/
 server=/adguard.youler.com/
 server=/dns.youni.win/
+server=/fei.youtop.top/
 server=/dus.ysbs.uk/
-server=/doh.yspv.ru/
 server=/dns.ytpom.ru/
 server=/dns2.ytpom.ru/
 server=/dns.yu.dev/
@@ -3079,6 +3091,7 @@ server=/dns.zky666.fun/
 server=/xyz2.zmjflow.com/
 server=/xyz3.zmjflow.com/
 server=/dns.zmobiletech.com/
+server=/dns2.zmobiletech.com/
 server=/dns.zombire.ru/
 server=/online.zotio.ru/
 server=/cdn.zovcor.com/
@@ -3553,6 +3566,7 @@ server=/vadim.online/
 server=/vasiliysoldatkin.ru/
 server=/veraris.online/
 server=/vernikpro.ru/
+server=/vihoma.name/
 server=/vik.ro/
 server=/villalazza.stream/
 server=/vladpro.ru/

@@ -1,5 +1,5 @@
 $TTL 300
-@ SOA localhost. root.localhost. 2026122205 43200 3600 259200 300
+@ SOA localhost. root.localhost. 2026122209 43200 3600 259200 300
   NS  localhost.
 ;       _____   ______   ______   _____   _   _   ______   _  __        ____    _         ____     _____   _  __  _        _____    _____   _______
 ;      / ____| |  ____| |  ____| |_   _| | \ | | |  ____| | |/ /       |  _ \  | |       / __ \   / ____| | |/ / | |      |_   _|  / ____| |__   __|
@@ -10,12 +10,12 @@ $TTL 300
 ;
 ; Title: HaGeZi's Anti-Piracy - blocks piracy sites!
 ; Description: Blocks sites and services mainly used for illegally distributing copyrighted content.
-; Entries: 63,894 domains
+; Entries: 63,885 domains
 ; Source: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/anti.piracy-onlydomains.txt | https://github.com/hagezi/dns-blocklists
 ; License: https://github.com/hagezi/dns-blocklists/blob/main/LICENSE
 ; Format: RPZ
 ; Expires: 1 day
-; Last updated: December 22, 2026 at 5:56 AM UTC | 2026-12-22T05:56:12.430Z
+; Last updated: December 22, 2026 at 9:46 AM UTC | 2026-12-22T09:46:43.118Z
 ;
 ; This file is part of the Sefinek Blocklist Collection, maintained by Sefinek.
 ; Homepage: https://blocklist.sefinek.net
@@ -2437,6 +2437,8 @@ archive.torrentonline.cc CNAME .
 *.archive.torrentonline.cc CNAME .
 coeus.torrentonline.cc CNAME .
 *.coeus.torrentonline.cc CNAME .
+hidden.torrentonline.cc CNAME .
+*.hidden.torrentonline.cc CNAME .
 node01.torrentonline.cc CNAME .
 *.node01.torrentonline.cc CNAME .
 obey.torrentonline.cc CNAME .
@@ -2447,6 +2449,8 @@ tracker.torrentparty.com CNAME .
 *.tracker.torrentparty.com CNAME .
 tracker.torrentseeds.org CNAME .
 *.tracker.torrentseeds.org CNAME .
+t1.torrentstream.org CNAME .
+*.t1.torrentstream.org CNAME .
 http1.torrust-tracker-demo.com CNAME .
 *.http1.torrust-tracker-demo.com CNAME .
 udp1.torrust-tracker-demo.com CNAME .
@@ -4857,6 +4861,8 @@ tracker.zum.bi CNAME .
 *.123movieshd.casa CNAME .
 123movieshd.cc CNAME .
 *.123movieshd.cc CNAME .
+123movieshd.cfd CNAME .
+*.123movieshd.cfd CNAME .
 123movieshd.click CNAME .
 *.123movieshd.click CNAME .
 123movieshd.club CNAME .
@@ -6853,8 +6859,6 @@ tracker.zum.bi CNAME .
 *.3dsdb.com CNAME .
 3dsiso.com CNAME .
 *.3dsiso.com CNAME .
-3dsroms.org CNAME .
-*.3dsroms.org CNAME .
 3esk.onl CNAME .
 *.3esk.onl CNAME .
 3film-lordfilm.ru CNAME .
@@ -9167,8 +9171,6 @@ altadefinizionegratis.casa CNAME .
 *.altadefinizionegratis.casa CNAME .
 altadefinizionegratis.cc CNAME .
 *.altadefinizionegratis.cc CNAME .
-altadefinizionegratis.cfd CNAME .
-*.altadefinizionegratis.cfd CNAME .
 altadefinizionegratis.city CNAME .
 *.altadefinizionegratis.city CNAME .
 altadefinizionegratis.cloud CNAME .
@@ -18645,8 +18647,6 @@ cmovies.one CNAME .
 *.cmovies.one CNAME .
 cmovies.sbs CNAME .
 *.cmovies.sbs CNAME .
-cmovies.so CNAME .
-*.cmovies.so CNAME .
 cmovies.space CNAME .
 *.cmovies.space CNAME .
 cmovies.watch CNAME .
@@ -28353,6 +28353,8 @@ filmsenzalimiti.io CNAME .
 *.filmsenzalimiti.io CNAME .
 filmsenzalimiti.it CNAME .
 *.filmsenzalimiti.it CNAME .
+filmsenzalimiti.me CNAME .
+*.filmsenzalimiti.me CNAME .
 filmsenzalimiti.mom CNAME .
 *.filmsenzalimiti.mom CNAME .
 filmsenzalimiti.name CNAME .
@@ -35243,8 +35245,6 @@ goward-lawkraft-lordfilme.ru CNAME .
 *.goward-lawkraft-lordfilme.ru CNAME .
 gowarez.xyz CNAME .
 *.gowarez.xyz CNAME .
-gowatchseries.ac CNAME .
-*.gowatchseries.ac CNAME .
 gowatchseries.co CNAME .
 *.gowatchseries.co CNAME .
 gowori-da-lordfilme.ru CNAME .
@@ -50135,8 +50135,6 @@ lordfilm008.top CNAME .
 *.lordfilm008.top CNAME .
 lordfilm01.digital CNAME .
 *.lordfilm01.digital CNAME .
-lordfilm011.sbs CNAME .
-*.lordfilm011.sbs CNAME .
 lordfilm01w.lol CNAME .
 *.lordfilm01w.lol CNAME .
 lordfilm02.top CNAME .
@@ -50269,8 +50267,6 @@ lordfilm11.pro CNAME .
 *.lordfilm11.pro CNAME .
 lordfilm111.lol CNAME .
 *.lordfilm111.lol CNAME .
-lordfilm111.sbs CNAME .
-*.lordfilm111.sbs CNAME .
 lordfilm111xl.lol CNAME .
 *.lordfilm111xl.lol CNAME .
 lordfilm113xl.lol CNAME .
@@ -50675,8 +50671,6 @@ lordfilm23.help CNAME .
 *.lordfilm23.help CNAME .
 lordfilm231.lol CNAME .
 *.lordfilm231.lol CNAME .
-lordfilm234.sbs CNAME .
-*.lordfilm234.sbs CNAME .
 lordfilm234x.lol CNAME .
 *.lordfilm234x.lol CNAME .
 lordfilm23xs.lat CNAME .
@@ -51417,8 +51411,6 @@ lordfilm6jg.lol CNAME .
 *.lordfilm6jg.lol CNAME .
 lordfilm6n5.live CNAME .
 *.lordfilm6n5.live CNAME .
-lordfilm6r.lol CNAME .
-*.lordfilm6r.lol CNAME .
 lordfilm6r0.lol CNAME .
 *.lordfilm6r0.lol CNAME .
 lordfilm6t2.icu CNAME .
@@ -69603,8 +69595,6 @@ lordfilmsij.lat CNAME .
 *.lordfilmsij.lat CNAME .
 lordfilmsilo.biz CNAME .
 *.lordfilmsilo.biz CNAME .
-lordfilmsilver.cfd CNAME .
-*.lordfilmsilver.cfd CNAME .
 lordfilmsin.top CNAME .
 *.lordfilmsin.top CNAME .
 lordfilmsinica.icu CNAME .
@@ -70933,8 +70923,6 @@ lordfilmtelescope.sbs CNAME .
 *.lordfilmtelescope.sbs CNAME .
 lordfilmtemporary.top CNAME .
 *.lordfilmtemporary.top CNAME .
-lordfilmtender.top CNAME .
-*.lordfilmtender.top CNAME .
 lordfilmtenl.lol CNAME .
 *.lordfilmtenl.lol CNAME .
 lordfilmtenn.icu CNAME .
@@ -80279,8 +80267,6 @@ mkvcage.ws CNAME .
 *.mkvcage.ws CNAME .
 mkvcinema.best CNAME .
 *.mkvcinema.best CNAME .
-mkvcinema.bet CNAME .
-*.mkvcinema.bet CNAME .
 mkvcinema.casa CNAME .
 *.mkvcinema.casa CNAME .
 mkvcinema.lol CNAME .
@@ -81575,8 +81561,6 @@ motchilld.one CNAME .
 *.motchilld.one CNAME .
 motchilld.top CNAME .
 *.motchilld.top CNAME .
-motchilld.vip CNAME .
-*.motchilld.vip CNAME .
 motchillda.net CNAME .
 *.motchillda.net CNAME .
 motchillday.org CNAME .
@@ -81859,8 +81843,6 @@ motchillk.lol CNAME .
 *.motchillk.lol CNAME .
 motchillk.media CNAME .
 *.motchillk.media CNAME .
-motchillk.mom CNAME .
-*.motchillk.mom CNAME .
 motchillk.movie CNAME .
 *.motchillk.movie CNAME .
 motchillk.online CNAME .
@@ -86001,8 +85983,6 @@ mycimaa.mom CNAME .
 *.mycimaa.mom CNAME .
 mycimaa.monster CNAME .
 *.mycimaa.monster CNAME .
-mycimaa.rest CNAME .
-*.mycimaa.rest CNAME .
 mycimaa.sbs CNAME .
 *.mycimaa.sbs CNAME .
 mycimaa.top CNAME .
@@ -87985,6 +87965,8 @@ net123movies.com CNAME .
 *.net123movies.com CNAME .
 net123movies.xyz CNAME .
 *.net123movies.xyz CNAME .
+net20.cc CNAME .
+*.net20.cc CNAME .
 net2025.cc CNAME .
 *.net2025.cc CNAME .
 net27.cc CNAME .
@@ -93749,6 +93731,8 @@ pirlotv.football CNAME .
 *.pirlotv.football CNAME .
 pirlotv.fr CNAME .
 *.pirlotv.fr CNAME .
+pirlotvenhd.org CNAME .
+*.pirlotvenhd.org CNAME .
 pirlotvhd.online CNAME .
 *.pirlotvhd.online CNAME .
 pirvox.net CNAME .
@@ -99435,8 +99419,6 @@ rythmikkiste.fun CNAME .
 *.rythmikkiste.fun CNAME .
 rytsar-semi-korolevstv-lordfilm.cfd CNAME .
 *.rytsar-semi-korolevstv-lordfilm.cfd CNAME .
-rytsar-semi-korolevstv-lordfilm.online CNAME .
-*.rytsar-semi-korolevstv-lordfilm.online CNAME .
 rytsarsemi-korolewstw-lordfilm.ru CNAME .
 *.rytsarsemi-korolewstw-lordfilm.ru CNAME .
 ryuanime.com CNAME .
@@ -123399,8 +123381,6 @@ wifistruggles.com CNAME .
 *.wifistruggles.com CNAME .
 wiflix.bet CNAME .
 *.wiflix.bet CNAME .
-wiflix.life CNAME .
-*.wiflix.life CNAME .
 wiflix.org CNAME .
 *.wiflix.org CNAME .
 wiflix.pw CNAME .
@@ -123655,6 +123635,8 @@ wolf-messing-lordfilms.ru CNAME .
 *.wolf-messing-lordfilms.ru CNAME .
 wolf-of-wall-street-lordfilm.ru CNAME .
 *.wolf-of-wall-street-lordfilm.ru CNAME .
+wolfbits.org CNAME .
+*.wolfbits.org CNAME .
 wolk-kozlyat-lordfilme.ru CNAME .
 *.wolk-kozlyat-lordfilme.ru CNAME .
 wolk-wallstreet-lordfilme.ru CNAME .
