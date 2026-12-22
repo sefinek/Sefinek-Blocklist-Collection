@@ -1,0 +1,117 @@
+#       _____   ______   ______   _____   _   _   ______   _  __        ____    _         ____     _____   _  __  _        _____    _____   _______
+#      / ____| |  ____| |  ____| |_   _| | \ | | |  ____| | |/ /       |  _ \  | |       / __ \   / ____| | |/ / | |      |_   _|  / ____| |__   __|
+#     | (___   | |__    | |__      | |   |  \| | | |__    | ' /        | |_) | | |      | |  | | | |      | ' /  | |        | |   | (___      | |
+#      \___ \  |  __|   |  __|     | |   | . ` | |  __|   |  <         |  _ <  | |      | |  | | | |      |  <   | |        | |    \___ \     | |
+#      ____) | | |____  | |       _| |_  | |\  | | |____  | . \        | |_) | | |____  | |__| | | |____  | . \  | |____   _| |_   ____) |    | |
+#     |_____/  |______| |_|      |_____| |_| \_| |______| |_|\_\       |____/  |______|  \____/   \_____| |_|\_\ |______| |_____| |_____/     |_|
+#
+# Title: HaGeZi's Apple Tracker - blocks built-in trackers from devices, apps, and OSes!
+# Description: Blocks the Apple native trackers baked into devices, services, and operating systems that quietly track what you do.
+# Entries: 97 domains
+# Source: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/native.apple-onlydomains.txt | https://github.com/hagezi/dns-blocklists
+# License: https://github.com/hagezi/dns-blocklists/blob/main/LICENSE
+# Format: Dnsmasq
+# Expires: 1 day
+# Last updated: December 22, 2026 at 5:56 AM UTC | 2026-12-22T05:56:12.430Z
+#
+# This file is part of the Sefinek Blocklist Collection, maintained by Sefinek.
+# Homepage: https://blocklist.sefinek.net
+# Report false positives: https://blocklist.sefinek.net/false-positives
+# -------------------------------------------------------------------------------------------------------------------------------------------------------
+server=/cstat.g.aaplimg.com/
+server=/diagassets.g.aaplimg.com/
+server=/cdn-xp-ingest-ab.v.aaplimg.com/
+server=/iphonesubmissions.v.aaplimg.com/
+server=/prod-app-analytics-event-gateway.v.aaplimg.com/
+server=/prod-event-relay-api.v.aaplimg.com/
+server=/prod-event-relay-books-api.v.aaplimg.com/
+server=/prod-event-relay-notes-api.v.aaplimg.com/
+server=/prod-event-relay-sports-api.v.aaplimg.com/
+server=/prod-event-relay-stocks-api.v.aaplimg.com/
+server=/prod-event-relay-weather-api.v.aaplimg.com/
+server=/prod-iwork-events.v.aaplimg.com/
+server=/prod-news-notification-events.v.aaplimg.com/
+server=/securemetrics.v.aaplimg.com/
+server=/securemetrics-cn.v.aaplimg.com/
+server=/securemvt.v.aaplimg.com/
+server=/smoot-feedback.v.aaplimg.com/
+server=/supportmetrics.v.aaplimg.com/
+server=/xp.v.aaplimg.com/
+server=/diagnostics.apple.com.akadns.net/
+server=/iadsdk.apple.com.akadns.net/
+server=/idiagnostics.apple.com.akadns.net/
+server=/iphonesubmissions.apple.com.akadns.net/
+server=/radarsubmissions.apple.com.akadns.net/
+server=/partiality.itunes-apple.com.akadns.net/
+server=/searchads.lb-apple.com.akadns.net/
+server=/iad-apple.com.akadns.net/
+server=/aios-otel-collector.g.apple.com/
+server=/app-events.infoapps.apple.com/
+server=/partiality.itunes.apple.com/
+server=/msc-dct-prod.msc.apple.com/
+server=/fbs.smoot.apple.com/
+server=/ads.apple.com/
+server=/advertising.apple.com/
+server=/advp.apple.com/
+server=/api-adservices.apple.com/
+server=/books-analytics-events.apple.com/
+server=/cstat.apple.com/
+server=/cstat-origin.apple.com/
+server=/databeacon.apple.com/
+server=/datacollection.apple.com/
+server=/diagassets.apple.com/
+server=/diagnostics.apple.com/
+server=/experiments.apple.com/
+server=/freeform-events.apple.com/
+server=/graffiti-tags.apple.com/
+server=/iad.apple.com/
+server=/iadcontent.apple.com/
+server=/iadmoo.apple.com/
+server=/iadsdk.apple.com/
+server=/iadworkbench.apple.com/
+server=/idiagnostics.apple.com/
+server=/idiagnostics-mdn1.apple.com/
+server=/internalcheck.apple.com/
+server=/iphonesubmissions.apple.com/
+server=/iphonesubmissions-old.apple.com/
+server=/launch.apple.com/
+server=/metrics.apple.com/
+server=/news-app-events.apple.com/
+server=/news-events.apple.com/
+server=/news-notification-events.apple.com/
+server=/news-sports-events.apple.com/
+server=/notes-analytics-events.apple.com/
+server=/odin-signals.apple.com/
+server=/performance-partners.apple.com/
+server=/phonesubmissions.apple.com/
+server=/prd-usw2-requestattribution-iad.apple.com/
+server=/proxy-skadnetwork.apple.com/
+server=/radarsubmissions.apple.com/
+server=/searchads.apple.com/
+server=/securemetrics.apple.com/
+server=/securemvt.apple.com/
+server=/stocks-analytics-events.apple.com/
+server=/supportmetrics.apple.com/
+server=/weather-analytics-events.apple.com/
+server=/xp.apple.com/
+server=/xp-cdn.apple.com/
+server=/feedbackws.fe.apple-dns.cn/
+server=/feedbackws.fe2.apple-dns.net/
+server=/me.apple-dns.net/
+server=/cstat.cdn-apple.com/
+server=/securemetrics.apple.com.cn/
+server=/feedbackws.icloud.com.cn/
+server=/cdn-xp-ingest.edge.apple/
+server=/partiality.itunes.apple.com.edgekey.net/
+server=/experiments.apple.com.edgekey.net/
+server=/xp.apple.com.edgekey.net/
+server=/cstat.apple.com.edgesuite.net/
+server=/searchads.apple.com.edgesuite.net/
+server=/acfeedbackws.icloud.com/
+server=/feedbackws.icloud.com/
+server=/metrics.icloud.com/
+server=/metrics.mzstatic.com/
+server=/marketing.services.apple/
+server=/beacon.shazam.com/
+server=/h4g3z1-native-apple.web.app/
+server=/qwapi.com/

@@ -1,0 +1,74 @@
+#       _____   ______   ______   _____   _   _   ______   _  __        ____    _         ____     _____   _  __  _        _____    _____   _______
+#      / ____| |  ____| |  ____| |_   _| | \ | | |  ____| | |/ /       |  _ \  | |       / __ \   / ____| | |/ / | |      |_   _|  / ____| |__   __|
+#     | (___   | |__    | |__      | |   |  \| | | |__    | ' /        | |_) | | |      | |  | | | |      | ' /  | |        | |   | (___      | |
+#      \___ \  |  __|   |  __|     | |   | . ` | |  __|   |  <         |  _ <  | |      | |  | | | |      |  <   | |        | |    \___ \     | |
+#      ____) | | |____  | |       _| |_  | |\  | | |____  | . \        | |_) | | |____  | |__| | | |____  | . \  | |____   _| |_   ____) |    | |
+#     |_____/  |______| |_|      |_____| |_| \_| |______| |_|\_\       |____/  |______|  \____/   \_____| |_|\_\ |______| |_____| |_____/     |_|
+#
+# Title: HaGeZi's Roku Tracker - blocks built-in trackers from devices, apps, and OSes!
+# Description: Blocks the Roku native trackers baked into devices, services, and operating systems that quietly track what you do.
+# Entries: 54 domains
+# Source: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/native.roku-onlydomains.txt | https://github.com/hagezi/dns-blocklists
+# License: https://github.com/hagezi/dns-blocklists/blob/main/LICENSE
+# Format: Dnsmasq
+# Expires: 1 day
+# Last updated: December 22, 2026 at 5:56 AM UTC | 2026-12-22T05:56:12.430Z
+#
+# This file is part of the Sefinek Blocklist Collection, maintained by Sefinek.
+# Homepage: https://blocklist.sefinek.net
+# Report false positives: https://blocklist.sefinek.net/false-positives
+# -------------------------------------------------------------------------------------------------------------------------------------------------------
+server=/roku.adsmeasurement.com/
+server=/ads.beta.roku.com/
+server=/samples.voice.cti.roku.com/
+server=/ads.z.data.roku.com/
+server=/adx.z.data.roku.com/
+server=/ravm-staging.data.roku.com/
+server=/ads-cf-us-east-1.dev.delivery.roku.com/
+server=/ads-aka-us-east-1.delivery.roku.com/
+server=/ads-aka-us-west-2.delivery.roku.com/
+server=/ads-cf-us-east-1.delivery.roku.com/
+server=/ads-cf-us-east-2.delivery.roku.com/
+server=/ads-cf-us-west-2.delivery.roku.com/
+server=/ads-us-east-1.delivery.roku.com/
+server=/ads-us-east-2.delivery.roku.com/
+server=/ads-us-west-2.delivery.roku.com/
+server=/ads.gcp.roku.com/
+server=/logs.prod.ap.int.roku.com/
+server=/ad-eng.prod.rpay.int.roku.com/
+server=/ad-eng.staging.rpay.int.roku.com/
+server=/advertising.qa.us-east-1.dev.msc.roku.com/
+server=/advertising-qa.us-east-1.dev.msc.roku.com/
+server=/advertising-v3-qa.us-east-1.dev.msc.roku.com/
+server=/blog-advertising-qa.us-east-1.dev.msc.roku.com/
+server=/blog-advertising-v2-qa.us-east-1.dev.msc.roku.com/
+server=/advertising.us-east-1.msc.roku.com/
+server=/advertising-v3.us-east-1.msc.roku.com/
+server=/blog-advertising-v2.us-east-1.msc.roku.com/
+server=/blog-advertising.msc.roku.com/
+server=/item-tracking.dev.sr.roku.com/
+server=/traces.dev.sr.roku.com/
+server=/traces-us-east-1.dev.sr.roku.com/
+server=/traces-us-west-2.dev.sr.roku.com/
+server=/userdata.dev.sr.roku.com/
+server=/assets.sr.roku.com/
+server=/traces.sr.roku.com/
+server=/userdata.sr.roku.com/
+server=/ads.staging.roku.com/
+server=/logs.staging.roku.com/
+server=/wwwimg.staging.roku.com/
+server=/pixel.staging.web.roku.com/
+server=/customer-feedbacks.web.roku.com/
+server=/pixel.web.roku.com/
+server=/acr.roku.com/
+server=/ads.roku.com/
+server=/adservices.roku.com/
+server=/advertising.roku.com/
+server=/advertising-v3.roku.com/
+server=/analytics.roku.com/
+server=/cloudservices.roku.com/
+server=/logs.roku.com/
+server=/wwwimg.roku.com/
+server=/ads.rokuapi.net/
+server=/h4g3z1-native-roku.web.app/
+server=/ravm.tv/

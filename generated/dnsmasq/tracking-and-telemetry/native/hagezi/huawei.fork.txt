@@ -1,0 +1,167 @@
+#       _____   ______   ______   _____   _   _   ______   _  __        ____    _         ____     _____   _  __  _        _____    _____   _______
+#      / ____| |  ____| |  ____| |_   _| | \ | | |  ____| | |/ /       |  _ \  | |       / __ \   / ____| | |/ / | |      |_   _|  / ____| |__   __|
+#     | (___   | |__    | |__      | |   |  \| | | |__    | ' /        | |_) | | |      | |  | | | |      | ' /  | |        | |   | (___      | |
+#      \___ \  |  __|   |  __|     | |   | . ` | |  __|   |  <         |  _ <  | |      | |  | | | |      |  <   | |        | |    \___ \     | |
+#      ____) | | |____  | |       _| |_  | |\  | | |____  | . \        | |_) | | |____  | |__| | | |____  | . \  | |____   _| |_   ____) |    | |
+#     |_____/  |______| |_|      |_____| |_| \_| |______| |_|\_\       |____/  |______|  \____/   \_____| |_|\_\ |______| |_____| |_____/     |_|
+#
+# Title: HaGeZi's Huawei Tracker - blocks built-in trackers from devices, apps, and OSes!
+# Description: Blocks the Huawei native trackers baked into devices, services, and operating systems that quietly track what you do.
+# Entries: 147 domains
+# Source: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/native.huawei-onlydomains.txt | https://github.com/hagezi/dns-blocklists
+# License: https://github.com/hagezi/dns-blocklists/blob/main/LICENSE
+# Format: Dnsmasq
+# Expires: 1 day
+# Last updated: December 22, 2026 at 5:56 AM UTC | 2026-12-22T05:56:12.430Z
+#
+# This file is part of the Sefinek Blocklist Collection, maintained by Sefinek.
+# Homepage: https://blocklist.sefinek.net
+# Report false positives: https://blocklist.sefinek.net/false-positives
+# -------------------------------------------------------------------------------------------------------------------------------------------------------
+server=/browsercfg-drcn.cloud.dbankcloud.cn/
+server=/ubacollect-drcn.cloud.dbankcloud.cn/
+server=/metrics-dre.data.dbankcloud.cn/
+server=/metrics1.data.dbankcloud.cn/
+server=/metrics6.data.dbankcloud.cn/
+server=/datacollector-dra.dt.dbankcloud.cn/
+server=/datacollector-dre.dt.dbankcloud.cn/
+server=/hisearch-dra.dt.dbankcloud.com/
+server=/hisearch-drcn.dt.dbankcloud.com/
+server=/hisearch-dre.dt.dbankcloud.com/
+server=/hisearch-drru.dt.dbankcloud.com/
+server=/metrics.dt.dbankcloud.cn/
+server=/metrics-dra.dt.dbankcloud.cn/
+server=/metrics-dra.dt.dbankcloud.com/
+server=/metrics-drcn.dt.dbankcloud.cn/
+server=/metrics-dre.dt.dbankcloud.cn/
+server=/metrics1-drcn.dt.dbankcloud.cn/
+server=/connect-drru.hispace.dbankcloud.cn/
+server=/connect-drru.hispace.dbankcloud.ru/
+server=/connect-dra.map.dbankcloud.com/
+server=/connect-dre.map.dbankcloud.com/
+server=/ad-drcn.media.dbankcloud.cn/
+server=/ug-drcn.media.dbankcloud.cn/
+server=/adx-dra.op.dbankcloud.com/
+server=/adx-drcn.op.dbankcloud.cn/
+server=/adx-dre.op.dbankcloud.com/
+server=/adx-drru.op.dbankcloud.com/
+server=/events-drcn.op.dbankcloud.cn/
+server=/events-drcn.op.dbankcloud.com/
+server=/events-dre.op.dbankcloud.com/
+server=/dnkeeper.platform.dbankcloud.cn/
+server=/grs.platform.dbankcloud.ru/
+server=/logservice-dre.platform.dbankcloud.cn/
+server=/openlocation-drcn.platform.dbankcloud.com/
+server=/connect-dra.dbankcloud.cn/
+server=/connect-drcn.dbankcloud.cn/
+server=/connect-dre.dbankcloud.cn/
+server=/connect-drru.dbankcloud.cn/
+server=/dnkeeper.dbankcloud.com/
+server=/dt.dbankcloud.ru/
+server=/grs.dbankcloud.asia/
+server=/grs.dbankcloud.cn/
+server=/grs.dbankcloud.com/
+server=/grs.dbankcloud.eu/
+server=/logservice1.dbankcloud.com/
+server=/adx-dra-op-dbankcloud-com-dra.appacc.dbankedge.cn/
+server=/adx-dra-op-hicloud-com-dra.appacc.dbankedge.cn/
+server=/events-dra-op-dbankcloud-cn-dra.appacc.dbankedge.cn/
+server=/events-dra-op-dbankcloud-com-dra.appacc.dbankedge.cn/
+server=/events-dra-op-hicloud-com-dra.appacc.dbankedge.cn/
+server=/events-dre-op-dbankcloud-com-dre.appacc.dbankedge.cn/
+server=/events-dre-op-hicloud-com-dre.appacc.dbankedge.cn/
+server=/grs-dbankcloud-asia-dra.appacc.dbankedge.cn/
+server=/grs-dbankcloud-com-dra.appacc.dbankedge.cn/
+server=/grs-dbankcloud-com-dre.appacc.dbankedge.cn/
+server=/hisearch-dra-dt-dbankcloud-com-dra.appacc.dbankedge.cn/
+server=/openlocation-drcn-platform-dbankcloud-com-drcn.appacc.dbankedge.cn/
+server=/events-dra-op-dbankcloud-cn-dra.appacc-region.dbankedge.cn/
+server=/events-dra-op-hicloud-com-dra.appacc-region.dbankedge.cn/
+server=/events-dre-op-dbankcloud-com-dre.appacc-region.dbankedge.cn/
+server=/grs-dbankcloud-asia-dra.appacc-region.dbankedge.cn/
+server=/grs-dbankcloud-com-dra.appacc-region.dbankedge.cn/
+server=/grs-dbankcloud-com-dre.appacc-region.dbankedge.cn/
+server=/hisearch-dra-dt-dbankcloud-com-dra.appacc-region.dbankedge.cn/
+server=/adx-dra-op-dbankcloud-com-dra.edge.dbankedge.cn/
+server=/adx-dra-op-hicloud-com-dra.edge.dbankedge.cn/
+server=/events-dra-op-dbankcloud-cn-dra.edge.dbankedge.cn/
+server=/events-dra-op-dbankcloud-com-dra.edge.dbankedge.cn/
+server=/events-dra-op-hicloud-com-dra.edge.dbankedge.cn/
+server=/grs-dbankcloud-com-dra.edge.dbankedge.cn/
+server=/grs-dbankcloud-com-dre.edge.dbankedge.cn/
+server=/hisearch-dra-dt-dbankcloud-com-dra.edge.dbankedge.cn/
+server=/metrics1-data-hicloud-com.ge.dbankedge.cn/
+server=/metrics1-drcn-dt-dbankcloud-cn.ge.dbankedge.cn/
+server=/0001-metrics1-data-hicloud-com.geac.dbankedge.cn/
+server=/0001-metrics1-drcn-dt-dbankcloud-cn.geac.dbankedge.cn/
+server=/0002-metrics1-drcn-dt-dbankcloud-cn.geac.dbankedge.cn/
+server=/metrics1-data-hicloud-com.gere.dbankedge.cn/
+server=/metrics1-drcn-dt-dbankcloud-cn.gere.dbankedge.cn/
+server=/adx-dra-op-dbankcloud-com-dra.region.dbankedge.cn/
+server=/adx-dra-op-hicloud-com-dra.region.dbankedge.cn/
+server=/events-dra-op-dbankcloud-cn-dra.region.dbankedge.cn/
+server=/events-dra-op-dbankcloud-com-dra.region.dbankedge.cn/
+server=/grs-dbankcloud-com-dra.region.dbankedge.cn/
+server=/grs-dbankcloud-com-dre.region.dbankedge.cn/
+server=/grs-dbankcloud-com-drcn.wec.dbankedge.cn/
+server=/adx-dre.op.dbankcloud.com.edgekey.net/
+server=/adx-dra.op.hicloud.com/
+server=/adx-dre.op.hicloud.com/
+server=/adx-drru.op.hicloud.com/
+server=/events-dra.op.hicloud.com/
+server=/events-dre.op.hicloud.com/
+server=/logservice-dra.platform.hicloud.com/
+server=/logservice-dre.platform.hicloud.com/
+server=/data.hicloud.com/
+server=/dnkeeper.hicloud.com/
+server=/dt.hicloud.com/
+server=/grs.hicloud.com/
+server=/logbak.hicloud.com/
+server=/logservice.hicloud.com/
+server=/logservice1.hicloud.com/
+server=/grayr.abx.ipd.hihonor.com/
+server=/apm.yun.hihonor.com/
+server=/apm-ap.yun.hihonor.com/
+server=/apm-eu.yun.hihonor.com/
+server=/apm-fr.yun.hihonor.com/
+server=/apm-ru.yun.hihonor.com/
+server=/apm-sg.yun.hihonor.com/
+server=/rms-behavior-collect-drcn.hihonorcdn.com/
+server=/honorsearch-dra.hiboard.hihonorcloud.com/
+server=/honorsearch-drcn.hiboard.hihonorcloud.com/
+server=/honorsearch-dre.hiboard.hihonorcloud.com/
+server=/ads-dra.platform.hihonorcloud.com/
+server=/ads-drcn.platform.hihonorcloud.com/
+server=/ads-dre.platform.hihonorcloud.com/
+server=/ads-drru.platform.hihonorcloud.com/
+server=/log-dra.platform.hihonorcloud.com/
+server=/log-drcn.platform.hihonorcloud.com/
+server=/log-dre.platform.hihonorcloud.com/
+server=/log-drru.platform.hihonorcloud.com/
+server=/remoteconfig-dra.platform.hihonorcloud.com/
+server=/remoteconfig-drcn.platform.hihonorcloud.com/
+server=/remoteconfig-dre.platform.hihonorcloud.com/
+server=/remoteconfig-uat-drcn.platform.hihonorcloud.com/
+server=/tracking-data.platform.hihonorcloud.com/
+server=/tracking-data-drru.platform.hihonorcloud.com/
+server=/dt.hihonorcloud.com/
+server=/grs.hihonorcloud.com/
+server=/ads.cloud.huawei.com/
+server=/ads-drru.cloud.huawei.ru/
+server=/nebula-collector.huawei.com/
+server=/rnd-cbgpas01.huawei.com/
+server=/uba.huaweicloud.com/
+server=/nsp-logservice-hiview-p05-dra.obs.ap-southeast-3.myhuaweicloud.com/
+server=/nsp-logservice-hiview-p06-dra.obs.ap-southeast-3.myhuaweicloud.com/
+server=/nsp-logservice-hiview-p07-dra.obs.ap-southeast-3.myhuaweicloud.com/
+server=/nsp-logservice-hiview-p08-dra.obs.ap-southeast-3.myhuaweicloud.com/
+server=/nsp-logservice-hiview-p40-drcn.obs.cn-north-2.myhuaweicloud.com/
+server=/nsp-logservice-hiview-p41-drcn.obs.cn-north-2.myhuaweicloud.com/
+server=/nsp-logservice-hiview-p43-drcn.obs.cn-north-2.myhuaweicloud.com/
+server=/nsp-logservice-hiview-p50-drcn.obs.cn-north-2.myhuaweicloud.com/
+server=/nsp-logservice-weardevice-p42-drcn.obs.cn-north-2.myhuaweicloud.com/
+server=/nsp-logservice-weardevice-p51-drcn.obs.cn-north-2.myhuaweicloud.com/
+server=/nsp-logservice-hiview-p01-drru.obs.ru-northwest-2.myhuaweicloud.ru/
+server=/hihonor.api.useinsider.com/
+server=/logservice.vmall.com/
+server=/h4g3z1-native-huawei.web.app/

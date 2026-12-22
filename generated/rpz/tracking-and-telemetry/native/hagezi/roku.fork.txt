@@ -1,0 +1,131 @@
+$TTL 300
+@ SOA localhost. root.localhost. 2026122205 43200 3600 259200 300
+  NS  localhost.
+;       _____   ______   ______   _____   _   _   ______   _  __        ____    _         ____     _____   _  __  _        _____    _____   _______
+;      / ____| |  ____| |  ____| |_   _| | \ | | |  ____| | |/ /       |  _ \  | |       / __ \   / ____| | |/ / | |      |_   _|  / ____| |__   __|
+;     | (___   | |__    | |__      | |   |  \| | | |__    | ' /        | |_) | | |      | |  | | | |      | ' /  | |        | |   | (___      | |
+;      \___ \  |  __|   |  __|     | |   | . ` | |  __|   |  <         |  _ <  | |      | |  | | | |      |  <   | |        | |    \___ \     | |
+;      ____) | | |____  | |       _| |_  | |\  | | |____  | . \        | |_) | | |____  | |__| | | |____  | . \  | |____   _| |_   ____) |    | |
+;     |_____/  |______| |_|      |_____| |_| \_| |______| |_|\_\       |____/  |______|  \____/   \_____| |_|\_\ |______| |_____| |_____/     |_|
+;
+; Title: HaGeZi's Roku Tracker - blocks built-in trackers from devices, apps, and OSes!
+; Description: Blocks the Roku native trackers baked into devices, services, and operating systems that quietly track what you do.
+; Entries: 54 domains
+; Source: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/native.roku-onlydomains.txt | https://github.com/hagezi/dns-blocklists
+; License: https://github.com/hagezi/dns-blocklists/blob/main/LICENSE
+; Format: RPZ
+; Expires: 1 day
+; Last updated: December 22, 2026 at 5:56 AM UTC | 2026-12-22T05:56:12.430Z
+;
+; This file is part of the Sefinek Blocklist Collection, maintained by Sefinek.
+; Homepage: https://blocklist.sefinek.net
+; Report false positives: https://blocklist.sefinek.net/false-positives
+; -------------------------------------------------------------------------------------------------------------------------------------------------------
+roku.adsmeasurement.com CNAME .
+*.roku.adsmeasurement.com CNAME .
+ads.beta.roku.com CNAME .
+*.ads.beta.roku.com CNAME .
+samples.voice.cti.roku.com CNAME .
+*.samples.voice.cti.roku.com CNAME .
+ads.z.data.roku.com CNAME .
+*.ads.z.data.roku.com CNAME .
+adx.z.data.roku.com CNAME .
+*.adx.z.data.roku.com CNAME .
+ravm-staging.data.roku.com CNAME .
+*.ravm-staging.data.roku.com CNAME .
+ads-cf-us-east-1.dev.delivery.roku.com CNAME .
+*.ads-cf-us-east-1.dev.delivery.roku.com CNAME .
+ads-aka-us-east-1.delivery.roku.com CNAME .
+*.ads-aka-us-east-1.delivery.roku.com CNAME .
+ads-aka-us-west-2.delivery.roku.com CNAME .
+*.ads-aka-us-west-2.delivery.roku.com CNAME .
+ads-cf-us-east-1.delivery.roku.com CNAME .
+*.ads-cf-us-east-1.delivery.roku.com CNAME .
+ads-cf-us-east-2.delivery.roku.com CNAME .
+*.ads-cf-us-east-2.delivery.roku.com CNAME .
+ads-cf-us-west-2.delivery.roku.com CNAME .
+*.ads-cf-us-west-2.delivery.roku.com CNAME .
+ads-us-east-1.delivery.roku.com CNAME .
+*.ads-us-east-1.delivery.roku.com CNAME .
+ads-us-east-2.delivery.roku.com CNAME .
+*.ads-us-east-2.delivery.roku.com CNAME .
+ads-us-west-2.delivery.roku.com CNAME .
+*.ads-us-west-2.delivery.roku.com CNAME .
+ads.gcp.roku.com CNAME .
+*.ads.gcp.roku.com CNAME .
+logs.prod.ap.int.roku.com CNAME .
+*.logs.prod.ap.int.roku.com CNAME .
+ad-eng.prod.rpay.int.roku.com CNAME .
+*.ad-eng.prod.rpay.int.roku.com CNAME .
+ad-eng.staging.rpay.int.roku.com CNAME .
+*.ad-eng.staging.rpay.int.roku.com CNAME .
+advertising.qa.us-east-1.dev.msc.roku.com CNAME .
+*.advertising.qa.us-east-1.dev.msc.roku.com CNAME .
+advertising-qa.us-east-1.dev.msc.roku.com CNAME .
+*.advertising-qa.us-east-1.dev.msc.roku.com CNAME .
+advertising-v3-qa.us-east-1.dev.msc.roku.com CNAME .
+*.advertising-v3-qa.us-east-1.dev.msc.roku.com CNAME .
+blog-advertising-qa.us-east-1.dev.msc.roku.com CNAME .
+*.blog-advertising-qa.us-east-1.dev.msc.roku.com CNAME .
+blog-advertising-v2-qa.us-east-1.dev.msc.roku.com CNAME .
+*.blog-advertising-v2-qa.us-east-1.dev.msc.roku.com CNAME .
+advertising.us-east-1.msc.roku.com CNAME .
+*.advertising.us-east-1.msc.roku.com CNAME .
+advertising-v3.us-east-1.msc.roku.com CNAME .
+*.advertising-v3.us-east-1.msc.roku.com CNAME .
+blog-advertising-v2.us-east-1.msc.roku.com CNAME .
+*.blog-advertising-v2.us-east-1.msc.roku.com CNAME .
+blog-advertising.msc.roku.com CNAME .
+*.blog-advertising.msc.roku.com CNAME .
+item-tracking.dev.sr.roku.com CNAME .
+*.item-tracking.dev.sr.roku.com CNAME .
+traces.dev.sr.roku.com CNAME .
+*.traces.dev.sr.roku.com CNAME .
+traces-us-east-1.dev.sr.roku.com CNAME .
+*.traces-us-east-1.dev.sr.roku.com CNAME .
+traces-us-west-2.dev.sr.roku.com CNAME .
+*.traces-us-west-2.dev.sr.roku.com CNAME .
+userdata.dev.sr.roku.com CNAME .
+*.userdata.dev.sr.roku.com CNAME .
+assets.sr.roku.com CNAME .
+*.assets.sr.roku.com CNAME .
+traces.sr.roku.com CNAME .
+*.traces.sr.roku.com CNAME .
+userdata.sr.roku.com CNAME .
+*.userdata.sr.roku.com CNAME .
+ads.staging.roku.com CNAME .
+*.ads.staging.roku.com CNAME .
+logs.staging.roku.com CNAME .
+*.logs.staging.roku.com CNAME .
+wwwimg.staging.roku.com CNAME .
+*.wwwimg.staging.roku.com CNAME .
+pixel.staging.web.roku.com CNAME .
+*.pixel.staging.web.roku.com CNAME .
+customer-feedbacks.web.roku.com CNAME .
+*.customer-feedbacks.web.roku.com CNAME .
+pixel.web.roku.com CNAME .
+*.pixel.web.roku.com CNAME .
+acr.roku.com CNAME .
+*.acr.roku.com CNAME .
+ads.roku.com CNAME .
+*.ads.roku.com CNAME .
+adservices.roku.com CNAME .
+*.adservices.roku.com CNAME .
+advertising.roku.com CNAME .
+*.advertising.roku.com CNAME .
+advertising-v3.roku.com CNAME .
+*.advertising-v3.roku.com CNAME .
+analytics.roku.com CNAME .
+*.analytics.roku.com CNAME .
+cloudservices.roku.com CNAME .
+*.cloudservices.roku.com CNAME .
+logs.roku.com CNAME .
+*.logs.roku.com CNAME .
+wwwimg.roku.com CNAME .
+*.wwwimg.roku.com CNAME .
+ads.rokuapi.net CNAME .
+*.ads.rokuapi.net CNAME .
+h4g3z1-native-roku.web.app CNAME .
+*.h4g3z1-native-roku.web.app CNAME .
+ravm.tv CNAME .
+*.ravm.tv CNAME .
