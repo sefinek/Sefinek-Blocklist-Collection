@@ -18,6 +18,7 @@
     "cf:deploy": "cd cloudflare && wrangler deploy",
     "cf:logs": "cd cloudflare && wrangler tail sefinek-blocklist-edge-cache",
     "indexnow": "node www/IndexNow.js",
+    "lint": "eslint . --max-warnings 0",
     "m": "ncu -u && npm i && npm update && npm audit fix",
     "pull": "git pull origin main",
     "pull:blocklists": "git -C blocklists fetch origin +refs/heads/blocklists:refs/remotes/origin/blocklists && git -C blocklists reset --hard origin/blocklists",
@@ -44,6 +45,7 @@
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
+    "eslint": "^10.17.0",
     "globals": "^17.15.1",
     "validator": "^13.15.35"
   },
