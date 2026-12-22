@@ -7,7 +7,7 @@ const timeout = require('./middleware/timeout.js');
 const morgan = require('./middleware/morgan.js');
 const { global: limiter } = require('./middleware/ratelimit.js');
 const updateStats = require('./middleware/other/stats-redis.js');
-const { notFound, internalError } = require('./middleware/other/errors.js');
+const { notFound, internalError, onTimeout } = require('./middleware/other/errors.js');
 
 // Create express instance
 const app = express();
@@ -33,7 +33,7 @@ app.use(morgan);
 if (isProd) app.use(limiter);
 app.use(express.json({ limit: '8kb' }));
 app.use(express.urlencoded({ extended: false, limit: '8kb' }));
-app.use(timeout());
+app.use(timeout({ ms: 10 * 1000, onTimeout }));
 
 // Routes
 const IndexRouter = require('./routes/Index.js');

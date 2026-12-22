@@ -16,7 +16,7 @@ if (!MONGODB_URL) throw new Error('Missing MongoDB connection URL');
 		await connectToDatabase();
 		require('./services/redis.js');
 		startAggregationJob();
-		require('./cron/index.js').startCronJobs();
+		require('./cron/index.js')();
 		require('./server.js');
 		return;
 	}
@@ -28,7 +28,7 @@ if (!MONGODB_URL) throw new Error('Missing MongoDB connection URL');
 
 		// Start Redis → MongoDB aggregation job (runs every 5 minutes)
 		startAggregationJob();
-		require('./cron/index.js').startCronJobs();
+		require('./cron/index.js')();
 
 		// Fork workers (one per CPU core)
 		for (let i = 0; i < numCPUs; i++) {
