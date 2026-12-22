@@ -109,6 +109,10 @@ readonly MAX_JOBS=4
 readonly CURL_TIMEOUT=32
 readonly CURL_RETRY=2
 readonly CURL_RETRY_DELAY=3
+readonly MIN_SUCCESS_PERCENT=75
+readonly SHRINK_CHECK_MIN_ENTRIES=1000
+readonly ACCEPT_SHRUNK_LISTS="${ACCEPT_SHRUNK_LISTS:-false}"
+readonly ENTRY_REGEX='^[[:space:]]*([0-9a-fA-F.:]+[[:space:]]+|\|\||\*\.)?[A-Za-z0-9_-]+(\.[A-Za-z0-9_-]+)+\.?([[:space:]^#]|$)'
 
 check_dependencies() {
   local missing_deps=()
@@ -133,12 +137,22 @@ format_size() {
   }'
 }
 
+count_entries() {
+  if [[ -f "$1" ]]; then
+    LC_ALL=C grep -cE "$ENTRY_REGEX" "$1" || true
+  else
+    echo 0
+  fi
+}
+
 download_file() {
   local -r entry="$1"
   local -r download_url="${entry%% *}"
   local -r full_path="${BASE_OUTPUT_DIR}/${entry#* }"
   local -r temp_path="${full_path}.tmp"
   local file_size
+  local old_entries
+  local new_entries
   local error_msg=""
 
   mkdir -p "${full_path%/*}"
@@ -158,13 +172,20 @@ download_file() {
     error_msg="${error_msg##*$'\n'}"
   elif grep -m 1 -E '[^[:space:]]' "$temp_path" | grep -qE '^[[:space:]]*<'; then
     error_msg="Received an HTML page instead of a list"
-  elif ! grep -qE '^[[:space:]]*([0-9a-fA-F.:]+[[:space:]]+|\|\||\*\.)?[A-Za-z0-9_-]+(\.[A-Za-z0-9_-]+)+\.?([[:space:]^#]|$)' "$temp_path"; then
-    error_msg="The list has no domain entries"
   else
-    file_size=$(wc -c < "$temp_path")
-    mv -f "$temp_path" "$full_path"
-    echo "SUCCESS|$download_url|$(format_size "$file_size")|$file_size"
-    return
+    old_entries=$(count_entries "$full_path")
+    new_entries=$(count_entries "$temp_path")
+
+    if [[ "$new_entries" -eq 0 ]]; then
+      error_msg="The list has no domain entries"
+    elif [[ "$ACCEPT_SHRUNK_LISTS" != "true" && "$old_entries" -ge "$SHRINK_CHECK_MIN_ENTRIES" && $((new_entries * 2)) -lt "$old_entries" ]]; then
+      error_msg="The list shrank from $old_entries to $new_entries entries, run the workflow with accept_shrunk to accept it"
+    else
+      file_size=$(wc -c < "$temp_path")
+      mv -f "$temp_path" "$full_path"
+      echo "SUCCESS|$download_url|$(format_size "$file_size")|$file_size"
+      return
+    fi
   fi
 
   rm -f "$temp_path"
@@ -183,6 +204,9 @@ process_result() {
     echo "✔️ $url [$info]"
   elif [[ "$status" == "FAILED" ]]; then
     echo "❌ $url - $info"
+    if [[ "${GITHUB_ACTIONS:-}" == "true" ]]; then
+      echo "::warning title=Download failed::$url - $info"
+    fi
   fi
 }
 
@@ -230,7 +254,7 @@ main() {
   version=$(node -p "require('./package.json').version")
   readonly user_agent="Mozilla/5.0 (compatible; SefinekBlocklists/${version}; +https://blocklist.sefinek.net)"
 
-  TEMP_RESULTS=$(mktemp -p /dev/shm)
+  TEMP_RESULTS=$(mktemp)
   readonly TEMP_RESULTS
 
   trap cleanup EXIT INT TERM
@@ -256,6 +280,11 @@ main() {
   total_size=$(format_size "$total_bytes")
 
   echo "Downloaded: $success_count/${#urls[@]} | Size: $total_size"
+
+  if [[ $((success_count * 100)) -lt $((${#urls[@]} * MIN_SUCCESS_PERCENT)) ]]; then
+    echo "Fewer than ${MIN_SUCCESS_PERCENT}% of the lists were downloaded, aborting." >&2
+    exit 1
+  fi
 }
 
 main "$@"

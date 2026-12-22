@@ -5,6 +5,11 @@ on:
     - cron: '0 */3 * * *' # At minute 0 past every 3rd hour.
 
   workflow_dispatch:
+    inputs:
+      accept_shrunk:
+        description: 'Accept lists that lost more than half of their entries'
+        type: boolean
+        default: false
 
 concurrency:
   group: blocklists-push
@@ -49,6 +54,8 @@ jobs:
 
       - name: Download external blocklists
         run: bash bash/download.sh
+        env:
+          ACCEPT_SHRUNK_LISTS: ${{ inputs.accept_shrunk || false }}
 
       - name: Prepare templates
         run: node scripts/pipeline/prepare.js
