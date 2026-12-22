@@ -7,7 +7,7 @@ module.exports = {
 	'abuse/urlhaus.abuse.ch/hostfile.fork.txt': { title: 'URLhaus Malicious Hosts' },
 
 	// ── Advertising ──────────────────────────────────────────────────────────
-	'ads/MajkiIT/SmartTV-ads.fork.txt': { title: 'Polish Smart TV Ads Blocklist', license: 'https://creativecommons.org/licenses/by-nc-sa/4.0' },
+	'ads/MajkiIT/SmartTV-ads.fork.txt': { title: 'Perflyst Smart TV Blocklist', license: 'MIT, Copyright (c) 2018 Perflyst - https://github.com/Perflyst/PiHoleBlocklist/blob/master/LICENSE' },
 	'ads/ShadowWhisperer/Ads.fork.txt': { title: 'ShadowWhisperer Ads Blocklist' },
 	'ads/adaway/hosts.fork.txt': { title: 'AdAway Default Blocklist' },
 	'ads/blocklistproject/hosts.fork.txt': { title: 'Ads Blocklist' },
