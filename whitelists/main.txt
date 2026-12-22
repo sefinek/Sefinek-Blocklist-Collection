@@ -29,6 +29,9 @@
 2kglobaltrading.com malicious/blocklistproject/malware.fork.txt
 2kglobaltrading.com scam/jarelllama/scam.fork.txt
 
+# AD.nl (Dutch daily newspaper)
+ad.nl ads/ShadowWhisperer/Ads.fork.txt
+
 # AdTidy (ad blocking service)
 email-link.adtidy.org ads/yoyo/ads-trackers-etc.fork.txt
 
@@ -58,6 +61,12 @@ armoredturtle.xyz malicious/blocklistproject/malware.fork.txt
 # Arquivo.pt (Portuguese web archive)
 arquivo.pt phishing/blocklistproject/phishing.fork.txt
 
+# AT&T (legacy email domain)
+sbcglobal.net ads/firebog/Prigent-Ads.fork.txt
+
+# Axeptio (cookie consent management)
+axept.io ads/ShadowWhisperer/Ads.fork.txt
+
 # Ayo Pramuka Kwarnas (official website of Indonesian Scout Movement)
 ayopramuka-kwarnas.id porn/blocklistproject/porn.fork.txt
 ayopramuka-kwarnas.id porn/oisd/nsfw.fork.txt
@@ -83,6 +92,10 @@ booth.pm porn/StevenBlack/porn.fork.txt
 referrals.brave.com ads/firebog/Prigent-Ads.fork.txt
 safebrowsing.brave.com paranoid/ShadowWhisperer/tracking.fork.txt
 
+# Brightcove (video hosting and player)
+brightcove.com tracking-and-telemetry/quidsup/trackers-hosts.fork.txt
+brightcove.net tracking-and-telemetry/quidsup/trackers-hosts.fork.txt
+
 # Broadcom (A-GPS satellite orbit data for faster positioning)
 glpals.com paranoid/ShadowWhisperer/tracking.fork.txt
 
@@ -104,6 +117,9 @@ carto.com paranoid/ShadowWhisperer/tracking.fork.txt
 # Cedexis (performance monitoring and load balancing)
 cedexis.net ads/ShadowWhisperer/Ads.fork.txt
 
+# CGTrader (3D model marketplace)
+cgtrader.com malicious/RPiList/Malware.fork.txt
+
 # Chomikuj.pl (Polish file hosting service)
 chomikuj.pl other/StevenBlack/fakenews-gambling-porn.fork.txt
 chomikuj.pl porn/StevenBlack/porn.fork.txt
@@ -114,6 +130,9 @@ s72.chomikuj.pl malicious/blocklistproject/malware.fork.txt
 s8802.chomikuj.pl abuse/blocklistproject/hosts.fork.txt
 s8802.chomikuj.pl malicious/blocklistproject/malware.fork.txt
 
+# Christian Post (news website)
+christianpost.com malicious/RPiList/Malware.fork.txt
+
 # CIS Security (cybersecurity resources)
 learn.cisecurity.org tracking-and-telemetry/frogeye/firstparty-trackers-hosts.txt
 
@@ -123,6 +142,13 @@ radar.cloudflare.com paranoid/ShadowWhisperer/tracking.fork.txt
 # CloudFront (Amazon CDN)
 cloudfront.net phishing/Dogino/Discord-Phishing-URLs-phishing.fork.txt
 cloudfront.net scam/Dogino/Discord-Phishing-URLs-scam.fork.txt
+
+# CookieScript (cookie consent management)
+cookie-script.com ads/ShadowWhisperer/Ads.fork.txt
+
+# CookieYes (cookie consent management)
+cdn-cookieyes.com ads/ShadowWhisperer/Ads.fork.txt
+cookieyes.com ads/ShadowWhisperer/Ads.fork.txt
 
 # Counter-Strike (first-person shooter game)
 counter-strike.net phishing/Dogino/Discord-Phishing-URLs-phishing.fork.txt
@@ -191,6 +217,12 @@ gethatch.com ads/ShadowWhisperer/Ads.fork.txt
 # HeadHunter (Russian job search website)
 api.hh.ru ads/blocklistproject/hosts.fork.txt
 
+# Healthgrades (doctor and hospital directory)
+healthgrades.com tracking-and-telemetry/neodevpro/host.fork.txt
+
+# HubSpot (CRM platform)
+hubspot.com tracking-and-telemetry/quidsup/trackers-hosts.fork.txt
+
 # Hugging Face (AI and machine learning platform)
 huggingface.co malicious/RPiList/Malware.fork.txt
 
@@ -200,10 +232,14 @@ ident.me ads/blocklistproject/hosts.fork.txt
 # ImgBB (image hosting service)
 i.ibb.co gambling/TrustPositif/gambling-indonesia.fork.txt
 
+# INEA (Polish internet service provider)
+icpnet.pl malicious/ShadowWhisperer/malware.fork.txt
+
 # InPost (Polish parcel locker and courier company)
 inpoststore.com malicious/blocklistproject/malware.fork.txt
 
 # Intercom (customer messaging platform)
+intercom.com tracking-and-telemetry/quidsup/trackers-hosts.fork.txt
 js.intercomcdn.com ads/craiu/mobiletrackers.fork.txt
 
 # IP2Location (IP geolocation service)
@@ -225,6 +261,12 @@ irongeek.com malicious/blocklistproject/malware.fork.txt
 www.irongeek.com abuse/blocklistproject/hosts.fork.txt
 www.irongeek.com malicious/blocklistproject/malware.fork.txt
 
+# iubenda (cookie consent and privacy policies)
+iubenda.com ads/ShadowWhisperer/Ads.fork.txt
+
+# Katadata (Indonesian news website)
+katadata.co.id malicious/RPiList/Malware.fork.txt
+
 # Komputer Świat (Polish technology magazine)
 download.komputerswiat.pl abuse/blocklistproject/hosts.fork.txt
 download.komputerswiat.pl malicious/blocklistproject/malware.fork.txt
@@ -243,14 +285,22 @@ secure.livechatinc.com gambling/TrustPositif/gambling-indonesia.fork.txt
 trk.mail.ru extensions/hagezi/pro.fork.txt
 trk.mail.ru paranoid/hagezi/ultimate.fork.txt
 
+# Mailchimp (email marketing platform)
+mailchimp.com tracking-and-telemetry/quidsup/trackers-hosts.fork.txt
+
 # Mailgun (email delivery service)
 mailgun.org malicious/RPiList/Malware.fork.txt
+
+# Mailspike (email reputation service used by spam filters)
+mailspike.net malicious/RPiList/Malware.fork.txt
 
 # MaxMind (GeoIP database provider)
 download.maxmind.com paranoid/ShadowWhisperer/tracking.fork.txt
 maxmind.com paranoid/ShadowWhisperer/tracking.fork.txt
 
 # Microsoft (technology company)
+# NOTE: aadrm.com is Azure Rights Management, blocking it prevents opening protected documents and emails.
+aadrm.com ads/firebog/Prigent-Ads.fork.txt
 arc.msn.com ads/blocklistproject/hosts.fork.txt
 arc.msn.com ads/ShadowWhisperer/Ads.fork.txt
 consentdeliveryfd.azurefd.net ads/blocklistproject/hosts.fork.txt
@@ -275,6 +325,9 @@ mydealz.digidip.net ads/firebog/Prigent-Ads.fork.txt
 # MyWOT (Web of Trust reputation service)
 mywot.com other/StevenBlack/fakenews-gambling-porn.fork.txt
 www.mywot.com other/StevenBlack/fakenews-gambling-porn.fork.txt
+
+# Naftemporiki (Greek financial newspaper)
+naftemporiki.gr ads/ShadowWhisperer/Ads.fork.txt
 
 # Niconico (Japanese video sharing platform)
 www.nicovideo.jp porn/oisd/nsfw.fork.txt
@@ -321,6 +374,9 @@ my.plexapp.com ads/blocklistproject/hosts.fork.txt
 # PostImage (image hosting service)
 postimg.cc gambling/TrustPositif/gambling-indonesia.fork.txt
 
+# PubNub (real-time messaging for apps)
+pubnub.com tracking-and-telemetry/neodevpro/host.fork.txt
+
 # reg.ru (Russian domain registrar and hosting)
 ns2.parking.reg.ru extensions/hagezi/pro.fork.txt
 ns2.parking.reg.ru paranoid/hagezi/ultimate.fork.txt
@@ -351,12 +407,18 @@ sirus.su malicious/blocklistproject/malware.fork.txt
 www.sirus.su abuse/blocklistproject/hosts.fork.txt
 www.sirus.su malicious/blocklistproject/malware.fork.txt
 
+# Slickdeals (deals community)
+slickdeals.net ads/firebog/Prigent-Ads.fork.txt
+
 # Sporting Life (Canadian sporting goods retailer)
 sportinglife.ca fraud/blocklistproject/hosts.fork.txt
 www.sportinglife.ca fraud/blocklistproject/hosts.fork.txt
 
 # Stripe (payment processing platform)
 m.stripe.com ads/firebog/AdguardDNS.fork.txt
+
+# Suddenlink (US internet service provider, now Optimum)
+suddenlink.net malicious/ShadowWhisperer/malware.fork.txt
 
 # SwiftMail (email service)
 swiftmail.cc scam/jarelllama/scam.fork.txt
@@ -374,6 +436,12 @@ va.tawk.to abuse/blocklistproject/hosts.fork.txt
 va.tawk.to ads/blocklistproject/hosts.fork.txt
 va.tawk.to malicious/blocklistproject/malware.fork.txt
 
+# Termly (cookie consent and privacy policies)
+termly.io ads/ShadowWhisperer/Ads.fork.txt
+
+# ThaiTicketMajor (Thai ticket sales)
+thaiticketmajor.com malicious/RPiList/Malware.fork.txt
+
 # TheAnnoyingSite (humorous prank website)
 theannoyingsite.com ads/blocklistproject/hosts.fork.txt
 theannoyingsite.com other/StevenBlack/fakenews-gambling-porn.fork.txt
@@ -382,6 +450,12 @@ theannoyingsite.com tracking-and-telemetry/neodevpro/host.fork.txt
 # Tipply (creator donation platform)
 tipply.pl gambling/blocklistproject/hosts.fork.txt
 tipply.pl gambling/hagezi/gambling-onlydomains.fork.txt
+
+# TitanHQ (email and web security)
+titanhq.com malicious/ShadowWhisperer/malware.fork.txt
+
+# TrustArc (cookie consent management)
+trustarc.com ads/ShadowWhisperer/Ads.fork.txt
 
 # Trustpilot (customer review platform)
 widget.trustpilot.com ads/blocklistproject/hosts.fork.txt
@@ -401,8 +475,14 @@ userlike-cdn-widgets.s3-eu-west-1.amazonaws.com paranoid/hagezi/ultimate.fork.tx
 download-new.utorrent.com abuse/blocklistproject/hosts.fork.txt
 download-new.utorrent.com malicious/blocklistproject/malware.fork.txt
 
+# Verint (customer service software)
+verint.com malicious/RPiList/Malware.fork.txt
+
 # VK (Russian social network)
 m.vk.com porn/StevenBlack/porn.fork.txt
+
+# VTEX (e-commerce platform)
+vtex.com ads/ShadowWhisperer/Ads.fork.txt
 
 # WebParanoid (online security tool)
 webparanoid.com gambling/TrustPositif/gambling-indonesia.fork.txt
