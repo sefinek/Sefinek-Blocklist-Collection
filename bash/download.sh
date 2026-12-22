@@ -100,6 +100,9 @@ readonly urls=(
   "https://raw.githubusercontent.com/neodevpro/neodevhost/master/host tracking-and-telemetry/neodevpro/host.fork.txt"
   "https://gitlab.com/quidsup/notrack-blocklists/-/raw/master/trackers.hosts tracking-and-telemetry/quidsup/trackers-hosts.fork.txt"
 
+  # URL shorteners
+  "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/urlshortener-onlydomains.txt url-shorteners/hagezi/url-shorteners.fork.txt"
+
   # Paranoid
   "https://raw.githubusercontent.com/hagezi/dns-blocklists-legacy/main/hosts/ultimate.txt paranoid/hagezi/ultimate.fork.txt"
   "https://raw.githubusercontent.com/ShadowWhisperer/BlockLists/master/Lists/Tracking paranoid/ShadowWhisperer/tracking.fork.txt"
