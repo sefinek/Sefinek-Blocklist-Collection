@@ -13,9 +13,13 @@ concurrency:
   group: blocklists-push
   cancel-in-progress: false
 
+permissions:
+  contents: write
+
 jobs:
   apply-whitelist:
     runs-on: ubuntu-latest
+    timeout-minutes: 30
 
     steps:
       - uses: actions/checkout@v7
@@ -28,11 +32,14 @@ jobs:
           fetch-depth: 1
           ref: blocklists
           path: blocklists
+          sparse-checkout: |
+            templates
+            cache
 
       - name: Use Node.js
         uses: actions/setup-node@v7
         with:
-          node-version: 24.x
+          node-version: 26.x
           cache: 'npm'
 
       - name: Install dependencies
@@ -49,28 +56,8 @@ jobs:
       - name: Generate all formats
         run: node scripts/generate/index.js
 
-      - name: Update domain counts
-        run: node scripts/update-counts.js
+      - name: Mark deprecated lists
+        run: node scripts/pipeline/mark-deprecated.js
 
       - name: Commit and push to blocklists branch
-        run: |
-          cd blocklists
-
-          git pull origin blocklists
-
-          git add templates/ generated/ cache/
-
-          if [ -z "$(git status --porcelain)" ]; then
-            echo "Canceled. No changes to commit."
-            exit 0
-          fi
-
-          MODIFIED_FILES=$(git diff --name-only HEAD | grep -v '^cache/')
-          FILE_COUNT=$(echo "$MODIFIED_FILES" | grep -c . || true)
-          if [ "$FILE_COUNT" -eq 0 ]; then
-            echo "Canceled. Only cache/ changes detected."
-            exit 0
-          fi
-
-          git commit -m "Apply whitelist (${{ github.sha }}) [$FILE_COUNT files] - $(date -u '+%Y-%m-%d %H:%M:%S UTC')" -m "$MODIFIED_FILES"
-          git push origin blocklists
+        run: bash bash/push-blocklists.sh "Apply whitelist (${{ github.sha }})"

@@ -1,192 +1,84 @@
 process.loadEnvFile();
-const fs = require('node:fs/promises');
-const path = require('node:path');
+const { existsSync } = require('node:fs');
+const { readFile } = require('node:fs/promises');
+const { join } = require('node:path');
 const axios = require('../www/services/axios.js');
-const { version } = require('../package.json');
+const withRetry = require('./utils/withRetry.js');
+const { ROOT_DIR, GENERATED_DIR } = require('./utils/paths.js');
 
-const markdownFiles = [
-	'./docs/lists/md/127.0.0.1.md',
-	'./docs/lists/md/AdGuard.md',
-	'./docs/lists/md/dnsmasq.md',
-	'./docs/lists/md/noip.md',
-	'./docs/lists/md/Pi-hole.md',
-	'./docs/lists/md/RPZ.md',
-	'./docs/lists/md/Unbound.md',
-];
+const ORIGIN = 'https://blocklist.sefinek.net';
+const DOCS_DIR = join(ROOT_DIR, 'docs', 'lists', 'md');
+const DOCS = ['127.0.0.1.md', 'AdGuard.md', 'dnsmasq.md', 'noip.md', 'Pi-hole.md', 'RPZ.md', 'Unbound.md'];
+const DEPRECATED_ROUTES = join(ROOT_DIR, 'www', 'routes', 'Blocklists', 'Deprecated.js');
+const URL_RE = /https:\/\/blocklist\.sefinek\.net\/generated\/v1\/(?:0\.0\.0\.0|127\.0\.0\.1|adguard|dnsmasq|noip|rpz|unbound)\/((?:[\w-]+\/)+[\w\\.-]+\.\w+)/gi;
+const RETRY = { maxRetries: 4, baseMs: 2000 };
+const MAX_FAILED_LINKS = 4;
 
-const NOIP_DIR = path.resolve('./blocklists/generated/noip');
-const MAX_RETRIES = 3;
-const RETRY_DELAY_MS = 2000;
-const URL_REGEX = /https:\/\/blocklist\.sefinek\.net\/generated\/v1\/(0\.0\.0\.0|127\.0\.0\.1|adguard|dnsmasq|noip|rpz|unbound)\/(?:[\w-]+\/)+[\w\\.-]+\.\w+/gi;
-const headers = { headers: { 'User-Agent': `Mozilla/5.0 (compatible; SefinekBlocklists/${version}; +https://blocklist.sefinek.net)` } };
+const { NODE_ENV, DOMAIN, PORT } = process.env;
+const targetOrigin = NODE_ENV === 'production' ? ORIGIN : `${DOMAIN}${PORT ? `:${PORT}` : ''}`;
 
-let failedLinks = 0, invalidFiles = 0, retriesFails = 0, successfulLinks = 0, totalLinks = 0;
-const invalidLinks = [];
+const toNoipPath = path => join(GENERATED_DIR, 'noip', path.replace(/\.conf$/, '.txt'));
 
-const serveUrl = link => process.env.NODE_ENV === 'production'
-	? link
-	: link.replace('https://blocklist.sefinek.net', `${process.env.DOMAIN}${process.env.PORT ? `:${process.env.PORT}` : ''}`);
-
-const extractLinks = content => [...content.matchAll(URL_REGEX)].map(m => m[0]);
-
-const sleep = ms => new Promise(resolve => setTimeout(resolve, ms));
-
-const testLinks = async () => {
-	console.log('=== Testing URLs collection ===\n');
-	const links = [];
-
-	for (const markdownFile of markdownFiles) {
-		try {
-			const fileContent = await fs.readFile(markdownFile, 'utf-8');
-			links.push(...extractLinks(fileContent));
-		} catch {
-			console.error('Error reading file:', markdownFile);
-			invalidFiles++;
-		}
-	}
-
-	totalLinks = links.length;
-
-	for (const link of links) {
-		const processedLink = serveUrl(link);
-		if (!processedLink) {
-			invalidLinks.push(link);
-			continue;
-		}
-		try {
-			console.log(processedLink);
-			const response = await axios.head(processedLink, headers);
-			console.log(`${response.status}: Status: ${response.statusText}`);
-			successfulLinks++;
-		} catch {
-			retriesFails++;
-			let retries = 0, success = false;
-			while (retries < MAX_RETRIES) {
-				if (retriesFails >= MAX_RETRIES * 4) process.exit(1);
-				console.log(`> Waiting ${RETRY_DELAY_MS / 1000} seconds...`);
-				await sleep(RETRY_DELAY_MS);
-
-				try {
-					const response = await axios.head(processedLink, headers);
-					console.log(`${response.status}: Status: ${response.statusText}`);
-					successfulLinks++;
-					success = true;
-					break;
-				} catch (err) {
-					console.warn(`${err.response?.status || err.message.toUpperCase()} (${err.response?.statusText || 'Unknown status'})`);
-					retries++;
-					retriesFails++;
-				}
-			}
-			if (!success) failedLinks++;
-		}
-	}
-
-	console.log('\n=== Test Summary ===');
-	console.log(`Total:     ${totalLinks}`);
-	console.log(`Success:   ${successfulLinks}/${totalLinks}`);
-	console.log(`Failed:    ${failedLinks}/${totalLinks}`);
-	console.log(`Retries:   ${retriesFails}`);
-	console.log(`Inv. files: ${invalidFiles}`);
-	console.log(`Inv. links: ${invalidLinks.length}`);
-	if (invalidLinks.length > 0) console.warn('Invalid links:', invalidLinks);
+const report = (title, checked, problems) => {
+	console.log(`${title}: ${checked} checked, ${problems.length} problem(s)`);
+	for (const problem of problems) console.error(`  - ${problem}`);
+	return problems.length;
 };
 
-const checkTemplateFiles = async () => {
-	console.log('\n=== Checking generated noip files on disk ===');
+const checkDocs = async () => {
+	const urls = new Set();
+	const paths = new Set();
+	const duplicates = [];
 
-	const seen = new Set();
-	const missing = [];
-
-	for (const markdownFile of markdownFiles) {
-		let content;
-		try {
-			content = await fs.readFile(markdownFile, 'utf-8');
-		} catch {
-			continue;
-		}
-
-		for (const match of content.matchAll(URL_REGEX)) {
-			const url = match[0];
-			const afterFormat = url.replace(/^https:\/\/blocklist\.sefinek\.net\/generated\/v1\/[^/]+\//, '');
-			const noipPath = afterFormat.replace(/\.conf$/, '.txt');
-
-			if (seen.has(noipPath)) continue;
-			seen.add(noipPath);
-
-			const fullPath = path.join(NOIP_DIR, noipPath);
-			try {
-				await fs.access(fullPath);
-			} catch {
-				console.warn(`✘ MISSING: ${noipPath}`);
-				missing.push(noipPath);
-			}
-		}
-	}
-
-	console.log(`Generated noip files: ${seen.size} checked, ${missing.length} missing`);
-};
-
-const checkDuplicates = async () => {
-	console.log('\n=== Checking for duplicate URLs in docs ===');
-
-	let totalDupes = 0;
-
-	for (const markdownFile of markdownFiles) {
-		let content;
-		try {
-			content = await fs.readFile(markdownFile, 'utf-8');
-		} catch {
-			continue;
-		}
-
-		const urls = extractLinks(content);
+	for (const doc of DOCS) {
 		const seen = new Set();
-		const dupes = new Set();
-		for (const url of urls) {
-			if (seen.has(url)) dupes.add(url);
+		for (const [url, path] of (await readFile(join(DOCS_DIR, doc), 'utf8')).matchAll(URL_RE)) {
+			if (seen.has(url)) duplicates.push(`${doc}: ${url}`);
 			seen.add(url);
-		}
-
-		if (dupes.size > 0) {
-			console.warn(`✘ ${path.basename(markdownFile)}: ${dupes.size} duplicate(s)`);
-			for (const url of dupes) console.warn(`  - ${url}`);
-			totalDupes += dupes.size;
+			urls.add(url);
+			paths.add(path);
 		}
 	}
 
-	console.log(`Duplicate check: ${totalDupes === 0 ? 'none found' : `${totalDupes} found`}`);
+	if (!urls.size) throw new Error(`No list URLs found in ${DOCS_DIR}`);
+	const missing = [...paths].filter(path => !existsSync(toNoipPath(path)));
+	const problems = report('Duplicate URLs in docs', urls.size, duplicates) + report('Lists from docs on disk', paths.size, missing);
+	return { urls, problems };
 };
 
 const checkDeprecatedRoutes = async () => {
-	console.log('\n=== Checking Deprecated.js file refs ===');
+	const content = await readFile(DEPRECATED_ROUTES, 'utf8');
+	const paths = [...new Set([...content.matchAll(/file: '([^']+)'/g)].map(([, path]) => path))];
+	return report('Lists from deprecated routes on disk', paths.length, paths.filter(path => !existsSync(toNoipPath(path))));
+};
 
-	const content = await fs.readFile('./www/routes/Blocklists/Deprecated.js', 'utf-8');
-	const refs = [...content.matchAll(/file: '([^']+)'/g)].map(m => m[1]);
-	const unique = [...new Set(refs)];
+const checkUrls = async urls => {
+	const failed = [];
+	let checked = 0;
 
-	const missing = [];
-	for (const ref of unique) {
-		const full = path.join(NOIP_DIR, ref.replace(/\.conf$/, '.txt'));
+	for (const url of urls) {
+		const target = url.replace(ORIGIN, targetOrigin);
+		checked++;
 		try {
-			await fs.access(full);
-		} catch {
-			console.warn(`✘ MISSING: ${ref}`);
-			missing.push(ref);
+			await withRetry(() => axios.head(target), RETRY);
+		} catch (err) {
+			failed.push(`${target}: ${err.response?.status || err.code || err.message}`);
+			if (failed.length < MAX_FAILED_LINKS) continue;
+			console.error('Too many failed URLs, skipping the rest');
+			break;
 		}
 	}
 
-	console.log(`Deprecated routes: ${unique.length} checked, ${missing.length} missing`);
+	return report('URLs', checked, failed);
 };
 
-(async () => {
-	try {
-		await testLinks();
-		await checkTemplateFiles();
-		await checkDuplicates();
-		await checkDeprecatedRoutes();
-	} catch (err) {
-		console.error('An error occurred while testing links:', err);
-		process.exit(1);
-	}
-})();
+const main = async () => {
+	const { urls, problems } = await checkDocs();
+	const total = problems + await checkDeprecatedRoutes() + await checkUrls(urls);
+	if (total) process.exitCode = 1;
+};
+
+main().catch(err => {
+	console.error('Testing URLs failed:', err);
+	process.exitCode = 1;
+});
