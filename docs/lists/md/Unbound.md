@@ -21,6 +21,7 @@ https://blocklist.sefinek.net/generated/v1/unbound/ads/firebog/AdguardDNS.fork.c
 https://blocklist.sefinek.net/generated/v1/unbound/ads/firebog/Admiral.fork.conf
 https://blocklist.sefinek.net/generated/v1/unbound/ads/firebog/Easylist.fork.conf
 https://blocklist.sefinek.net/generated/v1/unbound/ads/firebog/Prigent-Ads.fork.conf
+https://blocklist.sefinek.net/generated/v1/unbound/ads/hagezi/popupads.fork.conf
 https://blocklist.sefinek.net/generated/v1/unbound/ads/MajkiIT/SmartTV-ads.fork.conf
 https://blocklist.sefinek.net/generated/v1/unbound/ads/r-a-y/AdguardMobileAds.fork.conf
 https://blocklist.sefinek.net/generated/v1/unbound/ads/sefinek.hosts.conf
@@ -41,6 +42,7 @@ https://blocklist.sefinek.net/generated/v1/unbound/games/valorant.conf
 https://blocklist.sefinek.net/generated/v1/unbound/malicious/AssoEchap/stalkerware-indicators.fork.conf
 https://blocklist.sefinek.net/generated/v1/unbound/malicious/DandelionSprout-AntiMalwareHosts.fork.conf
 https://blocklist.sefinek.net/generated/v1/unbound/malicious/DNSBunker/cti.fork.conf
+https://blocklist.sefinek.net/generated/v1/unbound/malicious/hagezi/tif.fork.conf
 https://blocklist.sefinek.net/generated/v1/unbound/malicious/malware-filter/urlhaus-filter-hosts-online.fork.conf
 https://blocklist.sefinek.net/generated/v1/unbound/malicious/phishing.conf
 https://blocklist.sefinek.net/generated/v1/unbound/malicious/reported-by-norton.conf
@@ -64,6 +66,7 @@ https://blocklist.sefinek.net/generated/v1/unbound/porn/sefinek.hosts2.conf
 https://blocklist.sefinek.net/generated/v1/unbound/porn/ShadowWhisperer/adult.fork.conf
 https://blocklist.sefinek.net/generated/v1/unbound/porn/StevenBlack/porn.fork.conf
 https://blocklist.sefinek.net/generated/v1/unbound/scam/durablenapkin/scamblocklist.fork.conf
+https://blocklist.sefinek.net/generated/v1/unbound/scam/hagezi/fake.fork.conf
 https://blocklist.sefinek.net/generated/v1/unbound/scam/sefinek.hosts.conf
 https://blocklist.sefinek.net/generated/v1/unbound/scam/ShadowWhisperer/scam.fork.conf
 https://blocklist.sefinek.net/generated/v1/unbound/sites/gamebanana.conf
@@ -78,6 +81,16 @@ https://blocklist.sefinek.net/generated/v1/unbound/suspicious/sefinek.hosts.conf
 https://blocklist.sefinek.net/generated/v1/unbound/test.conf
 https://blocklist.sefinek.net/generated/v1/unbound/tracking-and-telemetry/0Zinc/easyprivacy.fork.conf
 https://blocklist.sefinek.net/generated/v1/unbound/tracking-and-telemetry/frogeye/firstparty-trackers-hosts.conf
+https://blocklist.sefinek.net/generated/v1/unbound/tracking-and-telemetry/native/hagezi/apple.fork.conf
+https://blocklist.sefinek.net/generated/v1/unbound/tracking-and-telemetry/native/hagezi/huawei.fork.conf
+https://blocklist.sefinek.net/generated/v1/unbound/tracking-and-telemetry/native/hagezi/lgwebos.fork.conf
+https://blocklist.sefinek.net/generated/v1/unbound/tracking-and-telemetry/native/hagezi/oppo-realme.fork.conf
+https://blocklist.sefinek.net/generated/v1/unbound/tracking-and-telemetry/native/hagezi/roku.fork.conf
+https://blocklist.sefinek.net/generated/v1/unbound/tracking-and-telemetry/native/hagezi/samsung.fork.conf
+https://blocklist.sefinek.net/generated/v1/unbound/tracking-and-telemetry/native/hagezi/tiktok.fork.conf
+https://blocklist.sefinek.net/generated/v1/unbound/tracking-and-telemetry/native/hagezi/vivo.fork.conf
+https://blocklist.sefinek.net/generated/v1/unbound/tracking-and-telemetry/native/hagezi/winoffice.fork.conf
+https://blocklist.sefinek.net/generated/v1/unbound/tracking-and-telemetry/native/hagezi/xiaomi.fork.conf
 https://blocklist.sefinek.net/generated/v1/unbound/tracking-and-telemetry/neodevpro/host.fork.conf
 https://blocklist.sefinek.net/generated/v1/unbound/tracking-and-telemetry/quidsup/trackers-hosts.fork.conf
 https://blocklist.sefinek.net/generated/v1/unbound/tracking-and-telemetry/sefinek.hosts.conf

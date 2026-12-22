@@ -21,6 +21,7 @@ https://blocklist.sefinek.net/generated/v1/rpz/ads/firebog/AdguardDNS.fork.txt
 https://blocklist.sefinek.net/generated/v1/rpz/ads/firebog/Admiral.fork.txt
 https://blocklist.sefinek.net/generated/v1/rpz/ads/firebog/Easylist.fork.txt
 https://blocklist.sefinek.net/generated/v1/rpz/ads/firebog/Prigent-Ads.fork.txt
+https://blocklist.sefinek.net/generated/v1/rpz/ads/hagezi/popupads.fork.txt
 https://blocklist.sefinek.net/generated/v1/rpz/ads/MajkiIT/SmartTV-ads.fork.txt
 https://blocklist.sefinek.net/generated/v1/rpz/ads/r-a-y/AdguardMobileAds.fork.txt
 https://blocklist.sefinek.net/generated/v1/rpz/ads/sefinek.hosts.txt
@@ -41,6 +42,7 @@ https://blocklist.sefinek.net/generated/v1/rpz/games/valorant.txt
 https://blocklist.sefinek.net/generated/v1/rpz/malicious/AssoEchap/stalkerware-indicators.fork.txt
 https://blocklist.sefinek.net/generated/v1/rpz/malicious/DandelionSprout-AntiMalwareHosts.fork.txt
 https://blocklist.sefinek.net/generated/v1/rpz/malicious/DNSBunker/cti.fork.txt
+https://blocklist.sefinek.net/generated/v1/rpz/malicious/hagezi/tif.fork.txt
 https://blocklist.sefinek.net/generated/v1/rpz/malicious/malware-filter/urlhaus-filter-hosts-online.fork.txt
 https://blocklist.sefinek.net/generated/v1/rpz/malicious/phishing.txt
 https://blocklist.sefinek.net/generated/v1/rpz/malicious/reported-by-norton.txt
@@ -64,6 +66,7 @@ https://blocklist.sefinek.net/generated/v1/rpz/porn/sefinek.hosts2.txt
 https://blocklist.sefinek.net/generated/v1/rpz/porn/ShadowWhisperer/adult.fork.txt
 https://blocklist.sefinek.net/generated/v1/rpz/porn/StevenBlack/porn.fork.txt
 https://blocklist.sefinek.net/generated/v1/rpz/scam/durablenapkin/scamblocklist.fork.txt
+https://blocklist.sefinek.net/generated/v1/rpz/scam/hagezi/fake.fork.txt
 https://blocklist.sefinek.net/generated/v1/rpz/scam/sefinek.hosts.txt
 https://blocklist.sefinek.net/generated/v1/rpz/scam/ShadowWhisperer/scam.fork.txt
 https://blocklist.sefinek.net/generated/v1/rpz/sites/gamebanana.txt
@@ -78,6 +81,16 @@ https://blocklist.sefinek.net/generated/v1/rpz/suspicious/sefinek.hosts.txt
 https://blocklist.sefinek.net/generated/v1/rpz/test.txt
 https://blocklist.sefinek.net/generated/v1/rpz/tracking-and-telemetry/0Zinc/easyprivacy.fork.txt
 https://blocklist.sefinek.net/generated/v1/rpz/tracking-and-telemetry/frogeye/firstparty-trackers-hosts.txt
+https://blocklist.sefinek.net/generated/v1/rpz/tracking-and-telemetry/native/hagezi/apple.fork.txt
+https://blocklist.sefinek.net/generated/v1/rpz/tracking-and-telemetry/native/hagezi/huawei.fork.txt
+https://blocklist.sefinek.net/generated/v1/rpz/tracking-and-telemetry/native/hagezi/lgwebos.fork.txt
+https://blocklist.sefinek.net/generated/v1/rpz/tracking-and-telemetry/native/hagezi/oppo-realme.fork.txt
+https://blocklist.sefinek.net/generated/v1/rpz/tracking-and-telemetry/native/hagezi/roku.fork.txt
+https://blocklist.sefinek.net/generated/v1/rpz/tracking-and-telemetry/native/hagezi/samsung.fork.txt
+https://blocklist.sefinek.net/generated/v1/rpz/tracking-and-telemetry/native/hagezi/tiktok.fork.txt
+https://blocklist.sefinek.net/generated/v1/rpz/tracking-and-telemetry/native/hagezi/vivo.fork.txt
+https://blocklist.sefinek.net/generated/v1/rpz/tracking-and-telemetry/native/hagezi/winoffice.fork.txt
+https://blocklist.sefinek.net/generated/v1/rpz/tracking-and-telemetry/native/hagezi/xiaomi.fork.txt
 https://blocklist.sefinek.net/generated/v1/rpz/tracking-and-telemetry/neodevpro/host.fork.txt
 https://blocklist.sefinek.net/generated/v1/rpz/tracking-and-telemetry/quidsup/trackers-hosts.fork.txt
 https://blocklist.sefinek.net/generated/v1/rpz/tracking-and-telemetry/sefinek.hosts.txt
