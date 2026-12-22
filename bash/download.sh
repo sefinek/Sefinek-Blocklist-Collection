@@ -17,9 +17,6 @@ readonly urls=(
   # AI
   "https://raw.githubusercontent.com/ShadowWhisperer/BlockLists/master/Lists/AI ai/ShadowWhisperer/ai.fork.txt"
 
-  # AMP
-  "https://ente.dev/api/blocklist/google-amp-hosts amp/ente-dev/google-amp-hosts.fork.txt"
-
   # Cryptocurrency services
   "https://raw.githubusercontent.com/ShadowWhisperer/BlockLists/master/Lists/Cryptocurrency crypto/services/ShadowWhisperer/cryptocurrency.fork.txt"
 
@@ -44,7 +41,6 @@ readonly urls=(
   "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/gambling-onlydomains.txt gambling/hagezi/gambling-onlydomains.fork.txt"
   "https://raw.githubusercontent.com/MajkiIT/polish-ads-filter/master/polish-pihole-filters/gambling-hosts.txt gambling/MajkiIT/gambling-hosts.fork.txt"
   "https://raw.githubusercontent.com/StevenBlack/hosts/master/alternates/gambling-only/hosts gambling/StevenBlack/hosts.fork.txt"
-  "https://repo.alsyundawy.com/TrustPositif/gambling_indonesia.txt gambling/TrustPositif/gambling-indonesia.fork.txt"
 
   # Malicious
   "https://raw.githubusercontent.com/AssoEchap/stalkerware-indicators/master/generated/hosts malicious/AssoEchap/stalkerware-indicators.fork.txt"
@@ -92,7 +88,6 @@ readonly urls=(
 
   # Tracking and telemetry
   "https://raw.githubusercontent.com/0Zinc/easylists-for-pihole/master/easyprivacy.txt tracking-and-telemetry/0Zinc/easyprivacy.fork.txt"
-  "https://ente.dev/api/blocklist/tv tracking-and-telemetry/ente-dev/tv.fork.txt"
   "https://hostfiles.frogeye.fr/firstparty-trackers-hosts.txt tracking-and-telemetry/frogeye/firstparty-trackers-hosts.txt"
   "https://raw.githubusercontent.com/MajkiIT/polish-ads-filter/master/polish-pihole-filters/adguard_mobile_host.txt tracking-and-telemetry/MajkiIT/adguard-mobile-host.fork.txt"
   "https://raw.githubusercontent.com/neodevpro/neodevhost/master/host tracking-and-telemetry/neodevpro/host.fork.txt"
