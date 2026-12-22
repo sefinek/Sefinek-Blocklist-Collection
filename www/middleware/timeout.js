@@ -1,28 +1,34 @@
-const LATE_METHODS = ['set', 'setHeader', 'setHeaders', 'removeHeader', 'send', 'json', 'render', 'redirect', 'end', 'write', 'sendFile', 'download'];
+const LATE_METHODS = ['setHeader', 'setHeaders', 'appendHeader', 'removeHeader', 'write', 'end', 'sendFile'];
 
-// Exposes `req.signal` (shadowing Node's getter, which would not abort on the timeout), aborted on timeout or when the client goes away
-module.exports = ({ ms = 15 * 1000, onTimeout }) => (req, res, next) => {
-	const controller = new AbortController();
-	Object.defineProperty(req, 'signal', { value: controller.signal, configurable: true });
+// `ms` counts time without traffic on the socket, so an upload in progress is not cut off.
+// Used again on a route it overrides the global limit, and without `onTimeout` the global handler stays.
+module.exports = ({ ms, onTimeout }) => (req, res, next) => {
+	if (onTimeout) {
+		// Shadows Node's own `req.signal`, which does not abort on the timeout
+		const controller = new AbortController();
+		Object.defineProperty(req, 'signal', { value: controller.signal, configurable: true });
+		res.once('close', () => {
+			if (!res.writableFinished) controller.abort(new Error('Client disconnected'));
+		});
 
-	const timer = setTimeout(() => {
-		if (res.headersSent) return;
+		res.removeAllListeners('timeout');
+		res.on('timeout', () => {
+			if (res.headersSent) return;
+			controller.abort(new Error('Request timed out'));
 
-		controller.abort(new Error('Request timed out'));
-		// A handler that finishes after the 503 would otherwise write to a closed response. The methods are disabled as soon as
-		// the 503 calls `end`: `res.render` sends it asynchronously, and waiting for `finish` would leave a gap for late writes.
-		const { end } = res;
-		res.end = (...args) => {
-			const result = end.apply(res, args);
-			LATE_METHODS.forEach(method => { res[method] = () => res; });
-			return result;
-		};
-		onTimeout(res);
-	}, ms);
+			// A handler that finishes after the timeout would otherwise write to a closed response
+			const { end } = res;
+			res.end = (...args) => {
+				const result = end.apply(res, args);
+				for (const method of LATE_METHODS) res[method] = () => res;
+				return result;
+			};
 
-	res.once('close', () => {
-		clearTimeout(timer);
-		if (!res.writableFinished) controller.abort(new Error('Client disconnected'));
-	});
+			res.setHeader('Connection', 'close');
+			onTimeout(req, res);
+		});
+	}
+
+	res.setTimeout(ms);
 	next();
 };
