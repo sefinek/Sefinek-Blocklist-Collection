@@ -3,6 +3,7 @@ const RedisClient = require('../www/services/redis.js');
 const mailer = require('../www/services/mailer.js');
 const fetchWorkerUsage = require('./utils/fetchWorkerUsage.js');
 const escapeHtml = require('./utils/escapeHtml.js');
+const waitForRedis = require('./utils/waitForRedis.js');
 const { REDIRECT_PATHS } = require('../www/routes/Blocklists/Deprecated.js');
 const {
 	WORKERS_FREE_CAP, WARNING_THRESHOLD, STATE_PATH,
@@ -105,6 +106,7 @@ ${renderSection('Poza wyborem z powodu budżetu ruchu', overflowDropped)}
 };
 
 (async () => {
+	await waitForRedis(RedisClient);
 	const keys = getFilepopKeys();
 	const [unionRows, existingDays] = await Promise.all([
 		RedisClient.zUnionWithScores(keys),

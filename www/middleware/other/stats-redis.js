@@ -14,7 +14,8 @@ const getFilepopKey = () => `stats:filepop:${new Date().toISOString().slice(0, 1
 
 const incrementBlocklistStats = async (url, statusCode) => {
 	try {
-		const { type } = parseCategoryFromLink(url);
+		const [path] = url.split('?');
+		const { type } = parseCategoryFromLink(path);
 		const minuteKey = getMinuteKey();
 
 		const pipeline = RedisClient.multi();
@@ -24,13 +25,13 @@ const incrementBlocklistStats = async (url, statusCode) => {
 		pipeline.hIncrBy(minuteKey, `responses:${statusCode}`, 1);
 
 		// Track blocklist requests
-		if (type && statusCode >= 200 && statusCode <= 304 && (url.includes('.txt') || url.includes('.conf'))) {
+		if (type && statusCode >= 200 && statusCode <= 304 && (/\.(?:txt|conf)$/).test(path)) {
 			pipeline.hIncrBy(minuteKey, 'blocklists', 1);
 			pipeline.hIncrBy(minuteKey, `categories:${type}`, 1);
 
 			// Per-file popularity, used by scripts/refresh-worker-routes.js to pick edge-cache candidates
 			const filepopKey = getFilepopKey();
-			pipeline.zIncrBy(filepopKey, 1, url.split('?')[0]);
+			pipeline.zIncrBy(filepopKey, 1, path);
 			pipeline.expire(filepopKey, FILEPOP_TTL_SECONDS);
 		}
 

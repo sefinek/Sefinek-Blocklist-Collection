@@ -1,6 +1,7 @@
 process.loadEnvFile();
 const RedisClient = require('../www/services/redis.js');
 const { checkGoodBotsBulk } = require('../www/services/goodBotClient.js');
+const waitForRedis = require('./utils/waitForRedis.js');
 
 const GOODBOT_TTL_SECONDS = 24 * 60 * 60;
 
@@ -27,7 +28,8 @@ const resolveGoodBots = async () => {
 module.exports = resolveGoodBots;
 
 if (require.main === module) {
-	resolveGoodBots()
+	waitForRedis(RedisClient)
+		.then(resolveGoodBots)
 		.then(() => process.exit(0))
 		.catch(err => {
 			console.error('resolve-good-bots failed:', err.message);
