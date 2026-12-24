@@ -1,5 +1,5 @@
 $TTL 300
-@ SOA localhost. root.localhost. 2026122401 43200 3600 259200 300
+@ SOA localhost. root.localhost. 2026122409 43200 3600 259200 300
   NS  localhost.
 ;       _____   ______   ______   _____   _   _   ______   _  __        ____    _         ____     _____   _  __  _        _____    _____   _______
 ;      / ____| |  ____| |  ____| |_   _| | \ | | |  ____| | |/ /       |  _ \  | |       / __ \   / ____| | |/ / | |      |_   _|  / ____| |__   __|
@@ -10,12 +10,12 @@ $TTL 300
 ;
 ; Title: HaGeZi's Encrypted DNS Bypass - stop people from sneaking around your DNS!
 ; Description: Prevent methods to bypass your DNS, blocks encrypted DNS only
-; Entries: 3,589 domains
+; Entries: 3,587 domains
 ; Source: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/doh-onlydomains.txt | https://github.com/hagezi/dns-blocklists
 ; License: https://github.com/hagezi/dns-blocklists/blob/main/LICENSE
 ; Format: RPZ
 ; Expires: 1 day
-; Last updated: December 24, 2026 at 1:04 AM UTC | 2026-12-24T01:04:36.687Z
+; Last updated: December 24, 2026 at 9:45 AM UTC | 2026-12-24T09:45:44.288Z
 ;
 ; This file is part of the Sefinek Blocklist Collection, maintained by Sefinek.
 ; Homepage: https://blocklist.sefinek.net
@@ -1665,8 +1665,6 @@ aqx01.dnscry.pt CNAME .
 *.aqx01.dnscry.pt CNAME .
 atl01.dnscry.pt CNAME .
 *.atl01.dnscry.pt CNAME .
-bei01.dnscry.pt CNAME .
-*.bei01.dnscry.pt CNAME .
 blr01.dnscry.pt CNAME .
 *.blr01.dnscry.pt CNAME .
 bne01.dnscry.pt CNAME .
@@ -1753,8 +1751,6 @@ jax01.dnscry.pt CNAME .
 *.jax01.dnscry.pt CNAME .
 jhb01.dnscry.pt CNAME .
 *.jhb01.dnscry.pt CNAME .
-jkt01.dnscry.pt CNAME .
-*.jkt01.dnscry.pt CNAME .
 jnb01.dnscry.pt CNAME .
 *.jnb01.dnscry.pt CNAME .
 jnb02.dnscry.pt CNAME .
@@ -4027,6 +4023,8 @@ doh.mullvad.net CNAME .
 *.doh.mullvad.net CNAME .
 dns.multi30.pl CNAME .
 *.dns.multi30.pl CNAME .
+blockerads.multimediaconcept.fr CNAME .
+*.blockerads.multimediaconcept.fr CNAME .
 dns.murgi.de CNAME .
 *.dns.murgi.de CNAME .
 dns.musikantit.fi CNAME .
@@ -6093,8 +6091,6 @@ fei.youtop.top CNAME .
 *.fei.youtop.top CNAME .
 dus.ysbs.uk CNAME .
 *.dus.ysbs.uk CNAME .
-doh.yspv.ru CNAME .
-*.doh.yspv.ru CNAME .
 dns.ytpom.ru CNAME .
 *.dns.ytpom.ru CNAME .
 dns2.ytpom.ru CNAME .
