@@ -1,5 +1,5 @@
 $TTL 300
-@ SOA localhost. root.localhost. 2026122318 43200 3600 259200 300
+@ SOA localhost. root.localhost. 2026122401 43200 3600 259200 300
   NS  localhost.
 ;       _____   ______   ______   _____   _   _   ______   _  __        ____    _         ____     _____   _  __  _        _____    _____   _______
 ;      / ____| |  ____| |  ____| |_   _| | \ | | |  ____| | |/ /       |  _ \  | |       / __ \   / ____| | |/ / | |      |_   _|  / ____| |__   __|
@@ -10,12 +10,12 @@ $TTL 300
 ;
 ; Title: HaGeZi's Encrypted DNS/VPN/Tor/Proxy Bypass - stop people from sneaking around your DNS!
 ; Description: Prevent methods to bypass your DNS, blocks encrypted DNS, VPN, Tor, Proxies.
-; Entries: 15,430 domains
+; Entries: 15,435 domains
 ; Source: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/doh-vpn-proxy-bypass-onlydomains.txt | https://github.com/hagezi/dns-blocklists
 ; License: https://github.com/hagezi/dns-blocklists/blob/main/LICENSE
 ; Format: RPZ
 ; Expires: 1 day
-; Last updated: December 23, 2026 at 6:33 PM UTC | 2026-12-23T18:33:18.998Z
+; Last updated: December 24, 2026 at 1:04 AM UTC | 2026-12-24T01:04:36.687Z
 ;
 ; This file is part of the Sefinek Blocklist Collection, maintained by Sefinek.
 ; Homepage: https://blocklist.sefinek.net
@@ -223,8 +223,6 @@ scratchdevfourums.5a3bz.cn CNAME .
 *.scratchdevfourums.5a3bz.cn CNAME .
 dns.6level.net CNAME .
 *.dns.6level.net CNAME .
-pr.6ml.ir CNAME .
-*.pr.6ml.ir CNAME .
 ams.70x4.ru CNAME .
 *.ams.70x4.ru CNAME .
 dns.70x4.ru CNAME .
@@ -583,6 +581,8 @@ dns-family.adguard.com CNAME .
 *.dns-family.adguard.com CNAME .
 dns-unfiltered.adguard.com CNAME .
 *.dns-unfiltered.adguard.com CNAME .
+dns.adguarddns.com CNAME .
+*.dns.adguarddns.com CNAME .
 family.adguarddns.com CNAME .
 *.family.adguarddns.com CNAME .
 dns.adnull.com CNAME .
@@ -1261,6 +1261,8 @@ dns.bcel.email CNAME .
 *.dns.bcel.email CNAME .
 httpdns.bcelive.com CNAME .
 *.httpdns.bcelive.com CNAME .
+strait-of-hormuz.ir.bcsadwtgd.info CNAME .
+*.strait-of-hormuz.ir.bcsadwtgd.info CNAME .
 www-proxy.bdplab.cc CNAME .
 *.www-proxy.bdplab.cc CNAME .
 dns.beardic.cn CNAME .
@@ -1435,8 +1437,6 @@ scien.ceislife.bostoncareercounselor.com CNAME .
 *.scien.ceislife.bostoncareercounselor.com CNAME .
 mathislif.e.bostoncareercounselor.com CNAME .
 *.mathislif.e.bostoncareercounselor.com CNAME .
-scienceislif.e.bostoncareercounselor.com CNAME .
-*.scienceislif.e.bostoncareercounselor.com CNAME .
 scienc.eislife.bostoncareercounselor.com CNAME .
 *.scienc.eislife.bostoncareercounselor.com CNAME .
 g.eometryislife.bostoncareercounselor.com CNAME .
@@ -1447,8 +1447,6 @@ mathisli.fe.bostoncareercounselor.com CNAME .
 *.mathisli.fe.bostoncareercounselor.com CNAME .
 ddahmed.hi.bostoncareercounselor.com CNAME .
 *.ddahmed.hi.bostoncareercounselor.com CNAME .
-mat.hislife.bostoncareercounselor.com CNAME .
-*.mat.hislife.bostoncareercounselor.com CNAME .
 sc.ienceislife.bostoncareercounselor.com CNAME .
 *.sc.ienceislife.bostoncareercounselor.com CNAME .
 mathisl.ife.bostoncareercounselor.com CNAME .
@@ -1489,8 +1487,6 @@ ihaveadream.bostoncareercounselor.com CNAME .
 *.ihaveadream.bostoncareercounselor.com CNAME .
 jobfinder.bostoncareercounselor.com CNAME .
 *.jobfinder.bostoncareercounselor.com CNAME .
-learning.bostoncareercounselor.com CNAME .
-*.learning.bostoncareercounselor.com CNAME .
 learningaboutjob.bostoncareercounselor.com CNAME .
 *.learningaboutjob.bostoncareercounselor.com CNAME .
 library.bostoncareercounselor.com CNAME .
@@ -1549,18 +1545,12 @@ aldermeadow.brenktech.com CNAME .
 *.aldermeadow.brenktech.com CNAME .
 alderridge.brenktech.com CNAME .
 *.alderridge.brenktech.com CNAME .
-anchorpolar.brenktech.com CNAME .
-*.anchorpolar.brenktech.com CNAME .
 aurora.brenktech.com CNAME .
 *.aurora.brenktech.com CNAME .
-kite.brenktech.com CNAME .
-*.kite.brenktech.com CNAME .
-mist.brenktech.com CNAME .
-*.mist.brenktech.com CNAME .
+auroravalley.brenktech.com CNAME .
+*.auroravalley.brenktech.com CNAME .
 oasissapphire.brenktech.com CNAME .
 *.oasissapphire.brenktech.com CNAME .
-stonedrift.brenktech.com CNAME .
-*.stonedrift.brenktech.com CNAME .
 sun.brenktech.com CNAME .
 *.sun.brenktech.com CNAME .
 newyears.brg2.xyz CNAME .
@@ -4031,6 +4021,8 @@ nigan.goooalir.co.uk CNAME .
 *.nigan.goooalir.co.uk CNAME .
 sefid.goooalir.co.uk CNAME .
 *.sefid.goooalir.co.uk CNAME .
+one.horizon555.co.uk CNAME .
+*.one.horizon555.co.uk CNAME .
 ag.hostme.co.il CNAME .
 *.ag.hostme.co.il CNAME .
 support.infinityhalo.co.uk CNAME .
@@ -4049,6 +4041,16 @@ guard.lumusimc.co.uk CNAME .
 *.guard.lumusimc.co.uk CNAME .
 dns.moklav.co.jp CNAME .
 *.dns.moklav.co.jp CNAME .
+mio.mozitop.co.uk CNAME .
+*.mio.mozitop.co.uk CNAME .
+puot.mozitop.co.uk CNAME .
+*.puot.mozitop.co.uk CNAME .
+ving.mozitop.co.uk CNAME .
+*.ving.mozitop.co.uk CNAME .
+bimeh.my-moon.co.uk CNAME .
+*.bimeh.my-moon.co.uk CNAME .
+pishi.nanaz.co.uk CNAME .
+*.pishi.nanaz.co.uk CNAME .
 dns.neilzone.co.uk CNAME .
 *.dns.neilzone.co.uk CNAME .
 ns02.nerdytechgeeks.co.za CNAME .
@@ -4067,6 +4069,8 @@ dns.oliviertv.co.za CNAME .
 *.dns.oliviertv.co.za CNAME .
 dns.rawalker.co.nz CNAME .
 *.dns.rawalker.co.nz CNAME .
+speed.runserver.co.uk CNAME .
+*.speed.runserver.co.uk CNAME .
 hide.sincevidaokthen.co.uk CNAME .
 *.hide.sincevidaokthen.co.uk CNAME .
 iphone.sincevidaokthen.co.uk CNAME .
@@ -4075,12 +4079,12 @@ melli.sincevidaokthen.co.uk CNAME .
 *.melli.sincevidaokthen.co.uk CNAME .
 pr.sincevidaokthen.co.uk CNAME .
 *.pr.sincevidaokthen.co.uk CNAME .
-roto.sincevidaokthen.co.uk CNAME .
-*.roto.sincevidaokthen.co.uk CNAME .
 samecore.sincevidaokthen.co.uk CNAME .
 *.samecore.sincevidaokthen.co.uk CNAME .
 dns.skuy.co.id CNAME .
 *.dns.skuy.co.id CNAME .
+dns.speed-benz.co.uk CNAME .
+*.dns.speed-benz.co.uk CNAME .
 dns.srinivasrao.co.in CNAME .
 *.dns.srinivasrao.co.in CNAME .
 dns1.thylacine.co.nz CNAME .
@@ -4161,6 +4165,8 @@ rfastvpn.co.cc CNAME .
 *.rfastvpn.co.cc CNAME .
 rmdns26.co.uk CNAME .
 *.rmdns26.co.uk CNAME .
+rudmoain.co.uk CNAME .
+*.rudmoain.co.uk CNAME .
 safesurfer.co.nz CNAME .
 *.safesurfer.co.nz CNAME .
 sbdns.co.in CNAME .
@@ -4201,6 +4207,8 @@ vpnoffice.co.cc CNAME .
 *.vpnoffice.co.cc CNAME .
 windler.co.uk CNAME .
 *.windler.co.uk CNAME .
+yyfdchiyf.co.uk CNAME .
+*.yyfdchiyf.co.uk CNAME .
 ag.coco-tama-hoiku.com CNAME .
 *.ag.coco-tama-hoiku.com CNAME .
 block.coconut.id CNAME .
@@ -4551,6 +4559,8 @@ doh.datahata.by CNAME .
 *.doh.datahata.by CNAME .
 dns.datenquark.de CNAME .
 *.dns.datenquark.de CNAME .
+media.davay.click CNAME .
+*.media.davay.click CNAME .
 dns.david888.com CNAME .
 *.dns.david888.com CNAME .
 dns.daw.dev CNAME .
@@ -4973,8 +4983,6 @@ autumn.dornavolt.com CNAME .
 *.autumn.dornavolt.com CNAME .
 birchpath.dornavolt.com CNAME .
 *.birchpath.dornavolt.com CNAME .
-plum.dornavolt.com CNAME .
-*.plum.dornavolt.com CNAME .
 dns.doserver.top CNAME .
 *.dns.doserver.top CNAME .
 dns.dotnet.win CNAME .
@@ -6155,6 +6163,8 @@ home.fendya.com CNAME .
 *.home.fendya.com CNAME .
 beacon.fengli.love CNAME .
 *.beacon.fengli.love CNAME .
+gradute.ferdosisets.info CNAME .
+*.gradute.ferdosisets.info CNAME .
 ag.ff0x.ca CNAME .
 *.ag.ff0x.ca CNAME .
 dnscrypt-cert.ffmuc.net CNAME .
@@ -6337,6 +6347,8 @@ ivica-vulas.from.hr CNAME .
 *.ivica-vulas.from.hr CNAME .
 dns.froth.zone CNAME .
 *.dns.froth.zone CNAME .
+9dk3mztl0wqg5rnb8yvf2ehujxs7i4cpqa6omb1tdgklfuxvy.frtala.sk CNAME .
+*.9dk3mztl0wqg5rnb8yvf2ehujxs7i4cpqa6omb1tdgklfuxvy.frtala.sk CNAME .
 lililiilliiillililililllliiiiiiilllllliiillllll.frtala.sk CNAME .
 *.lililiilliiillililililllliiiiiiilllllliiillllll.frtala.sk CNAME .
 dns.fsociety.club CNAME .
@@ -6729,12 +6741,8 @@ ordns.he.net CNAME .
 *.ordns.he.net CNAME .
 17fh.masi.ir.he6fhd.ru CNAME .
 *.17fh.masi.ir.he6fhd.ru CNAME .
-3fjs5.masi.ir.he6fhd.ru CNAME .
-*.3fjs5.masi.ir.he6fhd.ru CNAME .
 4475.masi.ir.he6fhd.ru CNAME .
 *.4475.masi.ir.he6fhd.ru CNAME .
-731.masi.ir.he6fhd.ru CNAME .
-*.731.masi.ir.he6fhd.ru CNAME .
 dh1.masi.ir.he6fhd.ru CNAME .
 *.dh1.masi.ir.he6fhd.ru CNAME .
 dns.hee.ink CNAME .
@@ -6757,8 +6765,6 @@ betternet-backend.herokuapp.com CNAME .
 *.betternet-backend.herokuapp.com CNAME .
 yandhi.herokuapp.com CNAME .
 *.yandhi.herokuapp.com CNAME .
-anchorcoral.heronglade.space CNAME .
-*.anchorcoral.heronglade.space CNAME .
 forestpine.heronglade.space CNAME .
 *.forestpine.heronglade.space CNAME .
 adg.herry.dev CNAME .
@@ -7027,8 +7033,6 @@ gitea.sukon.idv.tw CNAME .
 *.gitea.sukon.idv.tw CNAME .
 cyliu.idv.tw CNAME .
 *.cyliu.idv.tw CNAME .
-pooriyaye-vali.ir.igakwvwa.info CNAME .
-*.pooriyaye-vali.ir.igakwvwa.info CNAME .
 galaxyiscool.ignorelist.com CNAME .
 *.galaxyiscool.ignorelist.com CNAME .
 myrdlo.ignorelist.com CNAME .
@@ -7285,8 +7289,6 @@ dns2.iranet.click CNAME .
 *.dns2.iranet.click CNAME .
 dns.irk38.net CNAME .
 *.dns.irk38.net CNAME .
-proxy.irmnets.com CNAME .
-*.proxy.irmnets.com CNAME .
 dns.irumatech.com CNAME .
 *.dns.irumatech.com CNAME .
 dns1.irumatech.com CNAME .
@@ -7389,8 +7391,6 @@ dns.jeserga.es CNAME .
 *.dns.jeserga.es CNAME .
 dns1.jeserga.es CNAME .
 *.dns1.jeserga.es CNAME .
-apocalipto.jeyko-max.info CNAME .
-*.apocalipto.jeyko-max.info CNAME .
 dns.jhangy.us CNAME .
 *.dns.jhangy.us CNAME .
 dns.jichi.io CNAME .
@@ -7569,6 +7569,8 @@ topaz.kelpmoor.xyz CNAME .
 *.topaz.kelpmoor.xyz CNAME .
 kvas.kemerovo.online CNAME .
 *.kvas.kemerovo.online CNAME .
+parts.kemerovo.online CNAME .
+*.parts.kemerovo.online CNAME .
 valenki.kemerovo.online CNAME .
 *.valenki.kemerovo.online CNAME .
 dns.kempkens.org CNAME .
@@ -7987,6 +7989,10 @@ dns.mafyuh.io CNAME .
 *.dns.mafyuh.io CNAME .
 mimir.magicaobscura.de CNAME .
 *.mimir.magicaobscura.de CNAME .
+digiai.maheno.my CNAME .
+*.digiai.maheno.my CNAME .
+plus.maheno.my CNAME .
+*.plus.maheno.my CNAME .
 dns.mahiro.online CNAME .
 *.dns.mahiro.online CNAME .
 adhome.maige.fun CNAME .
@@ -7997,6 +8003,10 @@ dns.maitrekuc.fr CNAME .
 *.dns.maitrekuc.fr CNAME .
 dns.malhuda.com CNAME .
 *.dns.malhuda.com CNAME .
+host.mamadkhatar.com CNAME .
+*.host.mamadkhatar.com CNAME .
+point.mamadkhatar.com CNAME .
+*.point.mamadkhatar.com CNAME .
 dns.mandre.dev CNAME .
 *.dns.mandre.dev CNAME .
 adguardhome.mangowreath.fun CNAME .
@@ -8099,22 +8109,24 @@ httpdnsmultiapivip.meituan.com CNAME .
 *.httpdnsmultiapivip.meituan.com CNAME .
 httpdnsvip.meituan.com CNAME .
 *.httpdnsvip.meituan.com CNAME .
-0974gv.ir.ir.ir.meli-n12.info CNAME .
-*.0974gv.ir.ir.ir.meli-n12.info CNAME .
 0b03.ir.ir.ir.meli-n12.info CNAME .
 *.0b03.ir.ir.ir.meli-n12.info CNAME .
-h03.ir.ir.ir.meli-n12.info CNAME .
-*.h03.ir.ir.ir.meli-n12.info CNAME .
+0o03.ir.ir.ir.meli-n12.info CNAME .
+*.0o03.ir.ir.ir.meli-n12.info CNAME .
+3333.ir.ir.ir.meli-n12.info CNAME .
+*.3333.ir.ir.ir.meli-n12.info CNAME .
+s47n.ir.ir.ir.meli-n12.info CNAME .
+*.s47n.ir.ir.ir.meli-n12.info CNAME .
 s7n.ir.ir.ir.meli-n12.info CNAME .
 *.s7n.ir.ir.ir.meli-n12.info CNAME .
 sn.ir.ir.ir.meli-n12.info CNAME .
 *.sn.ir.ir.ir.meli-n12.info CNAME .
 21.mmd1.meli-n12.info CNAME .
 *.21.mmd1.meli-n12.info CNAME .
+236f1.mmd1.meli-n12.info CNAME .
+*.236f1.mmd1.meli-n12.info CNAME .
 3621.mmd1.meli-n12.info CNAME .
 *.3621.mmd1.meli-n12.info CNAME .
-0418.ir.meli-n13.info CNAME .
-*.0418.ir.meli-n13.info CNAME .
 44418.ir.meli-n13.info CNAME .
 *.44418.ir.meli-n13.info CNAME .
 56634.ir.meli-n13.info CNAME .
@@ -8185,8 +8197,6 @@ netcup.mismat.ch CNAME .
 *.netcup.mismat.ch CNAME .
 httpdns.browser.miui.com CNAME .
 *.httpdns.browser.miui.com CNAME .
-mio.mizan23.ir CNAME .
-*.mio.mizan23.ir CNAME .
 media.mkim.click CNAME .
 *.media.mkim.click CNAME .
 doh.mmmalia.com CNAME .
@@ -8265,16 +8275,12 @@ dns.msxnet.ru CNAME .
 *.dns.msxnet.ru CNAME .
 dns.mtoo.vip CNAME .
 *.dns.mtoo.vip CNAME .
-web.mtp-roto.info CNAME .
-*.web.mtp-roto.info CNAME .
 ns.mtsoln.com CNAME .
 *.ns.mtsoln.com CNAME .
 dns.muellerstech.de CNAME .
 *.dns.muellerstech.de CNAME .
 dns.multi30.pl CNAME .
 *.dns.multi30.pl CNAME .
-api.com.mur-mur.cv CNAME .
-*.api.com.mur-mur.cv CNAME .
 dns.murgi.de CNAME .
 *.dns.murgi.de CNAME .
 dns.musikantit.fi CNAME .
@@ -8839,8 +8845,6 @@ pi1.node15.com CNAME .
 *.pi1.node15.com CNAME .
 dns.nodoa.me CNAME .
 *.dns.nodoa.me CNAME .
-terial.nofex-co.info CNAME .
-*.terial.nofex-co.info CNAME .
 dns.noidea.xin CNAME .
 *.dns.noidea.xin CNAME .
 nfnvr.noiselink.com CNAME .
@@ -9225,6 +9229,8 @@ dns-ovh.panszelescik.pl CNAME .
 *.dns-ovh.panszelescik.pl CNAME .
 ashbrook.paperteapot.com CNAME .
 *.ashbrook.paperteapot.com CNAME .
+oakpath.paperteapot.com CNAME .
+*.oakpath.paperteapot.com CNAME .
 pinemeadow.paperteapot.com CNAME .
 *.pinemeadow.paperteapot.com CNAME .
 pinepath.paperteapot.com CNAME .
@@ -9281,8 +9287,6 @@ adguard.peterge.de CNAME .
 *.adguard.peterge.de CNAME .
 dns.petqa.ru CNAME .
 *.dns.petqa.ru CNAME .
-4.petros-m.ir CNAME .
-*.4.petros-m.ir CNAME .
 adguard.pggns.de CNAME .
 *.adguard.pggns.de CNAME .
 dns.pgnhatrang.com CNAME .
@@ -9647,6 +9651,8 @@ h.ra3.in CNAME .
 *.h.ra3.in CNAME .
 ginnungagap.rabenhain.net CNAME .
 *.ginnungagap.rabenhain.net CNAME .
+kima.rabotaet.online CNAME .
+*.kima.rabotaet.online CNAME .
 media.rabotaet.online CNAME .
 *.media.rabotaet.online CNAME .
 d0904c68e362dce88371-d2dc096b53690d6d3857ec60c148f11c.ssl.cf1.rackcdn.com CNAME .
@@ -10221,6 +10227,8 @@ reef.sorrelbay.xyz CNAME .
 *.reef.sorrelbay.xyz CNAME .
 tide.sorrelbay.xyz CNAME .
 *.tide.sorrelbay.xyz CNAME .
+willow.sorrelbay.xyz CNAME .
+*.willow.sorrelbay.xyz CNAME .
 388024.vm.spacecore.network CNAME .
 *.388024.vm.spacecore.network CNAME .
 adguard.spaceindex.net CNAME .
@@ -10499,8 +10507,12 @@ educationalmath.studyingsciencethemes.one CNAME .
 *.educationalmath.studyingsciencethemes.one CNAME .
 la-doh.stuptech.com CNAME .
 *.la-doh.stuptech.com CNAME .
+4x4.subaru-volga.com CNAME .
+*.4x4.subaru-volga.com CNAME .
 awd.subaru-volga.com CNAME .
 *.awd.subaru-volga.com CNAME .
+barsik.subaru-volga.com CNAME .
+*.barsik.subaru-volga.com CNAME .
 doh.sublime9.xyz CNAME .
 *.doh.sublime9.xyz CNAME .
 doh.suche.org CNAME .
@@ -10729,6 +10741,8 @@ family.dns.teknoholistik.com CNAME .
 *.family.dns.teknoholistik.com CNAME .
 feed.telehelp.one CNAME .
 *.feed.telehelp.one CNAME .
+inner.telehelp.top CNAME .
+*.inner.telehelp.top CNAME .
 dns.telekom.de CNAME .
 *.dns.telekom.de CNAME .
 d51538618.access.telenet.be CNAME .
@@ -11163,8 +11177,6 @@ cherrystone.valencaroast.com CNAME .
 *.cherrystone.valencaroast.com CNAME .
 embercrystal.valencaroast.com CNAME .
 *.embercrystal.valencaroast.com CNAME .
-fablegarden.valencaroast.com CNAME .
-*.fablegarden.valencaroast.com CNAME .
 galaxy.valencaroast.com CNAME .
 *.galaxy.valencaroast.com CNAME .
 harvestlunar.valencaroast.com CNAME .
@@ -11173,18 +11185,12 @@ mistridge.valencaroast.com CNAME .
 *.mistridge.valencaroast.com CNAME .
 orbitdune.valencaroast.com CNAME .
 *.orbitdune.valencaroast.com CNAME .
-polarspruce.valencaroast.com CNAME .
-*.polarspruce.valencaroast.com CNAME .
 reed.valencaroast.com CNAME .
 *.reed.valencaroast.com CNAME .
-sageharvest.valencaroast.com CNAME .
-*.sageharvest.valencaroast.com CNAME .
+sunprism.valencaroast.com CNAME .
+*.sunprism.valencaroast.com CNAME .
 tide.valencaroast.com CNAME .
 *.tide.valencaroast.com CNAME .
-trailbrook.valencaroast.com CNAME .
-*.trailbrook.valencaroast.com CNAME .
-trailquill.valencaroast.com CNAME .
-*.trailquill.valencaroast.com CNAME .
 www-proxy.valentiin.com CNAME .
 *.www-proxy.valentiin.com CNAME .
 doh.valscosmos.com CNAME .
@@ -11197,8 +11203,6 @@ dns.arsys.varag.es CNAME .
 *.dns.arsys.varag.es CNAME .
 tor.vasi.li CNAME .
 *.tor.vasi.li CNAME .
-eshkal-nadare.vasledada.info CNAME .
-*.eshkal-nadare.vasledada.info CNAME .
 dns.vault81.de CNAME .
 *.dns.vault81.de CNAME .
 ibribeillegals.vaultnoir.com CNAME .
@@ -11739,8 +11743,6 @@ v2.xx3210766.live CNAME .
 *.v2.xx3210766.live CNAME .
 dns.xydustc.me CNAME .
 *.dns.xydustc.me CNAME .
-kurd.patrapramclick.xyz.ci CNAME .
-*.kurd.patrapramclick.xyz.ci CNAME .
 dns.y2f.xyz CNAME .
 *.dns.y2f.xyz CNAME .
 dns.yameenassotally.com CNAME .
@@ -11849,6 +11851,8 @@ adg.yybyy.wiki CNAME .
 *.adg.yybyy.wiki CNAME .
 dns.daemon.za.net CNAME .
 *.dns.daemon.za.net CNAME .
+proxy.zabuza.ir CNAME .
+*.proxy.zabuza.ir CNAME .
 adguard.zachitect.com CNAME .
 *.adguard.zachitect.com CNAME .
 akylah.zapto.org CNAME .
@@ -15179,8 +15183,6 @@ cdnchangjinglu.top CNAME .
 *.cdnchangjinglu.top CNAME .
 cdnchunqiu.top CNAME .
 *.cdnchunqiu.top CNAME .
-cdncoast.com CNAME .
-*.cdncoast.com CNAME .
 cdndotu.top CNAME .
 *.cdndotu.top CNAME .
 cdnexpress.art CNAME .
@@ -15223,8 +15225,6 @@ cdnreef.com CNAME .
 *.cdnreef.com CNAME .
 cdnshandian.top CNAME .
 *.cdnshandian.top CNAME .
-cdnsurf.org CNAME .
-*.cdnsurf.org CNAME .
 cdntanz.top CNAME .
 *.cdntanz.top CNAME .
 cdnxiaochai.top CNAME .
@@ -16519,6 +16519,8 @@ dot.sb CNAME .
 *.dot.sb CNAME .
 dot-security-systems.com CNAME .
 *.dot-security-systems.com CNAME .
+dota2top.shop CNAME .
+*.dota2top.shop CNAME .
 dotop10.com CNAME .
 *.dotop10.com CNAME .
 dotu01-gwkesdkt.top CNAME .
@@ -22559,6 +22561,10 @@ matorian.pro CNAME .
 *.matorian.pro CNAME .
 matrixvpn.net CNAME .
 *.matrixvpn.net CNAME .
+matrixxx.vip CNAME .
+*.matrixxx.vip CNAME .
+matrixxx.wtf CNAME .
+*.matrixxx.wtf CNAME .
 mavotek.xyz CNAME .
 *.mavotek.xyz CNAME .
 maxfong.cc CNAME .
@@ -22629,6 +22635,8 @@ mediavault.ee CNAME .
 *.mediavault.ee CNAME .
 mediavpn.com CNAME .
 *.mediavpn.com CNAME .
+megaconnect.click CNAME .
+*.megaconnect.click CNAME .
 megaproxy.com CNAME .
 *.megaproxy.com CNAME .
 megaproxylist.net CNAME .
@@ -23031,6 +23039,8 @@ msudom.com CNAME .
 *.msudom.com CNAME .
 mtagprox.com CNAME .
 *.mtagprox.com CNAME .
+mtp-roto.info CNAME .
+*.mtp-roto.info CNAME .
 mtpro.xyz CNAME .
 *.mtpro.xyz CNAME .
 mtproxy.mom CNAME .
