@@ -7,12 +7,12 @@
 #
 # Title: HaGeZi's Encrypted DNS Bypass - stop people from sneaking around your DNS!
 # Description: Prevent methods to bypass your DNS, blocks encrypted DNS only
-# Entries: 3,585 domains
+# Entries: 3,582 domains
 # Source: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/doh-onlydomains.txt | https://github.com/hagezi/dns-blocklists
 # License: https://github.com/hagezi/dns-blocklists/blob/main/LICENSE
 # Format: Dnsmasq
 # Expires: 1 day
-# Last updated: December 25, 2026 at 1:01 AM UTC | 2026-12-25T01:01:44.933Z
+# Last updated: December 25, 2026 at 9:47 AM UTC | 2026-12-25T09:47:12.015Z
 #
 # This file is part of the Sefinek Blocklist Collection, maintained by Sefinek.
 # Homepage: https://blocklist.sefinek.net
@@ -187,6 +187,7 @@ server=/dns-family.adguard.com/
 server=/dns-unfiltered.adguard.com/
 server=/dns.adguarddns.com/
 server=/family.adguarddns.com/
+server=/unfiltered.adguarddns.com/
 server=/dns.adnull.com/
 server=/dns.adrianlam.com/
 server=/adguard.adrianofrongillo.ovh/
@@ -863,7 +864,6 @@ server=/fet02.dnscry.pt/
 server=/fnt01.dnscry.pt/
 server=/fra01.dnscry.pt/
 server=/fra02.dnscry.pt/
-server=/gdn01.dnscry.pt/
 server=/geg01.dnscry.pt/
 server=/grr01.dnscry.pt/
 server=/gva01.dnscry.pt/
@@ -927,7 +927,6 @@ server=/sin02.dnscry.pt/
 server=/sin03.dnscry.pt/
 server=/sjc01.dnscry.pt/
 server=/sjc02.dnscry.pt/
-server=/skg01.dnscry.pt/
 server=/slc01.dnscry.pt/
 server=/sof01.dnscry.pt/
 server=/sto01.dnscry.pt/
@@ -1543,7 +1542,6 @@ server=/ad.huyct.net/
 server=/dns.huyizhou.com/
 server=/dns.hva.li/
 server=/dns.hwtwco.uk/
-server=/d.hxhd.cc/
 server=/dns.hyas.com/
 server=/hkg.hytec.org/
 server=/ur.hytec.org/
@@ -1874,7 +1872,6 @@ server=/dns.lobbygod.com/
 server=/flat.loisy.it/
 server=/nas-fusion.loisy.it/
 server=/an.loliconapp.top/
-server=/adguard.londonwebnerd.cloud/
 server=/doh.dns1.lonet.org/
 server=/doh.phdns1.lonet.org/
 server=/doh.phdns2.lonet.org/
@@ -2364,6 +2361,7 @@ server=/doh.powerdns.org/
 server=/2.alpo.pp.ua/
 server=/dns.ha-dvin.pp.ua/
 server=/dns.korzhyk.pp.ua/
+server=/doh.opzmdns.pp.ua/
 server=/dns.xxxxxxxx.pp.ua/
 server=/adguard-server.pp.ua/
 server=/angry.pp.ua/
@@ -3051,6 +3049,7 @@ server=/adguard.youler.com/
 server=/dns.youni.win/
 server=/fei.youtop.top/
 server=/dus.ysbs.uk/
+server=/doh.yspv.ru/
 server=/dns.ytpom.ru/
 server=/dns2.ytpom.ru/
 server=/dns.yu.dev/
@@ -3127,7 +3126,6 @@ server=/959818.xyz/
 server=/966956.xyz/
 server=/9827015.xyz/
 server=/a1i3nx.dev/
-server=/abluehope.com/
 server=/abpvn.org/
 server=/abrakadabra.pro/
 server=/acomit.lk/
@@ -3166,7 +3164,6 @@ server=/applied-privacy.net/
 server=/arashi.solutions/
 server=/arcticstorm.ru/
 server=/askordom.ru/
-server=/atris.cyou/
 server=/atsilva.link/
 server=/austim.cloud/
 server=/axaxa.fun/
