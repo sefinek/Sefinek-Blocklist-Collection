@@ -1,5 +1,5 @@
 $TTL 300
-@ SOA localhost. root.localhost. 2026122418 43200 3600 259200 300
+@ SOA localhost. root.localhost. 2026122501 43200 3600 259200 300
   NS  localhost.
 ;       _____   ______   ______   _____   _   _   ______   _  __        ____    _         ____     _____   _  __  _        _____    _____   _______
 ;      / ____| |  ____| |  ____| |_   _| | \ | | |  ____| | |/ /       |  _ \  | |       / __ \   / ____| | |/ / | |      |_   _|  / ____| |__   __|
@@ -10,12 +10,12 @@ $TTL 300
 ;
 ; Title: HaGeZi's Encrypted DNS/VPN/Tor/Proxy Bypass - stop people from sneaking around your DNS!
 ; Description: Prevent methods to bypass your DNS, blocks encrypted DNS, VPN, Tor, Proxies.
-; Entries: 15,434 domains
+; Entries: 15,427 domains
 ; Source: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/doh-vpn-proxy-bypass-onlydomains.txt | https://github.com/hagezi/dns-blocklists
 ; License: https://github.com/hagezi/dns-blocklists/blob/main/LICENSE
 ; Format: RPZ
 ; Expires: 1 day
-; Last updated: December 24, 2026 at 6:12 PM UTC | 2026-12-24T18:12:04.202Z
+; Last updated: December 25, 2026 at 1:01 AM UTC | 2026-12-25T01:01:44.933Z
 ;
 ; This file is part of the Sefinek Blocklist Collection, maintained by Sefinek.
 ; Homepage: https://blocklist.sefinek.net
@@ -1459,16 +1459,12 @@ geo.metryislife.bostoncareercounselor.com CNAME .
 *.geo.metryislife.bostoncareercounselor.com CNAME .
 wwww.o.bostoncareercounselor.com CNAME .
 *.wwww.o.bostoncareercounselor.com CNAME .
-ge.ometryislife.bostoncareercounselor.com CNAME .
-*.ge.ometryislife.bostoncareercounselor.com CNAME .
 ma.thislife.bostoncareercounselor.com CNAME .
 *.ma.thislife.bostoncareercounselor.com CNAME .
 areyousure.bostoncareercounselor.com CNAME .
 *.areyousure.bostoncareercounselor.com CNAME .
 brightfuture.bostoncareercounselor.com CNAME .
 *.brightfuture.bostoncareercounselor.com CNAME .
-college.bostoncareercounselor.com CNAME .
-*.college.bostoncareercounselor.com CNAME .
 freedih.bostoncareercounselor.com CNAME .
 *.freedih.bostoncareercounselor.com CNAME .
 frittledb.bostoncareercounselor.com CNAME .
@@ -1481,8 +1477,6 @@ get.bostoncareercounselor.com CNAME .
 *.get.bostoncareercounselor.com CNAME .
 ihaveadream.bostoncareercounselor.com CNAME .
 *.ihaveadream.bostoncareercounselor.com CNAME .
-jobfinder.bostoncareercounselor.com CNAME .
-*.jobfinder.bostoncareercounselor.com CNAME .
 learningaboutjob.bostoncareercounselor.com CNAME .
 *.learningaboutjob.bostoncareercounselor.com CNAME .
 library.bostoncareercounselor.com CNAME .
@@ -1493,18 +1487,12 @@ mathislife.bostoncareercounselor.com CNAME .
 *.mathislife.bostoncareercounselor.com CNAME .
 psecurly-by-void.bostoncareercounselor.com CNAME .
 *.psecurly-by-void.bostoncareercounselor.com CNAME .
-raven-new.bostoncareercounselor.com CNAME .
-*.raven-new.bostoncareercounselor.com CNAME .
 school.bostoncareercounselor.com CNAME .
 *.school.bostoncareercounselor.com CNAME .
-solidlogic.bostoncareercounselor.com CNAME .
-*.solidlogic.bostoncareercounselor.com CNAME .
 studystuff.bostoncareercounselor.com CNAME .
 *.studystuff.bostoncareercounselor.com CNAME .
 thatswhattheywantyoutothink.bostoncareercounselor.com CNAME .
 *.thatswhattheywantyoutothink.bostoncareercounselor.com CNAME .
-tutorials.bostoncareercounselor.com CNAME .
-*.tutorials.bostoncareercounselor.com CNAME .
 ultra.bostoncareercounselor.com CNAME .
 *.ultra.bostoncareercounselor.com CNAME .
 vcsaxinter.bostoncareercounselor.com CNAME .
@@ -1577,8 +1565,6 @@ blooket.broomleigh.org CNAME .
 *.blooket.broomleigh.org CNAME .
 goguardian.broomleigh.org CNAME .
 *.goguardian.broomleigh.org CNAME .
-linewize.broomleigh.org CNAME .
-*.linewize.broomleigh.org CNAME .
 schoolwork.broomleigh.org CNAME .
 *.schoolwork.broomleigh.org CNAME .
 81.brudnowski.eu CNAME .
@@ -10527,6 +10513,8 @@ doh.sublime9.xyz CNAME .
 *.doh.sublime9.xyz CNAME .
 doh.suche.org CNAME .
 *.doh.suche.org CNAME .
+local.sufly.top CNAME .
+*.local.sufly.top CNAME .
 dns.suhaila.dev CNAME .
 *.dns.suhaila.dev CNAME .
 resolver.sunet.se CNAME .
@@ -15481,6 +15469,8 @@ cloudflingcdn.com CNAME .
 *.cloudflingcdn.com CNAME .
 cloudlogcdn.com CNAME .
 *.cloudlogcdn.com CNAME .
+cloudnetcdn.com CNAME .
+*.cloudnetcdn.com CNAME .
 cloudnetwork.pro CNAME .
 *.cloudnetwork.pro CNAME .
 cloudnymous.com CNAME .
@@ -15653,8 +15643,6 @@ cool-proxy.net CNAME .
 *.cool-proxy.net CNAME .
 coolervpn.help CNAME .
 *.coolervpn.help CNAME .
-coolvpn.help CNAME .
-*.coolvpn.help CNAME .
 coproxy.io CNAME .
 *.coproxy.io CNAME .
 copvpn.com CNAME .
@@ -21759,6 +21747,8 @@ kuailianletsvpn.net CNAME .
 *.kuailianletsvpn.net CNAME .
 kuailianlink.net CNAME .
 *.kuailianlink.net CNAME .
+kuailianlvpn.com CNAME .
+*.kuailianlvpn.com CNAME .
 kuailianon.com CNAME .
 *.kuailianon.com CNAME .
 kuailianpro.net CNAME .
@@ -22135,10 +22125,6 @@ lightningxvpn.com CNAME .
 *.lightningxvpn.com CNAME .
 lightspeed.lat CNAME .
 *.lightspeed.lat CNAME .
-lightspeedisass.shop CNAME .
-*.lightspeedisass.shop CNAME .
-lightspeedisgay.cfd CNAME .
-*.lightspeedisgay.cfd CNAME .
 lightspeedsystems.help CNAME .
 *.lightspeedsystems.help CNAME .
 liktronapp.com CNAME .
@@ -29139,8 +29125,6 @@ vpnnaruzhu.com CNAME .
 *.vpnnaruzhu.com CNAME .
 vpnneo.com CNAME .
 *.vpnneo.com CNAME .
-vpnnet.help CNAME .
-*.vpnnet.help CNAME .
 vpnnew.net CNAME .
 *.vpnnew.net CNAME .
 vpnnode.org CNAME .
@@ -29367,6 +29351,8 @@ vprskun.com CNAME .
 *.vprskun.com CNAME .
 vptskmzra.com CNAME .
 *.vptskmzra.com CNAME .
+vpvpay.ru CNAME .
+*.vpvpay.ru CNAME .
 vqols.cc CNAME .
 *.vqols.cc CNAME .
 vrbl.space CNAME .
