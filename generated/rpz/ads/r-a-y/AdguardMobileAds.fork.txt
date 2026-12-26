@@ -1,5 +1,5 @@
 $TTL 300
-@ SOA localhost. root.localhost. 2026122409 43200 3600 259200 300
+@ SOA localhost. root.localhost. 2026122609 43200 3600 259200 300
   NS  localhost.
 ;       _____   ______   ______   _____   _   _   ______   _  __        ____    _         ____     _____   _  __  _        _____    _____   _______
 ;      / ____| |  ____| |  ____| |_   _| | \ | | |  ____| | |/ /       |  _ \  | |       / __ \   / ____| | |/ / | |      |_   _|  / ____| |__   __|
@@ -9,12 +9,12 @@ $TTL 300
 ;     |_____/  |______| |_|      |_____| |_| \_| |______| |_|\_\       |____/  |______|  \____/   \_____| |_|\_\ |______| |_____| |_____/     |_|
 ;
 ; Title: AdGuard Mobile Ads Blocklist
-; Entries: 922 domains
+; Entries: 941 domains
 ; Source: https://raw.githubusercontent.com/r-a-y/mobile-hosts/master/AdguardMobileAds.txt
 ; License: Unknown, check the source
 ; Format: RPZ
 ; Expires: 1 day
-; Last updated: December 24, 2026 at 9:45 AM UTC | 2026-12-24T09:45:44.288Z
+; Last updated: December 26, 2026 at 9:19 AM UTC | 2026-12-26T09:19:58.260Z
 ;
 ; This file is part of the Sefinek Blocklist Collection, maintained by Sefinek.
 ; Homepage: https://blocklist.sefinek.net
@@ -180,6 +180,44 @@ startup.mobile.webvisor.com CNAME .
 *.startup.mobile.webvisor.com CNAME .
 startup-mobile.ap.yandex-net.ru CNAME .
 *.startup-mobile.ap.yandex-net.ru CNAME .
+acobt.tech CNAME .
+*.acobt.tech CNAME .
+adeeply.ru CNAME .
+*.adeeply.ru CNAME .
+cizaa.tech CNAME .
+*.cizaa.tech CNAME .
+companinons.site CNAME .
+*.companinons.site CNAME .
+cpmmax.site CNAME .
+*.cpmmax.site CNAME .
+d10sbd116h2zht.cloudfront.net CNAME .
+*.d10sbd116h2zht.cloudfront.net CNAME .
+deepads.ru CNAME .
+*.deepads.ru CNAME .
+hely.tech CNAME .
+*.hely.tech CNAME .
+miskyc.tech CNAME .
+*.miskyc.tech CNAME .
+okvmm.tech CNAME .
+*.okvmm.tech CNAME .
+onegg.site CNAME .
+*.onegg.site CNAME .
+pckqac.tech CNAME .
+*.pckqac.tech CNAME .
+stamye.tech CNAME .
+*.stamye.tech CNAME .
+successwe.site CNAME .
+*.successwe.site CNAME .
+topnotchs.tech CNAME .
+*.topnotchs.tech CNAME .
+trk.appleads.ru CNAME .
+*.trk.appleads.ru CNAME .
+zoly.tech CNAME .
+*.zoly.tech CNAME .
+zxphiz.tech CNAME .
+*.zxphiz.tech CNAME .
+service-ads-api.tver.jp CNAME .
+*.service-ads-api.tver.jp CNAME .
 ads-sams.roocdn.com CNAME .
 *.ads-sams.roocdn.com CNAME .
 ontontors.com CNAME .
@@ -354,12 +392,6 @@ impbid.com CNAME .
 *.impbid.com CNAME .
 bidsms.com CNAME .
 *.bidsms.com CNAME .
-zxphiz.tech CNAME .
-*.zxphiz.tech CNAME .
-zoly.tech CNAME .
-*.zoly.tech CNAME .
-adeeply.ru CNAME .
-*.adeeply.ru CNAME .
 datafinder-beacon.starii-rover.com CNAME .
 *.datafinder-beacon.starii-rover.com CNAME .
 ads-bridge.pixocial.com CNAME .
@@ -1812,6 +1844,12 @@ deloton.com CNAME .
 *.deloton.com CNAME .
 oclasrv.com CNAME .
 *.oclasrv.com CNAME .
+ad-host-backup-asia.oss-ap-southeast-1.aliyuncs.com CNAME .
+*.ad-host-backup-asia.oss-ap-southeast-1.aliyuncs.com CNAME .
+ad-host-backup-europe.oss-eu-central-1.aliyuncs.com CNAME .
+*.ad-host-backup-europe.oss-eu-central-1.aliyuncs.com CNAME .
+ad-host-backup-america.oss-us-west-1.aliyuncs.com CNAME .
+*.ad-host-backup-america.oss-us-west-1.aliyuncs.com CNAME .
 n152adserv.com CNAME .
 *.n152adserv.com CNAME .
 smilered.com CNAME .
