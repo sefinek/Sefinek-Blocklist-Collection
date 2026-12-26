@@ -1,5 +1,5 @@
 $TTL 300
-@ SOA localhost. root.localhost. 2026122201 43200 3600 259200 300
+@ SOA localhost. root.localhost. 2026122621 43200 3600 259200 300
   NS  localhost.
 ;       _____   ______   ______   _____   _   _   ______   _  __        ____    _         ____     _____   _  __  _        _____    _____   _______
 ;      / ____| |  ____| |  ____| |_   _| | \ | | |  ____| | |/ /       |  _ \  | |       / __ \   / ____| | |/ / | |      |_   _|  / ____| |__   __|
@@ -9,12 +9,12 @@ $TTL 300
 ;     |_____/  |______| |_|      |_____| |_| \_| |______| |_|\_\       |____/  |______|  \____/   \_____| |_|\_\ |______| |_____| |_____/     |_|
 ;
 ; Title: StevenBlack Gambling Extension
-; Entries: 6,753 domains
+; Entries: 6,770 domains
 ; Source: https://raw.githubusercontent.com/StevenBlack/hosts/master/alternates/gambling-only/hosts | https://bigdargon.github.io/hostsVN/
 ; License: Unknown, check the source
 ; Format: RPZ
 ; Expires: 1 day
-; Last updated: December 22, 2026 at 1:57 AM UTC | 2026-12-22T01:57:54.719Z
+; Last updated: December 26, 2026 at 9:17 PM UTC | 2026-12-26T21:17:50.838Z
 ;
 ; This file is part of the Sefinek Blocklist Collection, maintained by Sefinek.
 ; Homepage: https://blocklist.sefinek.net
@@ -98,6 +98,8 @@ $TTL 300
 *.11win.garden CNAME .
 11win.gripe CNAME .
 *.11win.gripe CNAME .
+11win.haus CNAME .
+*.11win.haus CNAME .
 11win.link CNAME .
 *.11win.link CNAME .
 11win.llc CNAME .
@@ -690,6 +692,8 @@ $TTL 300
 *.9bet.es CNAME .
 9bet.estate CNAME .
 *.9bet.estate CNAME .
+9bet.financial CNAME .
+*.9bet.financial CNAME .
 9bet.fund CNAME .
 *.9bet.fund CNAME .
 9bet.green CNAME .
@@ -916,6 +920,8 @@ api.9bet.diy CNAME .
 *.api.9bet.diy CNAME .
 api.9bet.es CNAME .
 *.api.9bet.es CNAME .
+api.9bet.financial CNAME .
+*.api.9bet.financial CNAME .
 api.9bet.fund CNAME .
 *.api.9bet.fund CNAME .
 api.9bet.green CNAME .
@@ -958,6 +964,8 @@ api.ku88.capital CNAME .
 *.api.ku88.capital CNAME .
 api.ku88.cool CNAME .
 *.api.ku88.cool CNAME .
+api.ku88.dance CNAME .
+*.api.ku88.dance CNAME .
 api.ku88.okinawa CNAME .
 *.api.ku88.okinawa CNAME .
 api.max79.win CNAME .
@@ -1452,6 +1460,8 @@ cdn.megawin88.mobi CNAME .
 *.cdn.megawin88.mobi CNAME .
 cdn.vbet88.fun CNAME .
 *.cdn.vbet88.fun CNAME .
+cdn2.vua88.casa CNAME .
+*.cdn2.vua88.casa CNAME .
 cdn2.vua88.diy CNAME .
 *.cdn2.vua88.diy CNAME .
 cdn2.vua88.fans CNAME .
@@ -1912,6 +1922,8 @@ du88.rent CNAME .
 *.du88.rent CNAME .
 du88.sh CNAME .
 *.du88.sh CNAME .
+du88.stream CNAME .
+*.du88.stream CNAME .
 du88.tips CNAME .
 *.du88.tips CNAME .
 du88.tours CNAME .
@@ -3492,6 +3504,8 @@ ku88.capital CNAME .
 *.ku88.capital CNAME .
 ku88.cool CNAME .
 *.ku88.cool CNAME .
+ku88.dance CNAME .
+*.ku88.dance CNAME .
 ku88.fun CNAME .
 *.ku88.fun CNAME .
 ku88.okinawa CNAME .
@@ -4248,6 +4262,8 @@ mu92.com CNAME .
 *.mu92.com CNAME .
 mu922.com CNAME .
 *.mu922.com CNAME .
+mubet.band CNAME .
+*.mubet.band CNAME .
 mubet.best CNAME .
 *.mubet.best CNAME .
 mubet.care CNAME .
@@ -4676,6 +4692,8 @@ play.vic.hair CNAME .
 *.play.vic.hair CNAME .
 play.vicclub.ac CNAME .
 *.play.vicclub.ac CNAME .
+play.vicclub.bot CNAME .
+*.play.vicclub.bot CNAME .
 play.vicclub.host CNAME .
 *.play.vicclub.host CNAME .
 play.vicclub.id CNAME .
@@ -5332,6 +5350,8 @@ socket.9bet.diy CNAME .
 *.socket.9bet.diy CNAME .
 socket.9bet.es CNAME .
 *.socket.9bet.es CNAME .
+socket.9bet.financial CNAME .
+*.socket.9bet.financial CNAME .
 socket.9bet.fund CNAME .
 *.socket.9bet.fund CNAME .
 socket.9bet.green CNAME .
@@ -5362,6 +5382,8 @@ socket.ku88.capital CNAME .
 *.socket.ku88.capital CNAME .
 socket.ku88.cool CNAME .
 *.socket.ku88.cool CNAME .
+socket.ku88.dance CNAME .
+*.socket.ku88.dance CNAME .
 socket.ku88.okinawa CNAME .
 *.socket.ku88.okinawa CNAME .
 socket.topbet.top CNAME .
@@ -6038,6 +6060,8 @@ tx88.land CNAME .
 *.tx88.land CNAME .
 tx88.llc CNAME .
 *.tx88.llc CNAME .
+tx88.management CNAME .
+*.tx88.management CNAME .
 tx88.navy CNAME .
 *.tx88.navy CNAME .
 tx88.now CNAME .
@@ -6272,6 +6296,8 @@ vicclub.ac CNAME .
 *.vicclub.ac CNAME .
 vicclub.at CNAME .
 *.vicclub.at CNAME .
+vicclub.bot CNAME .
+*.vicclub.bot CNAME .
 vicclub.host CNAME .
 *.vicclub.host CNAME .
 vicclub.id CNAME .
@@ -6562,6 +6588,8 @@ vua88.app CNAME .
 *.vua88.app CNAME .
 vua88.biz CNAME .
 *.vua88.biz CNAME .
+vua88.casa CNAME .
+*.vua88.casa CNAME .
 vua88.club CNAME .
 *.vua88.club CNAME .
 vua88.com CNAME .
@@ -6576,6 +6604,8 @@ vua88.host CNAME .
 *.vua88.host CNAME .
 vua88.pub CNAME .
 *.vua88.pub CNAME .
+vua88.yachts CNAME .
+*.vua88.yachts CNAME .
 vuabai9.com CNAME .
 *.vuabai9.com CNAME .
 vuabai9vn.com CNAME .
@@ -6902,6 +6932,8 @@ wp.9bet.diy CNAME .
 *.wp.9bet.diy CNAME .
 wp.9bet.es CNAME .
 *.wp.9bet.es CNAME .
+wp.9bet.financial CNAME .
+*.wp.9bet.financial CNAME .
 wp.9bet.fund CNAME .
 *.wp.9bet.fund CNAME .
 wp.9bet.green CNAME .
@@ -6926,6 +6958,8 @@ wp.ku88.accountant CNAME .
 *.wp.ku88.accountant CNAME .
 wp.ku88.capital CNAME .
 *.wp.ku88.capital CNAME .
+wp.ku88.dance CNAME .
+*.wp.ku88.dance CNAME .
 wp.ku88.okinawa CNAME .
 *.wp.ku88.okinawa CNAME .
 wp.mibet.net CNAME .
