@@ -7,22 +7,25 @@
 #
 # Title: HaGeZi's Xiaomi Tracker - blocks built-in trackers from devices, apps, and OSes!
 # Description: Blocks the Xiaomi native trackers baked into devices, services, and operating systems that quietly track what you do.
-# Entries: 364 domains
+# Entries: 373 domains
 # Source: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/native.xiaomi-onlydomains.txt | https://github.com/hagezi/dns-blocklists
 # License: https://github.com/hagezi/dns-blocklists/blob/main/LICENSE
 # Format: Dnsmasq
 # Expires: 1 day
-# Last updated: December 26, 2026 at 12:49 AM UTC | 2026-12-26T00:49:23.345Z
+# Last updated: December 29, 2026 at 5:33 AM UTC | 2026-12-29T05:33:56.661Z
 #
 # This file is part of the Sefinek Blocklist Collection, maintained by Sefinek.
 # Homepage: https://blocklist.sefinek.net
 # Report false positives: https://blocklist.sefinek.net/false-positives
 # -------------------------------------------------------------------------------------------------------------------------------------------------------
 server=/traffic-media.co.uk/
+server=/kaikai-now.eu.cosmose.co/
+server=/kaikai-now.sg.cosmose.co/
 server=/mistat.india.xiaomi.com.edgesuite.net/
 server=/ad.intl.xiaomi.com.edgesuite.net/
 server=/mistat.intl.xiaomi.com.edgesuite.net/
 server=/mistat.rus.xiaomi.com.edgesuite.net/
+server=/stream.feedcoopapi.com/
 server=/auth.api.gitv.tv/
 server=/pb.bi.gitv.tv/
 server=/appstore.ptmi.gitv.tv/
@@ -41,11 +44,13 @@ server=/puma-api.ptqy.gitv.tv/
 server=/sdk.ptqy.gitv.tv/
 server=/si.ptqy.gitv.tv/
 server=/static.ptqy.gitv.tv/
+server=/api-partners.kindred.co/
 server=/mistat.xiaomi.com.download.ks-cdn.com/
 server=/mistat.india.xiaomi.com.ksyna.net/
 server=/ad.intl.xiaomi.com.ksyna.net/
 server=/mistat.intl.xiaomi.com.ksyna.net/
 server=/mistat.rus.xiaomi.com.ksyna.net/
+server=/log.lscreenc.com/
 server=/ad.intl.xiaomi.com.mgslb.com/
 server=/ad.xiaomi.com.mgslb.com/
 server=/mistat.xiaomi.com.mgslb.com/
@@ -110,6 +115,10 @@ server=/api.comm.miui.com/
 server=/tracking.eu.miui.com/
 server=/cdn1.static.home.miui.com/
 server=/api.accelerator.intl.miui.com/
+server=/ams-howl.api.intl.miui.com/
+server=/ind-howl.api.intl.miui.com/
+server=/mos-howl.api.intl.miui.com/
+server=/sgp-howl.api.intl.miui.com/
 server=/api.aurogon.intl.miui.com/
 server=/hot.browser.intl.miui.com/
 server=/r.browser.intl.miui.com/
@@ -124,6 +133,7 @@ server=/m.beehive.in.intl.miui.com/
 server=/api.launcher.intl.miui.com/
 server=/api.mintbrs.intl.miui.com/
 server=/api.muc.intl.miui.com/
+server=/api.newsfeed.intl.miui.com/
 server=/protect.dev.sec.intl.miui.com/
 server=/adv.sec.intl.miui.com/
 server=/authbe.sec.intl.miui.com/
@@ -137,8 +147,6 @@ server=/api.sms.intl.miui.com/
 server=/api-rec.stellar.intl.miui.com/
 server=/gtglobal.intl.miui.com/
 server=/tracking.intl.miui.com/
-server=/miui-l7-data-other.pt.miui.com/
-server=/miui-l7-data-other-c3.pt.miui.com/
 server=/adv.l7.34.sec.miui.com/
 server=/nginx.34.sec.miui.com/
 server=/cse.avlyun.sec.miui.com/
@@ -193,6 +201,7 @@ server=/search.miui.com/
 server=/stat.miui.com/
 server=/testit.miui.com/
 server=/tracking.miui.com/
+server=/events.viuing.io/
 server=/h4g3z1-native-xiaomi.web.app/
 server=/api.ads.xiaomi.com/
 server=/monitor.pt.ai.xiaomi.com/

@@ -7,22 +7,25 @@
 #
 # Title: HaGeZi's Xiaomi Tracker - blocks built-in trackers from devices, apps, and OSes!
 # Description: Blocks the Xiaomi native trackers baked into devices, services, and operating systems that quietly track what you do.
-# Entries: 364 domains
+# Entries: 373 domains
 # Source: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/native.xiaomi-onlydomains.txt | https://github.com/hagezi/dns-blocklists
 # License: https://github.com/hagezi/dns-blocklists/blob/main/LICENSE
 # Format: 0.0.0.0 before each domain
 # Expires: 1 day
-# Last updated: December 26, 2026 at 12:49 AM UTC | 2026-12-26T00:49:23.345Z
+# Last updated: December 29, 2026 at 5:33 AM UTC | 2026-12-29T05:33:56.661Z
 #
 # This file is part of the Sefinek Blocklist Collection, maintained by Sefinek.
 # Homepage: https://blocklist.sefinek.net
 # Report false positives: https://blocklist.sefinek.net/false-positives
 # -------------------------------------------------------------------------------------------------------------------------------------------------------
 0.0.0.0 traffic-media.co.uk
+0.0.0.0 kaikai-now.eu.cosmose.co
+0.0.0.0 kaikai-now.sg.cosmose.co
 0.0.0.0 mistat.india.xiaomi.com.edgesuite.net
 0.0.0.0 ad.intl.xiaomi.com.edgesuite.net
 0.0.0.0 mistat.intl.xiaomi.com.edgesuite.net
 0.0.0.0 mistat.rus.xiaomi.com.edgesuite.net
+0.0.0.0 stream.feedcoopapi.com
 0.0.0.0 auth.api.gitv.tv
 0.0.0.0 pb.bi.gitv.tv
 0.0.0.0 appstore.ptmi.gitv.tv
@@ -41,11 +44,13 @@
 0.0.0.0 sdk.ptqy.gitv.tv
 0.0.0.0 si.ptqy.gitv.tv
 0.0.0.0 static.ptqy.gitv.tv
+0.0.0.0 api-partners.kindred.co
 0.0.0.0 mistat.xiaomi.com.download.ks-cdn.com
 0.0.0.0 mistat.india.xiaomi.com.ksyna.net
 0.0.0.0 ad.intl.xiaomi.com.ksyna.net
 0.0.0.0 mistat.intl.xiaomi.com.ksyna.net
 0.0.0.0 mistat.rus.xiaomi.com.ksyna.net
+0.0.0.0 log.lscreenc.com
 0.0.0.0 ad.intl.xiaomi.com.mgslb.com
 0.0.0.0 ad.xiaomi.com.mgslb.com
 0.0.0.0 mistat.xiaomi.com.mgslb.com
@@ -110,6 +115,10 @@
 0.0.0.0 tracking.eu.miui.com
 0.0.0.0 cdn1.static.home.miui.com
 0.0.0.0 api.accelerator.intl.miui.com
+0.0.0.0 ams-howl.api.intl.miui.com
+0.0.0.0 ind-howl.api.intl.miui.com
+0.0.0.0 mos-howl.api.intl.miui.com
+0.0.0.0 sgp-howl.api.intl.miui.com
 0.0.0.0 api.aurogon.intl.miui.com
 0.0.0.0 hot.browser.intl.miui.com
 0.0.0.0 r.browser.intl.miui.com
@@ -124,6 +133,7 @@
 0.0.0.0 api.launcher.intl.miui.com
 0.0.0.0 api.mintbrs.intl.miui.com
 0.0.0.0 api.muc.intl.miui.com
+0.0.0.0 api.newsfeed.intl.miui.com
 0.0.0.0 protect.dev.sec.intl.miui.com
 0.0.0.0 adv.sec.intl.miui.com
 0.0.0.0 authbe.sec.intl.miui.com
@@ -137,8 +147,6 @@
 0.0.0.0 api-rec.stellar.intl.miui.com
 0.0.0.0 gtglobal.intl.miui.com
 0.0.0.0 tracking.intl.miui.com
-0.0.0.0 miui-l7-data-other.pt.miui.com
-0.0.0.0 miui-l7-data-other-c3.pt.miui.com
 0.0.0.0 adv.l7.34.sec.miui.com
 0.0.0.0 nginx.34.sec.miui.com
 0.0.0.0 cse.avlyun.sec.miui.com
@@ -193,6 +201,7 @@
 0.0.0.0 stat.miui.com
 0.0.0.0 testit.miui.com
 0.0.0.0 tracking.miui.com
+0.0.0.0 events.viuing.io
 0.0.0.0 h4g3z1-native-xiaomi.web.app
 0.0.0.0 api.ads.xiaomi.com
 0.0.0.0 monitor.pt.ai.xiaomi.com
