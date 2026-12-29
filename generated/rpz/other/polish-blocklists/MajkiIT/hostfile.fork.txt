@@ -1,5 +1,5 @@
 $TTL 300
-@ SOA localhost. root.localhost. 2026122712 43200 3600 259200 300
+@ SOA localhost. root.localhost. 2026122914 43200 3600 259200 300
   NS  localhost.
 ;       _____   ______   ______   _____   _   _   ______   _  __        ____    _         ____     _____   _  __  _        _____    _____   _______
 ;      / ____| |  ____| |  ____| |_   _| | \ | | |  ____| | |/ /       |  _ \  | |       / __ \   / ____| | |/ / | |      |_   _|  / ____| |__   __|
@@ -9,12 +9,12 @@ $TTL 300
 ;     |_____/  |______| |_|      |_____| |_| \_| |______| |_|\_\       |____/  |______|  \____/   \_____| |_|\_\ |______| |_____| |_____/     |_|
 ;
 ; Title: Polish Ads Filter Hostfile
-; Entries: 1,484 domains
+; Entries: 1,485 domains
 ; Source: https://raw.githubusercontent.com/MajkiIT/polish-ads-filter/master/polish-pihole-filters/hostfile.txt | https://www.certyficate.it/
 ; License: https://creativecommons.org/licenses/by-nc-sa/4.0/
 ; Format: RPZ
 ; Expires: 1 day
-; Last updated: December 27, 2026 at 12:30 PM UTC | 2026-12-27T12:30:59.606Z
+; Last updated: December 29, 2026 at 2:24 PM UTC | 2026-12-29T14:24:12.452Z
 ;
 ; This file is part of the Sefinek Blocklist Collection, maintained by Sefinek.
 ; Homepage: https://blocklist.sefinek.net
@@ -2858,3 +2858,5 @@ sgtm.ikea.com CNAME .
 *.sgtm.ikea.com CNAME .
 zne2-ib.adnxs-simple.com CNAME .
 *.zne2-ib.adnxs-simple.com CNAME .
+cdn.slots.baxter.olx.org CNAME .
+*.cdn.slots.baxter.olx.org CNAME .

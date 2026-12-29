@@ -1,5 +1,5 @@
 $TTL 300
-@ SOA localhost. root.localhost. 2026122905 43200 3600 259200 300
+@ SOA localhost. root.localhost. 2026122914 43200 3600 259200 300
   NS  localhost.
 ;       _____   ______   ______   _____   _   _   ______   _  __        ____    _         ____     _____   _  __  _        _____    _____   _______
 ;      / ____| |  ____| |  ____| |_   _| | \ | | |  ____| | |/ /       |  _ \  | |       / __ \   / ____| | |/ / | |      |_   _|  / ____| |__   __|
@@ -10,12 +10,12 @@ $TTL 300
 ;
 ; Title: HaGeZi's URL Shortener - blocks link shorteners!
 ; Description: This list blocks every known URL/link shortener out there.
-; Entries: 9,353 domains
+; Entries: 9,351 domains
 ; Source: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/urlshortener-onlydomains.txt
 ; License: https://github.com/hagezi/dns-blocklists/blob/main/LICENSE
 ; Format: RPZ
 ; Expires: 1 day
-; Last updated: December 29, 2026 at 5:33 AM UTC | 2026-12-29T05:33:56.661Z
+; Last updated: December 29, 2026 at 2:24 PM UTC | 2026-12-29T14:24:12.452Z
 ;
 ; This file is part of the Sefinek Blocklist Collection, maintained by Sefinek.
 ; Homepage: https://blocklist.sefinek.net
@@ -1661,8 +1661,6 @@ go.wootwp.com CNAME .
 *.go.wootwp.com CNAME .
 data.worldbank.org CNAME .
 *.data.worldbank.org CNAME .
-links.wpmhs.com CNAME .
-*.links.wpmhs.com CNAME .
 on.wsj.com CNAME .
 *.on.wsj.com CNAME .
 url.xcode.no CNAME .
@@ -15091,8 +15089,6 @@ subxresults.com CNAME .
 *.subxresults.com CNAME .
 suge.blog CNAME .
 *.suge.blog CNAME .
-sukatobrut.xyz CNAME .
-*.sukatobrut.xyz CNAME .
 sumal.ly CNAME .
 *.sumal.ly CNAME .
 suo.fyi CNAME .
@@ -15803,6 +15799,8 @@ tinyurl.rocks CNAME .
 *.tinyurl.rocks CNAME .
 tinyurl.se CNAME .
 *.tinyurl.se CNAME .
+tinyurl.win CNAME .
+*.tinyurl.win CNAME .
 tinyurlforbusiness.com CNAME .
 *.tinyurlforbusiness.com CNAME .
 tinyurls.io CNAME .
@@ -17373,8 +17371,6 @@ vipslot4d.site CNAME .
 *.vipslot4d.site CNAME .
 viraatlabs.com CNAME .
 *.viraatlabs.com CNAME .
-viralblade.com CNAME .
-*.viralblade.com CNAME .
 viraln.co CNAME .
 *.viraln.co CNAME .
 viralpep.com CNAME .
