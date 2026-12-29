@@ -1,5 +1,5 @@
 $TTL 300
-@ SOA localhost. root.localhost. 2026122914 43200 3600 259200 300
+@ SOA localhost. root.localhost. 2026122921 43200 3600 259200 300
   NS  localhost.
 ;       _____   ______   ______   _____   _   _   ______   _  __        ____    _         ____     _____   _  __  _        _____    _____   _______
 ;      / ____| |  ____| |  ____| |_   _| | \ | | |  ____| | |/ /       |  _ \  | |       / __ \   / ____| | |/ / | |      |_   _|  / ____| |__   __|
@@ -10,12 +10,12 @@ $TTL 300
 ;
 ; Title: HaGeZi's Encrypted DNS/VPN/Tor/Proxy Bypass - stop people from sneaking around your DNS!
 ; Description: Prevent methods to bypass your DNS, blocks encrypted DNS, VPN, Tor, Proxies.
-; Entries: 15,380 domains
+; Entries: 15,375 domains
 ; Source: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/doh-vpn-proxy-bypass-onlydomains.txt | https://github.com/hagezi/dns-blocklists
 ; License: https://github.com/hagezi/dns-blocklists/blob/main/LICENSE
 ; Format: RPZ
 ; Expires: 1 day
-; Last updated: December 29, 2026 at 2:24 PM UTC | 2026-12-29T14:24:12.452Z
+; Last updated: December 29, 2026 at 9:42 PM UTC | 2026-12-29T21:42:41.562Z
 ;
 ; This file is part of the Sefinek Blocklist Collection, maintained by Sefinek.
 ; Homepage: https://blocklist.sefinek.net
@@ -1429,10 +1429,6 @@ doh.bortzmeyer.fr CNAME .
 *.doh.bortzmeyer.fr CNAME .
 cloudns.bosco.ovh CNAME .
 *.cloudns.bosco.ovh CNAME .
-sc.ienceislife.bostoncareercounselor.com CNAME .
-*.sc.ienceislife.bostoncareercounselor.com CNAME .
-mathisl.ife.bostoncareercounselor.com CNAME .
-*.mathisl.ife.bostoncareercounselor.com CNAME .
 freedih.bostoncareercounselor.com CNAME .
 *.freedih.bostoncareercounselor.com CNAME .
 login.bostoncareercounselor.com CNAME .
@@ -9217,8 +9213,6 @@ adguard.peterge.de CNAME .
 *.adguard.peterge.de CNAME .
 dns.petqa.ru CNAME .
 *.dns.petqa.ru CNAME .
-1.petros-m.ir CNAME .
-*.1.petros-m.ir CNAME .
 adguard.pggns.de CNAME .
 *.adguard.pggns.de CNAME .
 dns.pgnhatrang.com CNAME .
@@ -19673,6 +19667,8 @@ hidethisip.net CNAME .
 *.hidethisip.net CNAME .
 hidevpn.help CNAME .
 *.hidevpn.help CNAME .
+hidevpn.info CNAME .
+*.hidevpn.info CNAME .
 hideway.eu CNAME .
 *.hideway.eu CNAME .
 hideweb.org CNAME .
@@ -20031,8 +20027,6 @@ hotspotvpn.com CNAME .
 *.hotspotvpn.com CNAME .
 hotstarproxy.com CNAME .
 *.hotstarproxy.com CNAME .
-hotvpn.help CNAME .
-*.hotvpn.help CNAME .
 houwangjiasu.com CNAME .
 *.houwangjiasu.com CNAME .
 hoverfc.com CNAME .
@@ -21583,8 +21577,6 @@ kuailian.cc CNAME .
 *.kuailian.cc CNAME .
 kuailian.dev CNAME .
 *.kuailian.dev CNAME .
-kuailian.im CNAME .
-*.kuailian.im CNAME .
 kuailian.info CNAME .
 *.kuailian.info CNAME .
 kuailian.io CNAME .
@@ -21917,8 +21909,6 @@ lerbix.xyz CNAME .
 *.lerbix.xyz CNAME .
 les-vpn.com CNAME .
 *.les-vpn.com CNAME .
-lesuo.top CNAME .
-*.lesuo.top CNAME .
 letlab.online CNAME .
 *.letlab.online CNAME .
 lets-connect-kuailian.com CNAME .
@@ -23673,8 +23663,6 @@ novproxy.com CNAME .
 *.novproxy.com CNAME .
 nowcache.com CNAME .
 *.nowcache.com CNAME .
-nowgg.cfd CNAME .
-*.nowgg.cfd CNAME .
 nowhiteflags.xyz CNAME .
 *.nowhiteflags.xyz CNAME .
 nowvpn.pro CNAME .
@@ -29227,6 +29215,8 @@ vpnuse.com CNAME .
 *.vpnuse.com CNAME .
 vpnv.cc CNAME .
 *.vpnv.cc CNAME .
+vpnv2ray.com CNAME .
+*.vpnv2ray.com CNAME .
 vpnv6.com CNAME .
 *.vpnv6.com CNAME .
 vpnventure.xyz CNAME .

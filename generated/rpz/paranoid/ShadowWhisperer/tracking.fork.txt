@@ -1,5 +1,5 @@
 $TTL 300
-@ SOA localhost. root.localhost. 2026122318 43200 3600 259200 300
+@ SOA localhost. root.localhost. 2026122921 43200 3600 259200 300
   NS  localhost.
 ;       _____   ______   ______   _____   _   _   ______   _  __        ____    _         ____     _____   _  __  _        _____    _____   _______
 ;      / ____| |  ____| |  ____| |_   _| | \ | | |  ____| | |/ /       |  _ \  | |       / __ \   / ____| | |/ / | |      |_   _|  / ____| |__   __|
@@ -9,12 +9,12 @@ $TTL 300
 ;     |_____/  |______| |_|      |_____| |_| \_| |______| |_|\_\       |____/  |______|  \____/   \_____| |_|\_\ |______| |_____| |_____/     |_|
 ;
 ; Title: ShadowWhisperer Tracking Blocklist
-; Entries: 134,838 domains
+; Entries: 134,814 domains
 ; Source: https://raw.githubusercontent.com/ShadowWhisperer/BlockLists/master/Lists/Tracking
 ; License: Unknown, check the source
 ; Format: RPZ
 ; Expires: 1 day
-; Last updated: December 23, 2026 at 6:33 PM UTC | 2026-12-23T18:33:18.998Z
+; Last updated: December 29, 2026 at 9:42 PM UTC | 2026-12-29T21:42:41.562Z
 ;
 ; This file is part of the Sefinek Blocklist Collection, maintained by Sefinek.
 ; Homepage: https://blocklist.sefinek.net
@@ -8104,12 +8104,8 @@ al-smetrics.vizio.com CNAME .
 *.al-smetrics.vizio.com CNAME .
 als-svc.nytimes.com CNAME .
 *.als-svc.nytimes.com CNAME .
-alt1-safebrowsing.google.com CNAME .
-*.alt1-safebrowsing.google.com CNAME .
 alt2026.supxyz.cfd CNAME .
 *.alt2026.supxyz.cfd CNAME .
-alt2-safebrowsing.google.com CNAME .
-*.alt2-safebrowsing.google.com CNAME .
 altabold1.com CNAME .
 *.altabold1.com CNAME .
 a.ltdcommodities.com CNAME .
@@ -47650,6 +47646,8 @@ centaurihs.com CNAME .
 *.centaurihs.com CNAME .
 centerfield.com CNAME .
 *.centerfield.com CNAME .
+centinelanalytica.com CNAME .
+*.centinelanalytica.com CNAME .
 centipede.davimug.com CNAME .
 *.centipede.davimug.com CNAME .
 central.avsi.symantec.com CNAME .
@@ -80834,8 +80832,6 @@ google-cloud-api.com CNAME .
 *.google-cloud-api.com CNAME .
 google.istanatopup.com CNAME .
 *.google.istanatopup.com CNAME .
-google-ohttp-relay-safebrowsing.fastly-edge.com CNAME .
-*.google-ohttp-relay-safebrowsing.fastly-edge.com CNAME .
 googleoptimize.com CNAME .
 *.googleoptimize.com CNAME .
 googletagmanager.com CNAME .
@@ -99322,38 +99318,6 @@ ksmobile.com CNAME .
 *.ksmobile.com CNAME .
 ksmobile.net CNAME .
 *.ksmobile.net CNAME .
-ksn-a-stat-geo.kaspersky-labs.com CNAME .
-*.ksn-a-stat-geo.kaspersky-labs.com CNAME .
-ksn-cinfo-geo.kas-labs.com CNAME .
-*.ksn-cinfo-geo.kas-labs.com CNAME .
-ksn-cinfo-geo.kaspersky-labs.com CNAME .
-*.ksn-cinfo-geo.kaspersky-labs.com CNAME .
-ksn-crypto-info-geo.kas-labs.com CNAME .
-*.ksn-crypto-info-geo.kas-labs.com CNAME .
-ksn-crypto-stat-geo.kas-labs.com CNAME .
-*.ksn-crypto-stat-geo.kas-labs.com CNAME .
-ksn-crypto-stat-geo.kaspersky-labs.com CNAME .
-*.ksn-crypto-stat-geo.kaspersky-labs.com CNAME .
-ksn-crypto-url-geo.kaspersky-labs.com CNAME .
-*.ksn-crypto-url-geo.kaspersky-labs.com CNAME .
-ksn-crypto-wifiplus-geo.kas-labs.com CNAME .
-*.ksn-crypto-wifiplus-geo.kas-labs.com CNAME .
-ksn-file-geo.kaspersky-labs.com CNAME .
-*.ksn-file-geo.kaspersky-labs.com CNAME .
-ksn-fr-geo.kas-labs.com CNAME .
-*.ksn-fr-geo.kas-labs.com CNAME .
-ksn-fr-geo.kaspersky-labs.com CNAME .
-*.ksn-fr-geo.kaspersky-labs.com CNAME .
-ksn-info-geo.kaspersky-labs.com CNAME .
-*.ksn-info-geo.kaspersky-labs.com CNAME .
-ksn-stat-geo.kaspersky-labs.com CNAME .
-*.ksn-stat-geo.kaspersky-labs.com CNAME .
-ksn-stat-install.kaspersky-labs.com CNAME .
-*.ksn-stat-install.kaspersky-labs.com CNAME .
-ksn-url-geo.kaspersky-labs.com CNAME .
-*.ksn-url-geo.kaspersky-labs.com CNAME .
-ksn-verdict-geo.kaspersky-labs.com CNAME .
-*.ksn-verdict-geo.kaspersky-labs.com CNAME .
 k.sponsorship.so CNAME .
 *.k.sponsorship.so CNAME .
 ks-rnet-707.top CNAME .
@@ -173624,16 +173588,6 @@ sa.exportsdk.com CNAME .
 *.sa.exportsdk.com CNAME .
 safebrowsing.apple CNAME .
 *.safebrowsing.apple CNAME .
-safebrowsing-cache.google.com CNAME .
-*.safebrowsing-cache.google.com CNAME .
-safebrowsing.cache.l.google.com CNAME .
-*.safebrowsing.cache.l.google.com CNAME .
-safebrowsing.google.com CNAME .
-*.safebrowsing.google.com CNAME .
-safebrowsing.googleusercontent.com CNAME .
-*.safebrowsing.googleusercontent.com CNAME .
-safebrowsingohttpgateway.googleapis.com CNAME .
-*.safebrowsingohttpgateway.googleapis.com CNAME .
 safecount.net CNAME .
 *.safecount.net CNAME .
 safegraph.com CNAME .
@@ -243490,8 +243444,6 @@ supiz.dosaze.com CNAME .
 *.supiz.dosaze.com CNAME .
 suplari.com CNAME .
 *.suplari.com CNAME .
-supl.google.com CNAME .
-*.supl.google.com CNAME .
 sup.lojaterracotta.com.br CNAME .
 *.sup.lojaterracotta.com.br CNAME .
 supname.com CNAME .
