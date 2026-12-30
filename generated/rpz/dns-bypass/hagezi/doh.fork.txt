@@ -1,5 +1,5 @@
 $TTL 300
-@ SOA localhost. root.localhost. 2026123013 43200 3600 259200 300
+@ SOA localhost. root.localhost. 2026123021 43200 3600 259200 300
   NS  localhost.
 ;       _____   ______   ______   _____   _   _   ______   _  __        ____    _         ____     _____   _  __  _        _____    _____   _______
 ;      / ____| |  ____| |  ____| |_   _| | \ | | |  ____| | |/ /       |  _ \  | |       / __ \   / ____| | |/ / | |      |_   _|  / ____| |__   __|
@@ -10,12 +10,12 @@ $TTL 300
 ;
 ; Title: HaGeZi's Encrypted DNS Bypass - stop people from sneaking around your DNS!
 ; Description: Prevent methods to bypass your DNS, blocks encrypted DNS only
-; Entries: 3,564 domains
+; Entries: 3,562 domains
 ; Source: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/doh-onlydomains.txt | https://github.com/hagezi/dns-blocklists
 ; License: https://github.com/hagezi/dns-blocklists/blob/main/LICENSE
 ; Format: RPZ
 ; Expires: 1 day
-; Last updated: December 30, 2026 at 1:31 PM UTC | 2026-12-30T13:31:59.371Z
+; Last updated: December 30, 2026 at 9:01 PM UTC | 2026-12-30T21:01:41.795Z
 ;
 ; This file is part of the Sefinek Blocklist Collection, maintained by Sefinek.
 ; Homepage: https://blocklist.sefinek.net
@@ -2277,8 +2277,6 @@ dns.eddi.net CNAME .
 *.dns.eddi.net CNAME .
 doh.eddi.net CNAME .
 *.doh.eddi.net CNAME .
-dns.edgeburnmedia.com CNAME .
-*.dns.edgeburnmedia.com CNAME .
 dns.edgeworkssystems.ca CNAME .
 *.dns.edgeworkssystems.ca CNAME .
 doh.edifiels.ru CNAME .
@@ -3009,8 +3007,6 @@ freemnt.hpitto.com CNAME .
 *.freemnt.hpitto.com CNAME .
 doh.hshkf.com CNAME .
 *.doh.hshkf.com CNAME .
-dns.hshoe.cn CNAME .
-*.dns.hshoe.cn CNAME .
 pub.hsuan.ink CNAME .
 *.pub.hsuan.ink CNAME .
 dnsguard.hte.vn CNAME .
