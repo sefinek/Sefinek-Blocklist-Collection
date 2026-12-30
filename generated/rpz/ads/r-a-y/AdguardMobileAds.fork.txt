@@ -1,5 +1,5 @@
 $TTL 300
-@ SOA localhost. root.localhost. 2026122609 43200 3600 259200 300
+@ SOA localhost. root.localhost. 2026123013 43200 3600 259200 300
   NS  localhost.
 ;       _____   ______   ______   _____   _   _   ______   _  __        ____    _         ____     _____   _  __  _        _____    _____   _______
 ;      / ____| |  ____| |  ____| |_   _| | \ | | |  ____| | |/ /       |  _ \  | |       / __ \   / ____| | |/ / | |      |_   _|  / ____| |__   __|
@@ -9,12 +9,12 @@ $TTL 300
 ;     |_____/  |______| |_|      |_____| |_| \_| |______| |_|\_\       |____/  |______|  \____/   \_____| |_|\_\ |______| |_____| |_____/     |_|
 ;
 ; Title: AdGuard Mobile Ads Blocklist
-; Entries: 941 domains
+; Entries: 946 domains
 ; Source: https://raw.githubusercontent.com/r-a-y/mobile-hosts/master/AdguardMobileAds.txt
 ; License: Unknown, check the source
 ; Format: RPZ
 ; Expires: 1 day
-; Last updated: December 26, 2026 at 9:19 AM UTC | 2026-12-26T09:19:58.260Z
+; Last updated: December 30, 2026 at 1:31 PM UTC | 2026-12-30T13:31:59.371Z
 ;
 ; This file is part of the Sefinek Blocklist Collection, maintained by Sefinek.
 ; Homepage: https://blocklist.sefinek.net
@@ -180,6 +180,16 @@ startup.mobile.webvisor.com CNAME .
 *.startup.mobile.webvisor.com CNAME .
 startup-mobile.ap.yandex-net.ru CNAME .
 *.startup-mobile.ap.yandex-net.ru CNAME .
+rtbai.com CNAME .
+*.rtbai.com CNAME .
+taxssp.com CNAME .
+*.taxssp.com CNAME .
+adx.frumdle.com CNAME .
+*.adx.frumdle.com CNAME .
+ssp.taxsdk.com CNAME .
+*.ssp.taxsdk.com CNAME .
+ssp.taxsdkgo.com CNAME .
+*.ssp.taxsdkgo.com CNAME .
 acobt.tech CNAME .
 *.acobt.tech CNAME .
 adeeply.ru CNAME .

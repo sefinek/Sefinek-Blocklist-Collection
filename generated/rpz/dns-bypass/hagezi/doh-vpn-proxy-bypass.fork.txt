@@ -1,5 +1,5 @@
 $TTL 300
-@ SOA localhost. root.localhost. 2026123004 43200 3600 259200 300
+@ SOA localhost. root.localhost. 2026123013 43200 3600 259200 300
   NS  localhost.
 ;       _____   ______   ______   _____   _   _   ______   _  __        ____    _         ____     _____   _  __  _        _____    _____   _______
 ;      / ____| |  ____| |  ____| |_   _| | \ | | |  ____| | |/ /       |  _ \  | |       / __ \   / ____| | |/ / | |      |_   _|  / ____| |__   __|
@@ -10,12 +10,12 @@ $TTL 300
 ;
 ; Title: HaGeZi's Encrypted DNS/VPN/Tor/Proxy Bypass - stop people from sneaking around your DNS!
 ; Description: Prevent methods to bypass your DNS, blocks encrypted DNS, VPN, Tor, Proxies.
-; Entries: 15,378 domains
+; Entries: 15,377 domains
 ; Source: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/doh-vpn-proxy-bypass-onlydomains.txt | https://github.com/hagezi/dns-blocklists
 ; License: https://github.com/hagezi/dns-blocklists/blob/main/LICENSE
 ; Format: RPZ
 ; Expires: 1 day
-; Last updated: December 30, 2026 at 4:32 AM UTC | 2026-12-30T04:32:54.647Z
+; Last updated: December 30, 2026 at 1:31 PM UTC | 2026-12-30T13:31:59.371Z
 ;
 ; This file is part of the Sefinek Blocklist Collection, maintained by Sefinek.
 ; Homepage: https://blocklist.sefinek.net
@@ -11739,8 +11739,6 @@ fei.youtop.top CNAME .
 *.fei.youtop.top CNAME .
 dus.ysbs.uk CNAME .
 *.dus.ysbs.uk CNAME .
-doh.yspv.ru CNAME .
-*.doh.yspv.ru CNAME .
 op.yt47v.cfd CNAME .
 *.op.yt47v.cfd CNAME .
 dns.ytpom.ru CNAME .
@@ -12173,6 +12171,8 @@ dns.zzuhacker.cn CNAME .
 *.3b5216f351080d69e9421f5b80e2260294e2f87f.com CNAME .
 3d7a187615fbbf3385d3a18a71d2bcc1.top CNAME .
 *.3d7a187615fbbf3385d3a18a71d2bcc1.top CNAME .
+3dcosas.xyz CNAME .
+*.3dcosas.xyz CNAME .
 3dns.eu CNAME .
 *.3dns.eu CNAME .
 3dphototwitch.com CNAME .
@@ -22987,8 +22987,6 @@ my52.my CNAME .
 *.my52.my CNAME .
 myadg.ru CNAME .
 *.myadg.ru CNAME .
-myatris.sbs CNAME .
-*.myatris.sbs CNAME .
 myau-vpn.online CNAME .
 *.myau-vpn.online CNAME .
 mycheapfqvpnlist.com CNAME .
