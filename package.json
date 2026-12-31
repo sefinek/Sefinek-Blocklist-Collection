@@ -28,7 +28,7 @@
     "update": "npm run pull && npm run pull:blocklists && npm ci --omit=dev && pm2 restart blocklist && node scripts/purge-cloudflare-cache.js"
   },
   "dependencies": {
-    "axios": "^1.22.0",
+    "axios": "^1.23.0",
     "cron": "^5.0.1",
     "ejs": "^7.0.2",
     "express": "^5.3.0",
