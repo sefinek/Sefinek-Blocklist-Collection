@@ -1,5 +1,5 @@
 $TTL 300
-@ SOA localhost. root.localhost. 2026123021 43200 3600 259200 300
+@ SOA localhost. root.localhost. 2026123101 43200 3600 259200 300
   NS  localhost.
 ;       _____   ______   ______   _____   _   _   ______   _  __        ____    _         ____     _____   _  __  _        _____    _____   _______
 ;      / ____| |  ____| |  ____| |_   _| | \ | | |  ____| | |/ /       |  _ \  | |       / __ \   / ____| | |/ / | |      |_   _|  / ____| |__   __|
@@ -10,12 +10,12 @@ $TTL 300
 ;
 ; Title: HaGeZi's Encrypted DNS/VPN/Tor/Proxy Bypass - stop people from sneaking around your DNS!
 ; Description: Prevent methods to bypass your DNS, blocks encrypted DNS, VPN, Tor, Proxies.
-; Entries: 15,421 domains
+; Entries: 15,419 domains
 ; Source: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/doh-vpn-proxy-bypass-onlydomains.txt | https://github.com/hagezi/dns-blocklists
 ; License: https://github.com/hagezi/dns-blocklists/blob/main/LICENSE
 ; Format: RPZ
 ; Expires: 1 day
-; Last updated: December 30, 2026 at 9:01 PM UTC | 2026-12-30T21:01:41.795Z
+; Last updated: December 31, 2026 at 1:34 AM UTC | 2026-12-31T01:34:33.915Z
 ;
 ; This file is part of the Sefinek Blocklist Collection, maintained by Sefinek.
 ; Homepage: https://blocklist.sefinek.net
@@ -5985,8 +5985,6 @@ us4-ubg.global.ssl.fastly.net CNAME .
 *.us4-ubg.global.ssl.fastly.net CNAME .
 zva-186.global.ssl.fastly.net CNAME .
 *.zva-186.global.ssl.fastly.net CNAME .
-ohttp-relay-android-dev-verification.google.fastly-edge.com CNAME .
-*.ohttp-relay-android-dev-verification.google.fastly-edge.com CNAME .
 waterfox-ohttp-relay.fastly-edge.com CNAME .
 *.waterfox-ohttp-relay.fastly-edge.com CNAME .
 adh.fastpacefixit.info CNAME .
@@ -12369,8 +12367,6 @@ dns.zzuhacker.cn CNAME .
 *.7sucloud03.net CNAME .
 7vpn.com CNAME .
 *.7vpn.com CNAME .
-800vpns.com CNAME .
-*.800vpns.com CNAME .
 81i5s2ct.com CNAME .
 *.81i5s2ct.com CNAME .
 82e9c19bff95aa1cacf70dda2c7d1a09e3236717.com CNAME .
@@ -18703,6 +18699,8 @@ getproton.me CNAME .
 *.getproton.me CNAME .
 getproxylist.com CNAME .
 *.getproxylist.com CNAME .
+getriseupvpn.com CNAME .
+*.getriseupvpn.com CNAME .
 getssid.com CNAME .
 *.getssid.com CNAME .
 getstash.org CNAME .
@@ -19993,8 +19991,6 @@ homevpn.org CNAME .
 *.homevpn.org CNAME .
 homeworkhelp.cc CNAME .
 *.homeworkhelp.cc CNAME .
-homeworkhelp.click CNAME .
-*.homeworkhelp.click CNAME .
 homeworkhelper.uk CNAME .
 *.homeworkhelper.uk CNAME .
 homeworkvpn.xyz CNAME .
