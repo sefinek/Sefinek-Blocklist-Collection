@@ -1,5 +1,5 @@
 $TTL 300
-@ SOA localhost. root.localhost. 2026122703 43200 3600 259200 300
+@ SOA localhost. root.localhost. 2027010101 43200 3600 259200 300
   NS  localhost.
 ;       _____   ______   ______   _____   _   _   ______   _  __        ____    _         ____     _____   _  __  _        _____    _____   _______
 ;      / ____| |  ____| |  ____| |_   _| | \ | | |  ____| | |/ /       |  _ \  | |       / __ \   / ____| | |/ / | |      |_   _|  / ____| |__   __|
@@ -9,12 +9,12 @@ $TTL 300
 ;     |_____/  |______| |_|      |_____| |_| \_| |______| |_|\_\       |____/  |______|  \____/   \_____| |_|\_\ |______| |_____| |_____/     |_|
 ;
 ; Title: EasyPrivacy Hosts Blocklist
-; Entries: 40,706 domains
+; Entries: 40,707 domains
 ; Source: https://raw.githubusercontent.com/0Zinc/easylists-for-pihole/master/easyprivacy.txt
 ; License: Unknown, check the source
 ; Format: RPZ
 ; Expires: 1 day
-; Last updated: December 27, 2026 at 3:50 AM UTC | 2026-12-27T03:50:19.917Z
+; Last updated: January 1, 2027 at 1:47 AM UTC | 2027-01-01T01:47:54.130Z
 ;
 ; This file is part of the Sefinek Blocklist Collection, maintained by Sefinek.
 ; Homepage: https://blocklist.sefinek.net
@@ -1846,6 +1846,8 @@ cdn-eu.usefathom.com CNAME .
 *.cdn-eu.usefathom.com CNAME .
 cdn.9gtb.com CNAME .
 *.cdn.9gtb.com CNAME .
+cdn.arborai.xyz CNAME .
+*.cdn.arborai.xyz CNAME .
 cdn.dfsdk.com CNAME .
 *.cdn.dfsdk.com CNAME .
 cdn.ltba.io CNAME .
