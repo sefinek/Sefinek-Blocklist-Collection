@@ -1,5 +1,5 @@
 $TTL 300
-@ SOA localhost. root.localhost. 2027010110 43200 3600 259200 300
+@ SOA localhost. root.localhost. 2027010201 43200 3600 259200 300
   NS  localhost.
 ;       _____   ______   ______   _____   _   _   ______   _  __        ____    _         ____     _____   _  __  _        _____    _____   _______
 ;      / ____| |  ____| |  ____| |_   _| | \ | | |  ____| | |/ /       |  _ \  | |       / __ \   / ____| | |/ / | |      |_   _|  / ____| |__   __|
@@ -10,12 +10,12 @@ $TTL 300
 ;
 ; Title: HaGeZi's Encrypted DNS/VPN/Tor/Proxy Bypass - stop people from sneaking around your DNS!
 ; Description: Prevent methods to bypass your DNS, blocks encrypted DNS, VPN, Tor, Proxies.
-; Entries: 15,425 domains
+; Entries: 15,426 domains
 ; Source: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/doh-vpn-proxy-bypass-onlydomains.txt | https://github.com/hagezi/dns-blocklists
 ; License: https://github.com/hagezi/dns-blocklists/blob/main/LICENSE
 ; Format: RPZ
 ; Expires: 1 day
-; Last updated: January 1, 2027 at 10:34 AM UTC | 2027-01-01T10:34:31.899Z
+; Last updated: January 2, 2027 at 1:48 AM UTC | 2027-01-02T01:48:35.984Z
 ;
 ; This file is part of the Sefinek Blocklist Collection, maintained by Sefinek.
 ; Homepage: https://blocklist.sefinek.net
@@ -2155,6 +2155,8 @@ dns.chilimac.net CNAME .
 *.dns.chilimac.net CNAME .
 dns.chillstice.com CNAME .
 *.dns.chillstice.com CNAME .
+listening.chinapoem.org CNAME .
+*.listening.chinapoem.org CNAME .
 free-vpn-connection.chris-pc.com CNAME .
 *.free-vpn-connection.chris-pc.com CNAME .
 dns.chriscsc.me CNAME .
@@ -4071,6 +4073,8 @@ proxify.co.uk CNAME .
 *.proxify.co.uk CNAME .
 proxyserver.co.in CNAME .
 *.proxyserver.co.in CNAME .
+proxywebsite.co.uk CNAME .
+*.proxywebsite.co.uk CNAME .
 readingforfun.co.com CNAME .
 *.readingforfun.co.com CNAME .
 rfastvpn.co.cc CNAME .
@@ -9809,6 +9813,8 @@ f1.dns.s3cure.me CNAME .
 *.f1.dns.s3cure.me CNAME .
 doh.sa-sa.eu CNAME .
 *.doh.sa-sa.eu CNAME .
+xhcvjesjdfhdjs.iocijkwedsf.saahee.cn CNAME .
+*.xhcvjesjdfhdjs.iocijkwedsf.saahee.cn CNAME .
 pojkldfsdn.sdjkfnm.saahee.cn CNAME .
 *.pojkldfsdn.sdjkfnm.saahee.cn CNAME .
 cxvklkjxcvlksfd.wkjlofdsfe.saahee.cn CNAME .
@@ -10775,8 +10781,6 @@ blocker.thethorsens.org CNAME .
 *.3.thetravelingtourguide.com CNAME .
 4.thetravelingtourguide.com CNAME .
 *.4.thetravelingtourguide.com CNAME .
-5.thetravelingtourguide.com CNAME .
-*.5.thetravelingtourguide.com CNAME .
 mathisveryfun.theworkpc.com CNAME .
 *.mathisveryfun.theworkpc.com CNAME .
 minutefishy.theworkpc.com CNAME .
@@ -17151,8 +17155,6 @@ emnzda.com CNAME .
 *.emnzda.com CNAME .
 emuby.com CNAME .
 *.emuby.com CNAME .
-en-proxy.com CNAME .
-*.en-proxy.com CNAME .
 enclosr.co CNAME .
 *.enclosr.co CNAME .
 enclypt.com CNAME .
@@ -23719,8 +23721,6 @@ nstabiology.org CNAME .
 *.nstabiology.org CNAME .
 nsv4w.com CNAME .
 *.nsv4w.com CNAME .
-ntdll.xyz CNAME .
-*.ntdll.xyz CNAME .
 nthelead.com CNAME .
 *.nthelead.com CNAME .
 nthlink.com CNAME .
@@ -27567,6 +27567,8 @@ toptip.cc CNAME .
 *.toptip.cc CNAME .
 topvpn.cc CNAME .
 *.topvpn.cc CNAME .
+topvpn.cn CNAME .
+*.topvpn.cn CNAME .
 topvpn-fr.com CNAME .
 *.topvpn-fr.com CNAME .
 topvpnguides.com CNAME .
