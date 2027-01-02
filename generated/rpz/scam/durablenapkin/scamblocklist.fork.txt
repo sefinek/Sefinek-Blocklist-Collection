@@ -1,5 +1,5 @@
 $TTL 300
-@ SOA localhost. root.localhost. 2027010110 43200 3600 259200 300
+@ SOA localhost. root.localhost. 2027010209 43200 3600 259200 300
   NS  localhost.
 ;       _____   ______   ______   _____   _   _   ______   _  __        ____    _         ____     _____   _  __  _        _____    _____   _______
 ;      / ____| |  ____| |  ____| |_   _| | \ | | |  ____| | |/ /       |  _ \  | |       / __ \   / ____| | |/ / | |      |_   _|  / ____| |__   __|
@@ -9,12 +9,12 @@ $TTL 300
 ;     |_____/  |______| |_|      |_____| |_| \_| |______| |_|\_\       |____/  |______|  \____/   \_____| |_|\_\ |______| |_____| |_____/     |_|
 ;
 ; Title: Durablenapkin Scam Blocklist
-; Entries: 2,151 domains
+; Entries: 2,153 domains
 ; Source: https://raw.githubusercontent.com/durablenapkin/scamblocklist/master/hosts.txt
 ; License: MIT (https://mit-license.org/)
 ; Format: RPZ
 ; Expires: 1 day
-; Last updated: January 1, 2027 at 10:34 AM UTC | 2027-01-01T10:34:31.899Z
+; Last updated: January 2, 2027 at 9:51 AM UTC | 2027-01-02T09:51:14.438Z
 ;
 ; This file is part of the Sefinek Blocklist Collection, maintained by Sefinek.
 ; Homepage: https://blocklist.sefinek.net
@@ -398,6 +398,8 @@ chikepod.com CNAME .
 *.chikepod.com CNAME .
 chipcy.com CNAME .
 *.chipcy.com CNAME .
+store.chipcy.com CNAME .
+*.store.chipcy.com CNAME .
 chipteeamz.com CNAME .
 *.chipteeamz.com CNAME .
 cibtvisas.com CNAME .
@@ -430,6 +432,8 @@ cognatesyringe.com CNAME .
 *.cognatesyringe.com CNAME .
 store.cognatesyringe.com CNAME .
 *.store.cognatesyringe.com CNAME .
+coin-uniswap.com CNAME .
+*.coin-uniswap.com CNAME .
 coinaps.com CNAME .
 *.coinaps.com CNAME .
 store.coinaps.com CNAME .
@@ -480,10 +484,6 @@ customizerbox.com CNAME .
 *.customizerbox.com CNAME .
 store.customizerbox.com CNAME .
 *.store.customizerbox.com CNAME .
-cutty.app CNAME .
-*.cutty.app CNAME .
-store.cutty.app CNAME .
-*.store.cutty.app CNAME .
 cycle100percent.com CNAME .
 *.cycle100percent.com CNAME .
 czasnakino.pl CNAME .
@@ -1070,6 +1070,10 @@ info-milfroom.com CNAME .
 *.info-milfroom.com CNAME .
 infosystemsllc.com CNAME .
 *.infosystemsllc.com CNAME .
+innomediacreate.com CNAME .
+*.innomediacreate.com CNAME .
+store.innomediacreate.com CNAME .
+*.store.innomediacreate.com CNAME .
 instant-e-app-for-campaign.github.io CNAME .
 *.instant-e-app-for-campaign.github.io CNAME .
 store.instant-e-app-for-campaign.github.io CNAME .
@@ -1140,8 +1144,6 @@ kmsauto.info CNAME .
 *.kmsauto.info CNAME .
 kmspi.co CNAME .
 *.kmspi.co CNAME .
-kmspico-official.org CNAME .
-*.kmspico-official.org CNAME .
 kmspico.io CNAME .
 *.kmspico.io CNAME .
 kmspicoofficial.com CNAME .
